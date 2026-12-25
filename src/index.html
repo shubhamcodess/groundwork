@@ -34,7 +34,7 @@
 <main class="wrap" id="main">
   <noscript><p>This page needs JavaScript to build your sheet. Every topic is also listed in TOPICS.md in the repository.</p></noscript>
 
-  <div id="view-build" class="view narrow">
+  <div id="view-build" class="view">
     <h1>{{heading}}</h1>
     <p class="lede">{{summary}}</p>
     <p id="have" class="have" hidden></p>
@@ -99,7 +99,7 @@
     </form>
   </div>
 
-  <div id="view-sheet" class="view narrow" hidden>
+  <div id="view-sheet" class="view" hidden>
     <div id="sheet-empty" class="empty" hidden>
       <h1>No sheet yet</h1>
       <p>Answer the questions and press Build my sheet.</p>
@@ -117,6 +117,8 @@
         </div>
       </div>
       <p id="changed" class="notice" hidden>Your answers changed after this sheet was built. <a href="#home">Update the sheet</a> to use them.</p>
+      <div class="split">
+      <div class="col-side">
       <p id="stats" class="stats"></p>
       <div id="progress" class="progress"></div>
       <div class="bar-row">
@@ -124,8 +126,10 @@
         <button type="button" class="link" id="expand"></button>
       </div>
       <p class="hint">Tick a topic when you finish it. Ticks are saved in this browser.</p>
-      <div id="rows"></div>
-      <p id="removed"></p>
+      </div>
+      <div class="col-main">
+        <div id="rows"></div>
+        <p id="removed"></p>
       <div class="backup">
         <h2>Keep a copy of your progress</h2>
         <p>It is saved only in this browser. A backup file moves it to another device.</p>
@@ -136,20 +140,28 @@
         </div>
         <p id="backup-msg" role="status" class="msg"></p>
       </div>
+      </div>
+      </div>
     </div>
   </div>
 
-  <div id="view-topics" class="view narrow" hidden>
+  <div id="view-topics" class="view" hidden>
     <h1>All topics</h1>
     <p class="lede">Everything in the list, for every role. Add anything to your sheet.</p>
+    <div class="split">
+    <div class="col-side">
+    <button type="button" class="areapick" id="area-pick" aria-expanded="false" aria-controls="area-nav"><span id="area-now"></span><span class="chev" aria-hidden="true"></span></button>
+    <nav id="area-nav" class="chips" aria-label="Areas"></nav>
+    </div>
+    <div class="col-main">
     <div class="searchbox">
       <input type="text" id="q" role="searchbox" aria-label="Search all topics" placeholder="Search all topics, for example indexing" autocomplete="off">
       <button type="button" class="link" id="q-clear" hidden>Clear</button>
     </div>
-    <button type="button" class="areapick" id="area-pick" aria-expanded="false" aria-controls="area-nav"><span id="area-now"></span><span class="chev" aria-hidden="true"></span></button>
-    <nav id="area-nav" class="chips" aria-label="Areas"></nav>
     <p id="all-note" class="hint"></p>
     <div id="all"></div>
+    </div>
+    </div>
   </div>
 
   <div id="view-export" class="view export" hidden>
@@ -173,20 +185,32 @@
     <article id="paper" class="paper" aria-label="Preview"></article>
   </div>
 
-  <div id="view-about" class="view narrow prose" hidden>
+  <div id="view-about" class="view prose" hidden>
     <h1>How this list is made</h1>
-    <p>Topics are written for this site and checked against official documentation, open repositories and interview question lists. Practice problems live on LeetCode. This site links to them.</p>
-    <h2>What goes on your sheet</h2>
-    <p>Your sheet holds the topics that match your role, areas and levels. "Must-study only" is a short list for each role, picked by judgement. "Add optional topics" includes everything else that fits the role.</p>
-    <h2>Learn, revise, skim</h2>
-    <p>Each topic says what to do with it at your years of experience. "Later" means it can wait.</p>
-    <h2>Estimates</h2>
-    <p>Levels, "asked often" marks, problem difficulty and hours are estimates. Use them to plan, and trust what a job description asks for over any list.</p>
-    <h2>Your data</h2>
-    <p>Your answers and progress stay in this browser. The site has no account, no analytics and sends nothing anywhere. Links to articles and problems open other sites.</p>
-    <h2>Fix or add something</h2>
-    <p>Every topic lives in a small text file, so corrections are easy to make.</p>
-    <p id="about-links"></p>
+    <div class="columns">
+      <section><p>Topics are written for this site and checked against official documentation, open repositories and interview question lists. Practice problems live on LeetCode. This site links to them.</p></section>
+      <section>
+        <h2>What goes on your sheet</h2>
+        <p>Your sheet holds the topics that match your role, areas and levels. "Must-study only" is a short list for each role, picked by judgement. "Add optional topics" includes everything else that fits the role.</p>
+      </section>
+      <section>
+        <h2>Learn, revise, skim</h2>
+        <p>Each topic says what to do with it at your years of experience. "Later" means it can wait.</p>
+      </section>
+      <section>
+        <h2>Estimates</h2>
+        <p>Levels, "asked often" marks, problem difficulty and hours are estimates. Use them to plan, and trust what a job description asks for over any list.</p>
+      </section>
+      <section>
+        <h2>Your data</h2>
+        <p>Your answers and progress stay in this browser. The site has no account, no analytics and sends nothing anywhere. Links to articles and problems open other sites.</p>
+      </section>
+      <section>
+        <h2>Fix or add something</h2>
+        <p>Every topic lives in a small text file, so corrections are easy to make.</p>
+        <p id="about-links"></p>
+      </section>
+    </div>
   </div>
 </main>
 

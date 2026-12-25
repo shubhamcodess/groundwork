@@ -322,7 +322,7 @@ function renderBuild() {
 
   const list = matched(p), h = hoursOf(list), w = weekTotal(list);
   $("live").replaceChildren(...(list.length ? [
-    el("strong", null, plural(list.length, "topic") + " match"), ", " + hoursText(h) + ". ",
+    el("strong", null, plural(list.length, "topic") + " match", el("span", { class: "sep" }, ".")), " " + hoursText(h).replace(/^./, (c) => c.toUpperCase()) + ". ",
     "At " + p.hw + " hours a week that is " + plural(w, "week") + ".",
     p.wk && w > p.wk ? el("span", { class: "over" }, " More than your " + plural(p.wk, "week") + ".") : ""
   ] : [el("strong", null, "Nothing matches."), " Pick at least one area with topics and one level."]));
