@@ -1,0 +1,51 @@
+section: security
+title: Browser security
+roles: {frontend: 3, fullstack: 3, firstjob: 0}
+
+topics:
+  - id: xss
+    title: Cross-site scripting
+    level: core
+    interview: high
+    job: high
+    source: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+    needs: [dom.events]
+    tags: [frontend, security, interview-classic]
+    items:
+      - Stored, reflected and DOM-based attacks
+      - Output encoding
+      - Dangerous sinks such as innerHTML
+      - Sanitising user HTML
+    links:
+      - {title: "XSS prevention cheat sheet, OWASP", url: "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html"}
+
+  - id: csrf-cors
+    title: CSRF, CORS and same origin
+    level: core
+    interview: high
+    job: high
+    needs: [dom.network]
+    tags: [frontend, security, interview-classic]
+    items:
+      - Same-origin policy
+      - What CORS does and does not protect
+      - CSRF tokens
+      - SameSite cookies
+    links:
+      - {title: "CSRF prevention cheat sheet, OWASP", url: "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html"}
+
+  - id: hardening
+    title: CSP, headers and dependencies
+    level: advanced
+    interview: medium
+    job: high
+    needs: [xss]
+    tags: [frontend, security]
+    items:
+      - Content Security Policy
+      - Trusted Types
+      - Clickjacking and frame protection
+      - Secrets never belong in frontend code
+      - npm supply chain risks
+    links:
+      - {title: "Clickjacking defence cheat sheet, OWASP", url: "https://cheatsheetseries.owasp.org/cheatsheets/Clickjacking_Defense_Cheat_Sheet.html"}

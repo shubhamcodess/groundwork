@@ -1,6 +1,12 @@
-# Settings for the Frontend essentials block. Blocks are shown in 'order'.
-title: Frontend essentials
+title: Frontend
 short: Frontend
 order: 14
 checked_against:
   - https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+  - https://react.dev/blog/2026/09/09/react-19-3
+  - https://nextjs.org/blog
+  - https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/
+  - https://blog.angular.dev/announcing-angular-v22-c52bb83a4664
+  - https://vite.dev/blog/announcing-vite8
+  - https://web.dev/baseline/2026
+  - https://greatfrontend.com/front-end-system-design-playbook/framework

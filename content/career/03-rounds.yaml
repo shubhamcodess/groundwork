@@ -1,0 +1,84 @@
+section: rounds
+title: Software engineer interview rounds
+roles: {backend: 2, fullstack: 2, frontend: 2, lead: 1, devops: 2, firstjob: 2, aieng: 2, fde: 2, sde: 3}
+note: "Formats differ by company and change often. Ask the recruiter what each round allows."
+
+topics:
+  - id: loop
+    title: What the interview loop looks like
+    level: foundation
+    interview: high
+    job: low
+    source: https://www.techinterviewhandbook.org/software-engineering-interview-guide/
+    tags: [career, interview]
+    items:
+      - Online assessment
+      - Phone or video screen
+      - Coding, design and behavioural rounds
+      - Picking one language and knowing it well
+    links:
+      - {title: "Interview guide, Tech Interview Handbook", url: "https://www.techinterviewhandbook.org/software-engineering-interview-guide/"}
+      - {title: "Coding interview study plan", url: "https://www.techinterviewhandbook.org/coding-interview-study-plan/"}
+
+  - id: live-coding
+    title: The live coding round
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    needs: [loop]
+    tags: [career, interview, coding-exercise]
+    items:
+      - Clarify inputs and edge cases
+      - Say the plan before typing
+      - State time and space cost
+      - Test by hand with an example
+    links:
+      - {title: "Coding interview preparation", url: "https://www.techinterviewhandbook.org/coding-interview-prep/"}
+
+  - id: debugging-round
+    title: Debugging and code-reading rounds
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    source: https://www.techinterview.org/post/3233475417/what-changed-tech-interviews-2026/
+    needs: [live-coding]
+    tags: [career, interview, debugging]
+    items:
+      - Reading unfamiliar code aloud
+      - Reproducing before fixing
+      - Narrowing the cause
+      - Explaining the fix and its test
+
+  - id: ai-round
+    title: Coding rounds with an AI assistant
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    year: 2026
+    source: https://www.techinterview.org/post/3233475417/what-changed-tech-interviews-2026/
+    needs: [live-coding]
+    tags: [career, interview, ai]
+    items:
+      - Checking whether AI is allowed in each round
+      - Asking for small, testable steps
+      - Reviewing what it wrote before running it
+      - Explaining every line you keep
+
+  - id: principles
+    title: Behavioural rounds and company principles
+    level: core
+    interview: high
+    job: medium
+    needs: [interviews.stories]
+    tags: [career, interview]
+    items:
+      - Reading the company's stated principles
+      - One story that shows ownership
+      - Answering follow-up questions with specifics
+      - Questions to ask the interviewer
+    links:
+      - {title: "Behavioural interview preparation", url: "https://www.techinterviewhandbook.org/behavioral-interview/"}
+      - {title: "Amazon software development interview topics", url: "https://amazon.jobs/content/en/how-we-hire/interview-prep/software-development-topics"}

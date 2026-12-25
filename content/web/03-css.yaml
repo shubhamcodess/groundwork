@@ -1,0 +1,109 @@
+section: css
+title: CSS and layout
+roles: {frontend: 3, fullstack: 2, firstjob: 1}
+
+topics:
+  - id: cascade
+    title: Cascade, specificity and layers
+    level: core
+    interview: high
+    job: high
+    needs: [web.html-css]
+    tags: [frontend, css, interview-classic]
+    items:
+      - How conflicting rules are resolved
+      - Specificity and why to keep it low
+      - Cascade layers
+      - Inheritance, initial and unset
+    links:
+      - {title: "Specificity, MDN", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity"}
+      - {title: "Cascade layers, MDN", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Cascade_layers"}
+
+  - id: layout
+    title: Flexbox and grid layout
+    level: core
+    interview: high
+    job: high
+    needs: [web.html-css]
+    tags: [frontend, css, layout]
+    items:
+      - Box sizing and margin collapse
+      - Flexbox alignment and growth
+      - Grid tracks and areas
+      - Subgrid
+      - Centring and common layouts
+    links:
+      - {title: "CSS layout, MDN", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout"}
+
+  - id: positioning
+    title: Positioning and stacking
+    level: core
+    interview: high
+    job: high
+    needs: [layout]
+    tags: [frontend, css, interview-classic]
+    items:
+      - Relative, absolute, fixed and sticky
+      - Stacking contexts and z-index
+      - Overflow and scrolling
+      - Anchor positioning
+
+  - id: responsive
+    title: Responsive design
+    level: core
+    interview: medium
+    job: high
+    needs: [layout]
+    tags: [frontend, css, responsive]
+    items:
+      - Media queries
+      - Container queries
+      - Fluid type and spacing with clamp
+      - Units such as rem, ch and dynamic viewport units
+      - Touch targets on phones
+
+  - id: modern-css
+    title: Modern CSS selectors and features
+    level: advanced
+    interview: medium
+    job: medium
+    since: Baseline 2026
+    source: https://web.dev/baseline/2026
+    needs: [cascade]
+    tags: [frontend, css]
+    items:
+      - The has selector
+      - Native nesting
+      - Scoped styles with @scope
+      - Style container queries
+      - Checking support with Baseline
+    links:
+      - {title: "Baseline 2026, web.dev", url: "https://web.dev/baseline/2026"}
+      - {title: "Using CSS nesting, MDN", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting/Using"}
+
+  - id: motion
+    title: Transitions and animation
+    level: advanced
+    interview: low
+    job: medium
+    needs: [layout]
+    tags: [frontend, css, performance]
+    items:
+      - Transitions and keyframes
+      - Animating only transform and opacity
+      - View transitions
+      - Respecting reduced motion
+
+  - id: architecture
+    title: Organising styles and theming
+    level: advanced
+    interview: medium
+    job: high
+    needs: [cascade]
+    tags: [frontend, css]
+    items:
+      - Custom properties and design tokens
+      - Light and dark themes
+      - CSS modules and scoped styles
+      - Utility classes with Tailwind CSS 4
+      - Naming that survives a large codebase

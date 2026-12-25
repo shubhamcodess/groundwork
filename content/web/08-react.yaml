@@ -1,0 +1,105 @@
+section: react
+title: React in depth
+roles: {frontend: 3, fullstack: 2, firstjob: 0}
+
+topics:
+  - id: rendering
+    title: Rendering and reconciliation
+    level: advanced
+    interview: high
+    job: high
+    needs: [frameworks.react]
+    tags: [frontend, react, interview-classic]
+    items:
+      - When a component renders again
+      - Reconciliation and keys
+      - Batching
+      - Render and commit phases
+
+  - id: hooks
+    title: Hooks and effects done right
+    level: advanced
+    interview: high
+    job: high
+    needs: [frameworks.react]
+    tags: [frontend, react, interview-classic]
+    items:
+      - Rules of hooks
+      - When you do not need an effect
+      - Stale closures and cleanup
+      - Refs
+      - Writing custom hooks
+    links:
+      - {title: "You might not need an effect, react.dev", url: "https://react.dev/learn/you-might-not-need-an-effect"}
+      - {title: "Synchronizing with effects, react.dev", url: "https://react.dev/learn/synchronizing-with-effects"}
+
+  - id: patterns
+    title: Component patterns
+    level: advanced
+    interview: medium
+    job: high
+    needs: [hooks]
+    tags: [frontend, react, design]
+    items:
+      - Composition over configuration
+      - Controlled and uncontrolled components
+      - Context and its re-render cost
+      - Compound and headless components
+
+  - id: concurrent
+    title: Transitions and Suspense
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [rendering]
+    tags: [frontend, react]
+    items:
+      - useTransition and useDeferredValue
+      - Suspense boundaries
+      - Lazy loading components
+      - Error boundaries around Suspense
+
+  - id: actions
+    title: Actions and forms in React 19
+    level: advanced
+    interview: medium
+    job: high
+    since: React 19
+    needs: [hooks]
+    tags: [frontend, react, forms]
+    items:
+      - Actions and useActionState
+      - useOptimistic
+      - useFormStatus
+      - Reading promises and context with use
+
+  - id: compiler
+    title: Memoization and the React Compiler
+    level: advanced
+    interview: medium
+    job: high
+    needs: [rendering]
+    tags: [frontend, react, performance]
+    items:
+      - memo, useMemo and useCallback
+      - What the React Compiler does for you
+      - Profiling before optimising
+
+  - id: new-releases
+    title: What React 19.2 and 19.3 added
+    level: expert
+    interview: low
+    job: medium
+    since: React 19.3
+    year: 2026
+    source: https://react.dev/blog/2026/09/09/react-19-3
+    needs: [concurrent]
+    tags: [frontend, react]
+    items:
+      - The Activity component
+      - useEffectEvent
+      - ViewTransition
+      - Fragment refs
+    links:
+      - {title: "React 19.2", url: "https://react.dev/blog/2025/10/01/react-19-2"}
+      - {title: "React 19.3", url: "https://react.dev/blog/2026/09/09/react-19-3"}

@@ -12,6 +12,8 @@ defaults: {role: backend, from: 3, to: 5, hw: 8}
 roles:
   backend: Java backend developer
   fullstack: Java full stack developer
+  frontend: Frontend developer
+  sde: Software development engineer
   aieng: AI engineer
   fde: Forward deployed engineer
   lead: Backend lead
@@ -22,7 +24,9 @@ roles:
 role_hints:
   backend: Java, Spring, databases, system design
   fullstack: Backend work plus the web front end
-  aieng: Models, retrieval, agents, Python
+  frontend: HTML, CSS, JavaScript, React and the browser
+  sde: Algorithms, computer basics and design in any language
+  aieng: Python, model training, fine-tuning, retrieval, agents
   fde: Building with customers, from discovery to deploy
   lead: Design, production and team topics
   devops: Pipelines, containers, cloud
@@ -33,10 +37,14 @@ role_hints:
 role_weights_from:
   aieng: {role: backend, except: [java, spring]}
   fde: {role: fullstack}
+  frontend: {role: fullstack, except: [java, spring, db, prod, cloud]}
+  sde: {role: backend, except: [spring]}
 
 # Sections a role begins with. They come first in the study order and week plan.
 start_with:
   fde: [fde.role, fde.plan]
+  frontend: [web.web, web.html]
+  sde: [dsa.plan]
   aieng: [ai.foundations, ai.python]
 
 # Address of the published site, for example https://you.github.io/groundwork

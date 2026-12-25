@@ -1,0 +1,77 @@
+section: pytorch
+title: PyTorch and training loops
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+
+topics:
+  - id: tensors
+    title: Tensors and autograd
+    level: core
+    interview: high
+    job: high
+    since: PyTorch 2.16
+    source: https://dev-discuss.pytorch.org/t/pytorch-2-16-0-general-availability/3689
+    needs: [python.python-basics, math.calculus]
+    tags: [ai, pytorch]
+    items:
+      - Shapes, dtypes and devices
+      - Indexing, views and einsum
+      - How autograd builds a graph
+      - Detaching and no_grad
+    links:
+      - {title: "PyTorch, learn the basics", url: "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"}
+      - {title: "A gentle introduction to autograd", url: "https://docs.pytorch.org/tutorials/beginner/blitz/autograd_tutorial.html"}
+
+  - id: training-loop
+    title: Writing a training loop
+    level: core
+    interview: high
+    job: high
+    needs: [tensors]
+    tags: [ai, pytorch, training, interview-classic]
+    items:
+      - nn.Module and parameters
+      - Loss, backward and optimiser step
+      - AdamW and learning-rate schedules
+      - Saving and resuming checkpoints
+    links:
+      - {title: "PyTorch quickstart", url: "https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html"}
+
+  - id: data-loading
+    title: Datasets and data loading
+    level: core
+    interview: low
+    job: high
+    needs: [tensors]
+    tags: [ai, pytorch, data]
+    items:
+      - Dataset and DataLoader
+      - Batching and padding
+      - Shuffling and seeds
+      - Finding an input bottleneck
+
+  - id: speed
+    title: Faster and cheaper training on one GPU
+    level: advanced
+    interview: medium
+    job: high
+    needs: [training-loop]
+    tags: [ai, pytorch, performance]
+    items:
+      - Mixed precision
+      - torch.compile
+      - Gradient accumulation
+      - Gradient checkpointing
+      - Profiling a step
+
+  - id: debugging
+    title: Debugging a model that does not learn
+    level: advanced
+    interview: medium
+    job: high
+    needs: [training-loop]
+    tags: [ai, pytorch, training, debugging]
+    items:
+      - Overfit one batch first
+      - Loss that is flat or not a number
+      - Checking shapes and labels
+      - Logging runs so they can be compared

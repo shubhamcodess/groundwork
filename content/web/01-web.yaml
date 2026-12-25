@@ -1,7 +1,7 @@
 # Edit topics below. Field guide: content/README.md
 section: web
-title: Web platform
-roles: {backend: 0, fullstack: 3, lead: 0, devops: 0, firstjob: 1}
+title: Web basics
+roles: {frontend: 3, fullstack: 3, firstjob: 1}
 
 topics:
   - id: html-css

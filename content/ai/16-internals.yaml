@@ -1,0 +1,77 @@
+section: internals
+title: Transformers from the inside
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+
+topics:
+  - id: tokenizer
+    title: Tokenizers and BPE
+    level: advanced
+    interview: high
+    job: medium
+    needs: [foundations.tokens-embeddings]
+    tags: [ai, internals, interview-classic]
+    items:
+      - How byte-pair encoding is trained
+      - Special tokens
+      - Where tokenizers cause bugs
+      - Building a small one yourself
+    links:
+      - {title: "Tokenizers chapter, Hugging Face LLM course", url: "https://huggingface.co/learn/llm-course/en/chapter6/9"}
+      - {title: "Stanford CS336, language modeling from scratch", url: "https://cs336.stanford.edu"}
+
+  - id: attention
+    title: Attention and the transformer block
+    level: advanced
+    interview: high
+    job: medium
+    needs: [foundations.transformers, pytorch.tensors]
+    tags: [ai, internals, interview-classic]
+    items:
+      - Queries, keys and values
+      - Causal masking and multiple heads
+      - Position information such as RoPE
+      - Residuals, normalisation and the feed-forward layer
+      - Cost of attention as context grows
+    links:
+      - {title: "Stanford CS336, language modeling from scratch", url: "https://cs336.stanford.edu"}
+
+  - id: sampling
+    title: Decoding and sampling
+    level: advanced
+    interview: high
+    job: high
+    needs: [foundations.transformers]
+    tags: [ai, internals, interview-classic]
+    items:
+      - Greedy and beam search
+      - Temperature, top-k and top-p
+      - Constrained and structured decoding
+      - Why the same prompt gives different answers
+
+  - id: hugging-face
+    title: Hugging Face libraries
+    level: core
+    interview: low
+    job: high
+    since: Transformers v5
+    source: https://huggingface.co/blog/transformers-v5
+    needs: [pytorch.tensors]
+    tags: [ai, tooling]
+    items:
+      - Loading models and tokenizers
+      - Model cards and licences
+      - Datasets library
+      - What changed in Transformers v5
+
+  - id: architectures
+    title: Newer architecture ideas
+    level: expert
+    interview: medium
+    job: low
+    needs: [attention]
+    tags: [ai, internals]
+    items:
+      - Mixture of experts
+      - Efficient attention variants
+      - Long context techniques
+      - Multimodal inputs

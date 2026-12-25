@@ -1,0 +1,62 @@
+section: next
+title: Server rendering and Next.js
+roles: {frontend: 3, fullstack: 2, firstjob: 0}
+
+topics:
+  - id: strategies
+    title: Where and when a page is built
+    level: advanced
+    interview: high
+    job: high
+    needs: [frameworks.react]
+    tags: [frontend, rendering, system-design, interview-classic]
+    items:
+      - Client-side rendering
+      - Server-side rendering and streaming
+      - Static generation and revalidation
+      - Hydration and its cost
+
+  - id: app-router
+    title: Next.js App Router
+    level: advanced
+    interview: medium
+    job: high
+    since: Next.js 16
+    source: https://nextjs.org/blog/next-16
+    needs: [strategies]
+    tags: [frontend, nextjs, react]
+    items:
+      - Layouts and nested routes
+      - Server and client components
+      - Server functions and mutations
+      - Loading and error states
+      - Turbopack, the default bundler
+    links:
+      - {title: "Next.js 16", url: "https://nextjs.org/blog/next-16"}
+
+  - id: caching
+    title: Caching in Next.js
+    level: expert
+    interview: medium
+    job: medium
+    since: Next.js 16
+    source: https://nextjs.org/blog/next-16
+    needs: [app-router]
+    tags: [frontend, nextjs, caching]
+    items:
+      - Cache Components and use cache
+      - Revalidating by time and by tag
+      - What runs at build time
+      - Keeping private data out of shared caches
+
+  - id: server-components
+    title: React Server Components
+    level: expert
+    interview: medium
+    job: medium
+    needs: [app-router]
+    tags: [frontend, react, rendering]
+    items:
+      - What may cross the server boundary
+      - Treating server functions as public endpoints
+      - Patching framework security releases quickly

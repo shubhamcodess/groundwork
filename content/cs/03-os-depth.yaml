@@ -1,0 +1,62 @@
+section: os-depth
+title: Operating systems in depth
+roles: {backend: 2, fullstack: 1, frontend: 0, lead: 1, devops: 2, firstjob: 2, aieng: 0, sde: 3}
+
+topics:
+  - id: scheduling
+    title: CPU scheduling
+    level: core
+    interview: medium
+    job: low
+    needs: [os.processes]
+    tags: [cs, os, interview-classic]
+    items:
+      - Turnaround and response time
+      - Round robin and priorities
+      - Multi-level feedback queues
+      - Scheduling on several cores
+    links:
+      - {title: "Operating Systems Three Easy Pieces, free book", url: "https://pages.cs.wisc.edu/~remzi/OSTEP/"}
+
+  - id: concurrency-problems
+    title: Synchronisation problems
+    level: core
+    interview: high
+    job: high
+    needs: [os.sync-io]
+    tags: [cs, os, concurrency, interview-classic]
+    items:
+      - Race conditions and critical sections
+      - Mutex, semaphore and condition variable
+      - Producer and consumer
+      - Readers and writers
+      - The four conditions for deadlock
+    links:
+      - {title: "Operating Systems Three Easy Pieces, free book", url: "https://pages.cs.wisc.edu/~remzi/OSTEP/"}
+
+  - id: virtual-memory
+    title: Virtual memory in detail
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [os.memory]
+    tags: [cs, os, interview-classic]
+    items:
+      - Address translation and page tables
+      - The TLB
+      - Page faults and swapping
+      - Page replacement
+      - Thrashing
+
+  - id: storage-io
+    title: Files, disks and I/O
+    level: advanced
+    interview: low
+    job: medium
+    needs: [os.sync-io]
+    tags: [cs, os]
+    items:
+      - Inodes and directories
+      - Buffered writes and fsync
+      - Journaling
+      - Blocking, non-blocking and asynchronous I/O

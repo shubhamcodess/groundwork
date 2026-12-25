@@ -1,0 +1,47 @@
+section: training
+title: Training at scale
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+
+topics:
+  - id: gpu-memory
+    title: GPU memory and compute arithmetic
+    level: advanced
+    interview: high
+    job: high
+    needs: [pytorch.training-loop]
+    tags: [ai, performance, training]
+    items:
+      - Memory for weights, gradients and optimiser
+      - Activations and batch size
+      - Estimating training time and cost
+      - Reading utilisation
+
+  - id: distributed
+    title: Data parallel and sharded training
+    level: expert
+    interview: medium
+    job: medium
+    needs: [gpu-memory]
+    tags: [ai, training, distributed]
+    items:
+      - DistributedDataParallel
+      - FSDP2
+      - Model and pipeline parallelism
+      - Failures and restarts
+    links:
+      - {title: "Getting started with FSDP2", url: "https://docs.pytorch.org/tutorials/intermediate/FSDP_tutorial.html"}
+
+  - id: pretraining
+    title: Pretraining and scaling laws
+    level: expert
+    interview: low
+    job: low
+    needs: [gpu-memory, internals.attention]
+    tags: [ai, training]
+    items:
+      - What pretraining optimises
+      - Scaling laws
+      - Data mixture
+      - Watching loss and evals during a long run
+    links:
+      - {title: "Stanford CS336, language modeling from scratch", url: "https://cs336.stanford.edu"}

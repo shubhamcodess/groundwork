@@ -1,0 +1,80 @@
+section: posttraining
+title: Fine-tuning in practice
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+
+topics:
+  - id: sft
+    title: Supervised fine-tuning
+    level: advanced
+    interview: high
+    job: high
+    since: TRL 1.x
+    source: https://huggingface.co/docs/trl/en/sft_trainer
+    needs: [finetuning.when-to-tune, data.formats, pytorch.training-loop]
+    tags: [ai, training, finetuning]
+    items:
+      - SFTTrainer and its settings
+      - Choosing the base model
+      - Watching validation loss and samples
+      - Comparing with a prompted baseline
+    links:
+      - {title: "Supervised fine-tuning, Hugging Face LLM course", url: "https://huggingface.co/learn/llm-course/en/chapter11/3"}
+      - {title: "TRL SFTTrainer", url: "https://huggingface.co/docs/trl/en/sft_trainer"}
+
+  - id: lora
+    title: LoRA, QLoRA and adapters
+    level: advanced
+    interview: high
+    job: high
+    needs: [sft]
+    tags: [ai, finetuning, interview-classic]
+    items:
+      - Why low-rank updates save memory
+      - Rank, alpha and target modules
+      - Quantised base with adapters
+      - Merging and serving adapters
+    links:
+      - {title: "PEFT quicktour", url: "https://huggingface.co/docs/peft/en/quicktour"}
+      - {title: "TRL with PEFT", url: "https://huggingface.co/docs/trl/en/peft_integration"}
+
+  - id: preference
+    title: Preference tuning with DPO
+    level: expert
+    interview: medium
+    job: medium
+    needs: [sft]
+    tags: [ai, finetuning, alignment]
+    items:
+      - Preference pairs
+      - DPO compared with RLHF
+      - Over-refusal and style drift
+      - Evaluating before and after
+    links:
+      - {title: "TRL DPOTrainer", url: "https://huggingface.co/docs/trl/dpo_trainer"}
+
+  - id: rl
+    title: Reinforcement learning with rewards
+    level: expert
+    interview: medium
+    job: low
+    needs: [preference]
+    tags: [ai, finetuning, alignment]
+    items:
+      - Reward models and verifiable rewards
+      - GRPO
+      - Reward hacking
+      - When it is worth the cost
+    links:
+      - {title: "TRL GRPOTrainer", url: "https://huggingface.co/docs/trl/grpo_trainer"}
+
+  - id: distillation
+    title: Distilling a smaller model
+    level: expert
+    interview: low
+    job: medium
+    needs: [sft]
+    tags: [ai, finetuning, performance]
+    items:
+      - Teacher outputs as training data
+      - Checking provider terms
+      - Measuring what was lost

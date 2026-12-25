@@ -68,7 +68,7 @@ topics:
       - Restate it with an example
       - Say the simple solution first
       - Name the pattern before coding
-      - Write Java without autocomplete
+      - Write code without autocomplete
       - Test empty, one item and large inputs
       - Solve it again after a week
 

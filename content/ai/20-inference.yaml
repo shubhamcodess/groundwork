@@ -1,0 +1,51 @@
+section: inference
+title: Inference optimisation
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+
+topics:
+  - id: kv-batching
+    title: KV cache and batching
+    level: advanced
+    interview: high
+    job: high
+    needs: [internals.sampling]
+    tags: [ai, performance, interview-classic]
+    items:
+      - What the KV cache stores
+      - Prefill compared with decode
+      - Continuous batching
+      - Time to first token and throughput
+    links:
+      - {title: "Inside vLLM, anatomy of an inference system", url: "https://vllm.ai/blog/2025-09-05-anatomy-of-vllm"}
+
+  - id: quantization
+    title: Quantization
+    level: advanced
+    interview: high
+    job: high
+    needs: [training.gpu-memory]
+    tags: [ai, performance]
+    items:
+      - Precision formats from fp16 to 4-bit
+      - Weights and activations
+      - GGUF, GPTQ and AWQ
+      - Measuring quality loss
+      - Quantised KV cache
+    links:
+      - {title: "Quantized KV cache in vLLM", url: "https://docs.vllm.ai/en/latest/features/quantization/quantized_kvcache/"}
+
+  - id: engines
+    title: Inference servers and local runtimes
+    level: advanced
+    interview: medium
+    job: high
+    needs: [kv-batching]
+    tags: [ai, deployment]
+    items:
+      - vLLM
+      - llama.cpp and Ollama
+      - Serving an OpenAI compatible API
+      - Speculative decoding
+      - Load testing with real prompt lengths
+    links:
+      - {title: "vLLM optimization and tuning", url: "https://docs.vllm.ai/en/stable/configuration/optimization/"}

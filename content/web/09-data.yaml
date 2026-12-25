@@ -1,0 +1,57 @@
+section: data
+title: State and data on the client
+roles: {frontend: 3, fullstack: 2, firstjob: 0}
+
+topics:
+  - id: state-kinds
+    title: Choosing where state lives
+    level: core
+    interview: high
+    job: high
+    needs: [frameworks.react]
+    tags: [frontend, state, design]
+    items:
+      - Local, shared and server state
+      - State in the URL
+      - Derived state
+      - Lifting state and when to stop
+
+  - id: server-state
+    title: Server data and caching
+    level: advanced
+    interview: medium
+    job: high
+    needs: [state-kinds]
+    tags: [frontend, state, caching]
+    items:
+      - A query library such as TanStack Query
+      - Stale time and invalidation
+      - Pagination and infinite lists
+      - Optimistic updates and rollback
+      - Race conditions between requests
+
+  - id: client-stores
+    title: Client state libraries
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [state-kinds]
+    tags: [frontend, state]
+    items:
+      - Redux Toolkit
+      - A small store such as Zustand
+      - Selectors and re-renders
+      - When no library is needed
+
+  - id: auth
+    title: Sign-in and sessions on the client
+    level: advanced
+    interview: medium
+    job: high
+    needs: [dom.storage]
+    tags: [frontend, security, auth]
+    items:
+      - Sessions compared with tokens
+      - HttpOnly cookies
+      - OAuth with PKCE
+      - Protecting routes is not protecting data

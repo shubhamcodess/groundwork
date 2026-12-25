@@ -1,0 +1,43 @@
+section: net-depth
+title: Networks in depth
+roles: {backend: 2, fullstack: 1, frontend: 0, lead: 1, devops: 2, firstjob: 2, aieng: 0, sde: 3}
+
+topics:
+  - id: tcp
+    title: How TCP behaves
+    level: core
+    interview: medium
+    job: medium
+    needs: [networking.net-basics]
+    tags: [cs, networking, interview-classic]
+    items:
+      - Three-way handshake and closing
+      - Acknowledgements and retransmission
+      - Flow and congestion control
+      - TIME_WAIT and connection pools
+
+  - id: tls
+    title: TLS and certificates
+    level: core
+    interview: medium
+    job: high
+    needs: [networking.url-to-page]
+    tags: [cs, networking, security]
+    items:
+      - Symmetric and public key encryption
+      - The handshake
+      - Certificate chains
+      - Mutual TLS
+
+  - id: http-versions
+    title: HTTP/1.1, HTTP/2 and HTTP/3
+    level: core
+    interview: medium
+    job: medium
+    needs: [networking.url-to-page]
+    tags: [cs, networking, http]
+    items:
+      - Keep-alive and head-of-line blocking
+      - Multiplexing in HTTP/2
+      - HTTP/3 over QUIC
+      - WebSockets and gRPC on top

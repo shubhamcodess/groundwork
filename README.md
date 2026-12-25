@@ -20,10 +20,12 @@ experience and time, for developer interviews and job switches. No account. Prog
 
 Java, Spring and Spring Boot, databases, data structures and algorithms with practice problems, code design,
 system design, APIs, messaging and security, Git, CI/CD, Docker and Kubernetes, cloud, production engineering,
-AI engineering, forward deployed engineering, computer foundations, frontend basics and interview skills.
+AI engineering (Python, PyTorch, model training, fine-tuning, inference, retrieval and agents), forward deployed
+engineering, computer foundations, frontend (from HTML and CSS to frontend system design and machine coding)
+and interview skills.
 
-Roles: Java backend, Java full stack, AI engineer, forward deployed engineer, backend lead, DevOps and cloud,
-and first job. [All topics as one list](TOPICS.md).
+Roles: Java backend, Java full stack, frontend, software development engineer, AI engineer, forward deployed
+engineer, backend lead, DevOps and cloud, and first job. [All topics as one list](TOPICS.md).
 
 Levels, "asked often" marks, problem difficulty and hours are estimates.
 

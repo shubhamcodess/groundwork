@@ -1,0 +1,119 @@
+section: js
+title: JavaScript in depth
+roles: {frontend: 3, fullstack: 3, firstjob: 1}
+
+topics:
+  - id: scope-closures
+    title: Scope, hoisting and closures
+    level: core
+    interview: high
+    job: high
+    needs: [web.js-core]
+    tags: [frontend, javascript, interview-classic]
+    items:
+      - var, let, const and the temporal dead zone
+      - Lexical scope
+      - Closures in loops and handlers
+      - Module scope
+    links:
+      - {title: "Closures, MDN", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures"}
+
+  - id: this-prototypes
+    title: this, prototypes and classes
+    level: core
+    interview: high
+    job: medium
+    needs: [web.js-core]
+    tags: [frontend, javascript, interview-classic]
+    items:
+      - How this is bound
+      - call, apply and bind
+      - Arrow functions compared with functions
+      - Prototype chain
+      - Classes and private fields
+
+  - id: types-coercion
+    title: Types, equality and coercion
+    level: core
+    interview: medium
+    job: medium
+    needs: [web.js-core]
+    tags: [frontend, javascript, interview-classic]
+    items:
+      - Primitive and reference values
+      - Loose and strict equality
+      - Truthy and falsy values
+      - Shallow and deep copies
+      - JSON edge cases
+
+  - id: event-loop
+    title: Event loop, tasks and microtasks
+    level: advanced
+    interview: high
+    job: high
+    needs: [web.js-async]
+    tags: [frontend, javascript, interview-classic]
+    items:
+      - Call stack and queues
+      - Ordering of timers and promises
+      - Rendering between tasks
+      - Breaking up long tasks
+    links:
+      - {title: "Microtasks and the JavaScript runtime, MDN", url: "https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide/In_depth"}
+
+  - id: async-patterns
+    title: Promises and async patterns
+    level: advanced
+    interview: high
+    job: high
+    needs: [event-loop]
+    tags: [frontend, javascript]
+    items:
+      - all, allSettled, race and any
+      - Error handling with await
+      - Cancelling with AbortController
+      - Limiting concurrency
+      - Retry with backoff
+    links:
+      - {title: "Using promises, MDN", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises"}
+
+  - id: iterators-modules
+    title: Iterators, generators and modules
+    level: advanced
+    interview: low
+    job: medium
+    needs: [scope-closures]
+    tags: [frontend, javascript]
+    items:
+      - Iterables and generators
+      - Async iteration
+      - ES modules compared with CommonJS
+      - Dynamic import
+
+  - id: memory
+    title: Memory and leaks
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [scope-closures]
+    tags: [frontend, javascript, performance]
+    items:
+      - How garbage collection decides what to free
+      - Leaks from listeners, timers and caches
+      - WeakMap and WeakRef
+      - Finding leaks in DevTools
+
+  - id: new-features
+    title: Newer language features
+    level: advanced
+    interview: low
+    job: medium
+    since: ES2026
+    source: https://www.infoworld.com/article/4193461/ecmascript-2026-specification-approved.html
+    needs: [async-patterns]
+    tags: [frontend, javascript]
+    items:
+      - Array.fromAsync and Iterator.concat
+      - Error.isError and Math.sumPrecise
+      - Set methods and object grouping
+      - Temporal for dates and times

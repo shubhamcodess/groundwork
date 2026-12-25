@@ -1,7 +1,7 @@
 # Edit topics below. Field guide: content/README.md
 section: frameworks
 title: React and Angular
-roles: {backend: 0, fullstack: 3, lead: 0, devops: 0, firstjob: 1}
+roles: {frontend: 3, fullstack: 3, firstjob: 1}
 
 topics:
   - id: react
@@ -17,6 +17,8 @@ topics:
       - Lists and keys
       - Forms
       - Data fetching
+    links:
+      - {title: "Tic-tac-toe tutorial, react.dev", url: "https://react.dev/learn/tutorial-tic-tac-toe"}
 
   - id: react-more
     title: React in a real app

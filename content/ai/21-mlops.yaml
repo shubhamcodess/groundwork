@@ -1,0 +1,43 @@
+section: mlops
+title: Shipping and running models
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+
+topics:
+  - id: tracking
+    title: Experiments, versions and reproducibility
+    level: core
+    interview: medium
+    job: high
+    needs: [pytorch.training-loop]
+    tags: [ai, mlops]
+    items:
+      - Experiment tracking
+      - Versioning data, code and weights
+      - Model registry
+      - Seeds and environment files
+
+  - id: serving-api
+    title: Putting a model behind an API
+    level: core
+    interview: medium
+    job: high
+    needs: [python.python-async]
+    tags: [ai, mlops, api, deployment]
+    items:
+      - FastAPI service
+      - Streaming responses
+      - Containers with GPU access
+      - Health checks and timeouts
+
+  - id: monitoring
+    title: Watching models after release
+    level: advanced
+    interview: medium
+    job: high
+    needs: [serving-api]
+    tags: [ai, mlops, observability]
+    items:
+      - Input and output drift
+      - Quality sampling and user feedback
+      - Canary releases and rollback
+      - Retraining triggers

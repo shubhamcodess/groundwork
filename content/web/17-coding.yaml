@@ -1,0 +1,60 @@
+section: coding
+title: Machine coding practice
+roles: {frontend: 3, fullstack: 2, firstjob: 1}
+note: "Build each one from an empty file with a timer, then handle keyboard use, loading and errors."
+
+topics:
+  - id: utilities
+    title: JavaScript utilities
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    source: https://www.greatfrontend.com/front-end-interview-playbook/javascript
+    needs: [web.js-async]
+    tags: [frontend, coding-exercise, interview-classic]
+    items:
+      - "debounce [medium]"
+      - "throttle [medium]"
+      - "curry [medium]"
+      - "deepClone [medium]"
+      - "flatten [easy]"
+      - "EventEmitter [medium]"
+      - "Promise.all from scratch [medium]"
+      - "memoize [easy]"
+      - "classnames [easy]"
+      - "Run tasks with a concurrency limit [hard]"
+    links:
+      - {title: "JavaScript coding rounds, GreatFrontEnd", url: "https://www.greatfrontend.com/front-end-interview-playbook/javascript"}
+
+  - id: widgets
+    title: Build a widget
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    needs: [frameworks.react]
+    tags: [frontend, coding-exercise]
+    items:
+      - "Counter and stopwatch [easy]"
+      - "Todo list with filters [easy]"
+      - "Tabs and accordion [easy]"
+      - "Star rating [easy]"
+      - "Paginated table [medium]"
+      - "Autocomplete with debounced search [medium]"
+      - "Infinite scrolling list [medium]"
+
+  - id: harder
+    title: Longer machine coding rounds
+    level: advanced
+    interview: medium
+    job: low
+    kind: practice
+    needs: [widgets]
+    tags: [frontend, coding-exercise]
+    items:
+      - "Nested comments [medium]"
+      - "File explorer tree [medium]"
+      - "Tic-tac-toe and memory game [medium]"
+      - "Kanban board with drag and drop [hard]"
+      - "Multi-step form with validation [medium]"

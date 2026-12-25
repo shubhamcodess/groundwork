@@ -1,0 +1,51 @@
+section: coding
+title: AI coding practice
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+note: "Write each one in plain Python or PyTorch from an empty file, then test it against a library version."
+
+topics:
+  - id: basics
+    title: Maths and data exercises
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [math.calculus]
+    tags: [ai, coding-exercise]
+    items:
+      - "Softmax and cross-entropy in NumPy [easy]"
+      - "Cosine similarity search [easy]"
+      - "Logistic regression with gradient descent [medium]"
+      - "k-means clustering [medium]"
+      - "Precision and recall from predictions [easy]"
+
+  - id: transformer
+    title: Transformer building blocks
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [internals.attention]
+    tags: [ai, coding-exercise, interview-classic]
+    items:
+      - "Byte-pair encoding tokenizer [medium]"
+      - "Batched multi-head attention with a causal mask [hard]"
+      - "Generation with a KV cache [hard]"
+      - "Top-k and top-p sampling [medium]"
+      - "A LoRA layer [medium]"
+    links:
+      - {title: "Stanford CS336 assignments", url: "https://cs336.stanford.edu"}
+
+  - id: applications
+    title: Application exercises
+    level: advanced
+    interview: medium
+    job: medium
+    kind: practice
+    needs: [building-ai.rag]
+    tags: [ai, coding-exercise]
+    items:
+      - "Retrieval and answer pipeline without a framework [medium]"
+      - "Agent loop with two tools [medium]"
+      - "Retry, timeout and rate-limit wrapper for a model call [easy]"
+      - "Eval script with a fixed test set [medium]"

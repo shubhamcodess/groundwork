@@ -1,0 +1,63 @@
+section: perf
+title: Web performance
+roles: {frontend: 3, fullstack: 2, firstjob: 0}
+
+topics:
+  - id: vitals
+    title: Core Web Vitals
+    level: core
+    interview: high
+    job: high
+    needs: [dom.rendering]
+    tags: [frontend, performance]
+    items:
+      - Largest Contentful Paint
+      - Interaction to Next Paint
+      - Cumulative Layout Shift
+      - Lab data compared with field data
+    links:
+      - {title: "Web Vitals, web.dev", url: "https://web.dev/articles/vitals"}
+
+  - id: loading
+    title: Faster loading
+    level: advanced
+    interview: high
+    job: high
+    needs: [vitals]
+    tags: [frontend, performance]
+    items:
+      - Code splitting and lazy loading
+      - Preload, preconnect and priorities
+      - Images and web fonts
+      - Compression and CDN caching
+      - Third-party scripts
+    links:
+      - {title: "Optimize Largest Contentful Paint, web.dev", url: "https://web.dev/articles/optimize-lcp"}
+
+  - id: runtime
+    title: Smooth interaction
+    level: advanced
+    interview: medium
+    job: high
+    needs: [loading]
+    tags: [frontend, performance]
+    items:
+      - Long tasks and yielding
+      - Debounce and throttle
+      - List virtualisation
+      - Moving work to a worker
+    links:
+      - {title: "Optimize Interaction to Next Paint, web.dev", url: "https://web.dev/articles/optimize-inp"}
+
+  - id: measuring
+    title: Measuring and keeping it fast
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [vitals]
+    tags: [frontend, performance, observability]
+    items:
+      - DevTools performance panel
+      - Lighthouse
+      - Real user monitoring
+      - Bundle analysis and budgets

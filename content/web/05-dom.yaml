@@ -1,0 +1,98 @@
+section: dom
+title: Browser APIs and networking
+roles: {frontend: 3, fullstack: 2, firstjob: 0}
+
+topics:
+  - id: events
+    title: DOM and events
+    level: core
+    interview: high
+    job: high
+    needs: [web.js-core]
+    tags: [frontend, browser, interview-classic]
+    items:
+      - Finding, creating and updating elements
+      - Capture, target and bubble phases
+      - Event delegation
+      - Passive listeners and removing them
+    links:
+      - {title: "addEventListener, MDN", url: "https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener"}
+
+  - id: rendering
+    title: How a page is rendered
+    level: core
+    interview: high
+    job: high
+    needs: [web.browser]
+    tags: [frontend, browser, performance, interview-classic]
+    items:
+      - From HTML and CSS to pixels
+      - Render-blocking scripts and styles
+      - Layout, paint and compositing
+      - What forces a reflow
+
+  - id: storage
+    title: Cookies and browser storage
+    level: core
+    interview: medium
+    job: high
+    needs: [web.browser]
+    tags: [frontend, browser, security]
+    items:
+      - Cookie attributes
+      - localStorage and sessionStorage
+      - IndexedDB
+      - Quotas and clearing
+
+  - id: network
+    title: Fetching data from the browser
+    level: core
+    interview: medium
+    job: high
+    needs: [web.js-async]
+    tags: [frontend, http]
+    items:
+      - fetch, status codes and errors
+      - Cancelling and timeouts
+      - Caching headers and revalidation
+      - Uploading files
+      - Reading a streamed response
+
+  - id: realtime
+    title: Live updates
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [network]
+    tags: [frontend, http, system-design]
+    items:
+      - Polling and long polling
+      - Server-sent events
+      - WebSockets
+      - Reconnecting and ordering
+
+  - id: observers-workers
+    title: Observers and workers
+    level: advanced
+    interview: low
+    job: medium
+    needs: [events]
+    tags: [frontend, browser, performance]
+    items:
+      - IntersectionObserver
+      - ResizeObserver and MutationObserver
+      - Web workers
+      - Service workers and offline caching
+
+  - id: navigation
+    title: History, routing and the Navigation API
+    level: advanced
+    interview: low
+    job: medium
+    needs: [events]
+    tags: [frontend, browser]
+    items:
+      - URL and query parameters
+      - History API
+      - Navigation API
+      - Restoring scroll and focus

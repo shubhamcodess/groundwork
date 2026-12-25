@@ -87,7 +87,7 @@ topics:
 
   - id: frameworks
     title: Agent frameworks
-    level: core
+    level: advanced
     interview: low
     job: medium
     kind: tool

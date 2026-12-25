@@ -616,7 +616,7 @@ The counts are suggestions, not rules. Depth on each pattern matters more than t
 - **At 1 to 3 years** ★ (foundation): Two pointers and sliding window, Trees, heaps, BFS and DFS, Backtracking basics and one dimensional DP, About 150 problems, easy and medium.
 - **At 3 to 6 years** ★ (foundation): Graphs, topological sort and union find, Knapsack and two string DP, Monotonic stack and binary search on the answer, About 150 to 200 problems, mostly medium.
 - **At 6 years and up, or for a lead role** (foundation): Keep the common patterns fresh, 60 to 100 medium problems before interviews, Explain trade-offs out loud, Give more time to system design.
-- **How to practise one problem** ★ (foundation): Restate it with an example, Say the simple solution first, Name the pattern before coding, Write Java without autocomplete, Test empty, one item and large inputs, Solve it again after a week.
+- **How to practise one problem** ★ (foundation): Restate it with an example, Say the simple solution first, Name the pattern before coding, Write code without autocomplete, Test empty, one item and large inputs, Solve it again after a week.
 - **Recognising which pattern a question needs** ★ (core): Sorted input points to binary search or two pointers, Longest or shortest run points to a sliding window, Subarray sum points to prefix sums with a map, Next greater or smaller points to a monotonic stack, Top k or kth points to a heap, All combinations points to backtracking, Count the ways or best value points to DP, Order with prerequisites points to topological sort, Connected groups points to union find or DFS, Fewest steps points to BFS, Minimise the maximum points to binary search on the answer.
 
 ### Complexity and Java toolbox
@@ -980,7 +980,7 @@ Practise each one as a story: what you saw, how you narrowed it down, what you c
 - **What the 2026 MCP specification changed** (expert): Stateless requests, Tasks as an extension, Authorization hardening, Deprecated features. *Version 2026-07-28 of the specification.*
 - **Multi-agent systems** (expert): Orchestrator and workers, Sharing state, When one agent is enough, Cost of coordination.
 - **Running agents safely** (advanced): Sandboxes, Permissions and approvals, Long running tasks and retries, Audit trails.
-- **Agent frameworks** (core): Provider SDKs, Graph based frameworks, Spring AI for Java, When plain code is better.
+- **Agent frameworks** (advanced): Provider SDKs, Graph based frameworks, Spring AI for Java, When plain code is better.
 
 ### Evals and observability
 
@@ -1011,12 +1011,88 @@ Practise each one as a story: what you saw, how you narrowed it down, what you c
 - **Projects and tooling** (core): Virtual environments, Dependencies with uv or pip, Testing with pytest, Formatting and linting.
 - **Async and APIs in Python** (core): async and await, HTTP clients, FastAPI, Pydantic validation.
 - **Working with data** ★ (core): Reading CSV and JSON, pandas basics, Cleaning messy input, Notebooks.
+- **Python beyond the basics** ★ (core): Generators and iterators, Decorators, Mutability and default arguments, Typing and protocols, Profiling slow code.
+- **NumPy and vectorised code** (core): Array shapes and dtypes, Vectorising loops, Broadcasting rules, Views compared with copies.
+- **Threads, processes, asyncio and the GIL** ★ (advanced): What the GIL limits, Threads, processes and asyncio, Task groups and cancellation, Free-threaded Python.
+- **What Python 3.14 and 3.15 added** (advanced): Template strings and deferred annotations, Lazy imports, frozendict and sentinel, UTF-8 as the default encoding.
 
 ### AI system design
 
 - **Design a support or document assistant** ★ (advanced): Data flow and trust boundaries, Retrieval and permissions, Handoff to a person, Evals before launch, Cost estimate.
 - **Design an agent that acts** (expert): Tools and approvals, State and recovery, Observability, Limits on damage.
 - **Design a shared model platform** (expert): Gateway and quotas, Prompt and model registry, Central logging and evals.
+
+### Maths you actually need
+
+Aim to explain each idea with a small example and compute it in NumPy. Proofs are rarely asked of engineers.
+
+- **Vectors and matrices** (foundation): Dot products and norms, Matrix multiplication and shapes, Broadcasting, Projections and similarity.
+- **Probability and statistics** (foundation): Distributions, mean and variance, Conditional probability and Bayes, Sampling and confidence intervals, Telling a real improvement from noise.
+- **Gradients and optimisation** (core): Derivatives and the chain rule, Gradient descent and learning rate, Softmax and cross-entropy, Why gradients vanish or explode.
+
+### Machine learning fundamentals
+
+- **From a question to a trained model** ★ (core): Framing the problem and the baseline, Training, validation and test sets, Data leakage, Cross-validation.
+- **Classic models worth knowing** (core): Linear and logistic regression, Decision trees and gradient boosting, Nearest neighbours, Clustering, When a small model beats an LLM.
+- **Overfitting and regularisation** ★ (core): Bias and variance, Regularisation and dropout, Early stopping, Learning curves.
+- **Choosing and reading metrics** ★ (core): Precision, recall and F1, ROC and precision-recall curves, Class imbalance, Offline metrics compared with product results.
+
+### PyTorch and training loops
+
+- **Tensors and autograd** ★ (core): Shapes, dtypes and devices, Indexing, views and einsum, How autograd builds a graph, Detaching and no_grad.
+- **Writing a training loop** ★ (core): nn.Module and parameters, Loss, backward and optimiser step, AdamW and learning-rate schedules, Saving and resuming checkpoints.
+- **Datasets and data loading** (core): Dataset and DataLoader, Batching and padding, Shuffling and seeds, Finding an input bottleneck.
+- **Faster and cheaper training on one GPU** (advanced): Mixed precision, torch.compile, Gradient accumulation, Gradient checkpointing, Profiling a step.
+- **Debugging a model that does not learn** (advanced): Overfit one batch first, Loss that is flat or not a number, Checking shapes and labels, Logging runs so they can be compared.
+
+### Transformers from the inside
+
+- **Tokenizers and BPE** ★ (advanced): How byte-pair encoding is trained, Special tokens, Where tokenizers cause bugs, Building a small one yourself.
+- **Attention and the transformer block** ★ (advanced): Queries, keys and values, Causal masking and multiple heads, Position information such as RoPE, Residuals, normalisation and the feed-forward layer, Cost of attention as context grows.
+- **Decoding and sampling** ★ (advanced): Greedy and beam search, Temperature, top-k and top-p, Constrained and structured decoding, Why the same prompt gives different answers.
+- **Hugging Face libraries** (core): Loading models and tokenizers, Model cards and licences, Datasets library, What changed in Transformers v5.
+- **Newer architecture ideas** (expert): Mixture of experts, Efficient attention variants, Long context techniques, Multimodal inputs.
+
+### Training and evaluation data
+
+- **Collecting and cleaning data** (core): Sources, licences and consent, Filtering and deduplication, Removing personal data, Looking at samples by hand.
+- **Instruction data and chat templates** (core): Message roles and templates, Matching the template of the base model, Masking what the loss should ignore, Tool-call examples.
+- **Splits, leakage and labelling** ★ (advanced): Keeping test data out of training, Splitting by user or by time, Writing labelling guidelines, Measuring agreement between labellers.
+- **Synthetic data** (advanced): Generating examples with a model, Filtering generated data, Keeping variety, Checking licence terms of the generator.
+
+### Training at scale
+
+- **GPU memory and compute arithmetic** ★ (advanced): Memory for weights, gradients and optimiser, Activations and batch size, Estimating training time and cost, Reading utilisation.
+- **Data parallel and sharded training** (expert): DistributedDataParallel, FSDP2, Model and pipeline parallelism, Failures and restarts.
+- **Pretraining and scaling laws** (expert): What pretraining optimises, Scaling laws, Data mixture, Watching loss and evals during a long run.
+
+### Fine-tuning in practice
+
+- **Supervised fine-tuning** ★ (advanced): SFTTrainer and its settings, Choosing the base model, Watching validation loss and samples, Comparing with a prompted baseline.
+- **LoRA, QLoRA and adapters** ★ (advanced): Why low-rank updates save memory, Rank, alpha and target modules, Quantised base with adapters, Merging and serving adapters.
+- **Preference tuning with DPO** (expert): Preference pairs, DPO compared with RLHF, Over-refusal and style drift, Evaluating before and after.
+- **Reinforcement learning with rewards** (expert): Reward models and verifiable rewards, GRPO, Reward hacking, When it is worth the cost.
+- **Distilling a smaller model** (expert): Teacher outputs as training data, Checking provider terms, Measuring what was lost.
+
+### Inference optimisation
+
+- **KV cache and batching** ★ (advanced): What the KV cache stores, Prefill compared with decode, Continuous batching, Time to first token and throughput.
+- **Quantization** ★ (advanced): Precision formats from fp16 to 4-bit, Weights and activations, GGUF, GPTQ and AWQ, Measuring quality loss, Quantised KV cache.
+- **Inference servers and local runtimes** (advanced): vLLM, llama.cpp and Ollama, Serving an OpenAI compatible API, Speculative decoding, Load testing with real prompt lengths.
+
+### Shipping and running models
+
+- **Experiments, versions and reproducibility** (core): Experiment tracking, Versioning data, code and weights, Model registry, Seeds and environment files.
+- **Putting a model behind an API** (core): FastAPI service, Streaming responses, Containers with GPU access, Health checks and timeouts.
+- **Watching models after release** (advanced): Input and output drift, Quality sampling and user feedback, Canary releases and rollback, Retraining triggers.
+
+### AI coding practice
+
+Write each one in plain Python or PyTorch from an empty file, then test it against a library version.
+
+- **Maths and data exercises** ★ (core): Softmax and cross-entropy in NumPy (easy), Cosine similarity search (easy), Logistic regression with gradient descent (medium), k-means clustering (medium), Precision and recall from predictions (easy).
+- **Transformer building blocks** ★ (advanced): Byte-pair encoding tokenizer (medium), Batched multi-head attention with a causal mask (hard), Generation with a KV cache (hard), Top-k and top-p sampling (medium), A LoRA layer (medium).
+- **Application exercises** (advanced): Retrieval and answer pipeline without a framework (medium), Agent loop with two tools (medium), Retry, timeout and rate-limit wrapper for a model call (easy), Eval script with a fixed test set (medium).
 
 ## Forward deployed engineering
 
@@ -1086,15 +1162,82 @@ The weeks and days are a suggestion. Move faster where you already have the skil
 - **What happens when you open a URL** ★ (core): DNS lookup, TCP and TLS handshakes, HTTP request and response, Proxies, caches and load balancers.
 - **Debugging network problems** (advanced): ping, dig and traceroute, Reading a timeout, Connection resets, Certificates that fail.
 
-## Frontend essentials
+### Operating systems in depth
 
-### Web platform
+- **CPU scheduling** (core): Turnaround and response time, Round robin and priorities, Multi-level feedback queues, Scheduling on several cores.
+- **Synchronisation problems** ★ (core): Race conditions and critical sections, Mutex, semaphore and condition variable, Producer and consumer, Readers and writers, The four conditions for deadlock.
+- **Virtual memory in detail** (advanced): Address translation and page tables, The TLB, Page faults and swapping, Page replacement, Thrashing.
+- **Files, disks and I/O** (advanced): Inodes and directories, Buffered writes and fsync, Journaling, Blocking, non-blocking and asynchronous I/O.
+
+### Networks in depth
+
+- **How TCP behaves** (core): Three-way handshake and closing, Acknowledgements and retransmission, Flow and congestion control, TIME_WAIT and connection pools.
+- **TLS and certificates** (core): Symmetric and public key encryption, The handshake, Certificate chains, Mutual TLS.
+- **HTTP/1.1, HTTP/2 and HTTP/3** (core): Keep-alive and head-of-line blocking, Multiplexing in HTTP/2, HTTP/3 over QUIC, WebSockets and gRPC on top.
+
+### Language and machine concepts
+
+Asked in any language. Answer with the one you code in.
+
+- **Caches and the memory hierarchy** (core): Registers, caches, memory and disk, Locality, Why arrays beat linked lists in practice, Rough latency numbers.
+- **How code runs** (foundation): Compilers, interpreters and JIT, Static and dynamic typing, Stack frames and recursion limits, Garbage collection compared with manual memory.
+- **Numbers and text in memory** (foundation): Binary, hex and two's complement, Integer overflow, Floating point error, Unicode and UTF-8.
+- **Object-oriented concepts in any language** ★ (foundation): Encapsulation and abstraction, Inheritance and polymorphism, Interfaces and abstract types, Composition over inheritance.
+
+## Frontend
+
+### Web basics
 
 - **HTML and CSS** (foundation): Semantic HTML, Forms, Box model, Flexbox and grid, Responsive design.
 - **JavaScript core** ★ (foundation): Values and types, Closures, this and prototypes, Modules, Array and object methods.
 - **Asynchronous JavaScript** ★ (core): Event loop, Promises, async and await, fetch and aborting.
 - **The browser** (core): The DOM and events, Storage, Rendering and reflow, CORS, Developer tools.
 - **TypeScript** (core): Types and interfaces, Unions and narrowing, Generics, Compiler settings.
+
+### HTML and forms
+
+- **Semantic HTML and document structure** ★ (foundation): Landmarks and headings, Lists, tables and buttons versus links, Block and inline content, What the browser gives you for free.
+- **Forms and validation** (core): Labels and input types, Built-in constraint validation, Autocomplete attributes, Showing errors people can act on, Submitting with and without JavaScript.
+- **Images, video and responsive media** (core): srcset and sizes, Modern image formats, Lazy loading, Captions and alternative text.
+- **Metadata, sharing cards and search engines** (core): Title, description and canonical address, Open Graph tags, Structured data, robots.txt and sitemaps.
+- **Native dialogs, popovers and disclosure** (advanced): The dialog element, The popover attribute, details and summary, When a custom widget is worth it.
+
+### CSS and layout
+
+- **Cascade, specificity and layers** ★ (core): How conflicting rules are resolved, Specificity and why to keep it low, Cascade layers, Inheritance, initial and unset.
+- **Flexbox and grid layout** ★ (core): Box sizing and margin collapse, Flexbox alignment and growth, Grid tracks and areas, Subgrid, Centring and common layouts.
+- **Positioning and stacking** ★ (core): Relative, absolute, fixed and sticky, Stacking contexts and z-index, Overflow and scrolling, Anchor positioning.
+- **Responsive design** (core): Media queries, Container queries, Fluid type and spacing with clamp, Units such as rem, ch and dynamic viewport units, Touch targets on phones.
+- **Modern CSS selectors and features** (advanced): The has selector, Native nesting, Scoped styles with @scope, Style container queries, Checking support with Baseline.
+- **Transitions and animation** (advanced): Transitions and keyframes, Animating only transform and opacity, View transitions, Respecting reduced motion.
+- **Organising styles and theming** (advanced): Custom properties and design tokens, Light and dark themes, CSS modules and scoped styles, Utility classes with Tailwind CSS 4, Naming that survives a large codebase.
+
+### JavaScript in depth
+
+- **Scope, hoisting and closures** ★ (core): var, let, const and the temporal dead zone, Lexical scope, Closures in loops and handlers, Module scope.
+- **this, prototypes and classes** ★ (core): How this is bound, call, apply and bind, Arrow functions compared with functions, Prototype chain, Classes and private fields.
+- **Types, equality and coercion** (core): Primitive and reference values, Loose and strict equality, Truthy and falsy values, Shallow and deep copies, JSON edge cases.
+- **Event loop, tasks and microtasks** ★ (advanced): Call stack and queues, Ordering of timers and promises, Rendering between tasks, Breaking up long tasks.
+- **Promises and async patterns** ★ (advanced): all, allSettled, race and any, Error handling with await, Cancelling with AbortController, Limiting concurrency, Retry with backoff.
+- **Iterators, generators and modules** (advanced): Iterables and generators, Async iteration, ES modules compared with CommonJS, Dynamic import.
+- **Memory and leaks** (advanced): How garbage collection decides what to free, Leaks from listeners, timers and caches, WeakMap and WeakRef, Finding leaks in DevTools.
+- **Newer language features** (advanced): Array.fromAsync and Iterator.concat, Error.isError and Math.sumPrecise, Set methods and object grouping, Temporal for dates and times.
+
+### Browser APIs and networking
+
+- **DOM and events** ★ (core): Finding, creating and updating elements, Capture, target and bubble phases, Event delegation, Passive listeners and removing them.
+- **How a page is rendered** ★ (core): From HTML and CSS to pixels, Render-blocking scripts and styles, Layout, paint and compositing, What forces a reflow.
+- **Cookies and browser storage** (core): Cookie attributes, localStorage and sessionStorage, IndexedDB, Quotas and clearing.
+- **Fetching data from the browser** (core): fetch, status codes and errors, Cancelling and timeouts, Caching headers and revalidation, Uploading files, Reading a streamed response.
+- **Live updates** (advanced): Polling and long polling, Server-sent events, WebSockets, Reconnecting and ordering.
+- **Observers and workers** (advanced): IntersectionObserver, ResizeObserver and MutationObserver, Web workers, Service workers and offline caching.
+- **History, routing and the Navigation API** (advanced): URL and query parameters, History API, Navigation API, Restoring scroll and focus.
+
+### TypeScript in depth
+
+- **The type system** ★ (core): Structural typing, Discriminated unions, unknown, never and any, Type guards, Exhaustive checks.
+- **Generics and utility types** (advanced): Constraints and inference, Partial, Pick, Omit and Record, Mapped and conditional types, Template literal types, The satisfies operator.
+- **Project setup and TypeScript 7** (advanced): Strict mode, now the default, Module and target settings, Options removed in TypeScript 7, The native compiler, Checking API data at runtime.
 
 ### React and Angular
 
@@ -1103,6 +1246,77 @@ The weeks and days are a suggestion. Move faster where you already have the skil
 - **Angular** (core): Components and templates, Services and injection, Signals, Routing, RxJS basics.
 - **Speed, access and tests** (advanced): Core web vitals, Accessibility basics, Component and end-to-end tests, Bundle size.
 - **Frontend system design** (expert): Component design, Caching data on the client, Large lists, Offline and retries.
+
+### React in depth
+
+- **Rendering and reconciliation** ★ (advanced): When a component renders again, Reconciliation and keys, Batching, Render and commit phases.
+- **Hooks and effects done right** ★ (advanced): Rules of hooks, When you do not need an effect, Stale closures and cleanup, Refs, Writing custom hooks.
+- **Component patterns** (advanced): Composition over configuration, Controlled and uncontrolled components, Context and its re-render cost, Compound and headless components.
+- **Transitions and Suspense** (advanced): useTransition and useDeferredValue, Suspense boundaries, Lazy loading components, Error boundaries around Suspense.
+- **Actions and forms in React 19** (advanced): Actions and useActionState, useOptimistic, useFormStatus, Reading promises and context with use.
+- **Memoization and the React Compiler** (advanced): memo, useMemo and useCallback, What the React Compiler does for you, Profiling before optimising.
+- **What React 19.2 and 19.3 added** (expert): The Activity component, useEffectEvent, ViewTransition, Fragment refs.
+
+### State and data on the client
+
+- **Choosing where state lives** ★ (core): Local, shared and server state, State in the URL, Derived state, Lifting state and when to stop.
+- **Server data and caching** (advanced): A query library such as TanStack Query, Stale time and invalidation, Pagination and infinite lists, Optimistic updates and rollback, Race conditions between requests.
+- **Client state libraries** (advanced): Redux Toolkit, A small store such as Zustand, Selectors and re-renders, When no library is needed.
+- **Sign-in and sessions on the client** (advanced): Sessions compared with tokens, HttpOnly cookies, OAuth with PKCE, Protecting routes is not protecting data.
+
+### Server rendering and Next.js
+
+- **Where and when a page is built** ★ (advanced): Client-side rendering, Server-side rendering and streaming, Static generation and revalidation, Hydration and its cost.
+- **Next.js App Router** (advanced): Layouts and nested routes, Server and client components, Server functions and mutations, Loading and error states, Turbopack, the default bundler.
+- **Caching in Next.js** (expert): Cache Components and use cache, Revalidating by time and by tag, What runs at build time, Keeping private data out of shared caches.
+- **React Server Components** (expert): What may cross the server boundary, Treating server functions as public endpoints, Patching framework security releases quickly.
+
+### Accessibility
+
+- **Accessibility basics** ★ (core): Keyboard access and focus order, Accessible names and labels, Colour contrast, Text alternatives, Zoom and reflow.
+- **ARIA and focus management** (advanced): Prefer a native element over ARIA, Roles, states and live regions, Trapping and returning focus in dialogs, ARIA authoring patterns for tabs and menus.
+- **WCAG 2.2 and testing** (advanced): Levels A, AA and AAA, Target size and focus not hidden, Automated checks and their limits, Testing with a screen reader.
+
+### Web performance
+
+- **Core Web Vitals** ★ (core): Largest Contentful Paint, Interaction to Next Paint, Cumulative Layout Shift, Lab data compared with field data.
+- **Faster loading** ★ (advanced): Code splitting and lazy loading, Preload, preconnect and priorities, Images and web fonts, Compression and CDN caching, Third-party scripts.
+- **Smooth interaction** (advanced): Long tasks and yielding, Debounce and throttle, List virtualisation, Moving work to a worker.
+- **Measuring and keeping it fast** (advanced): DevTools performance panel, Lighthouse, Real user monitoring, Bundle analysis and budgets.
+
+### Frontend testing
+
+- **Unit and component tests** (core): Vitest or Jest, Testing Library queries, Testing behaviour, not internals, Mocking the network.
+- **End-to-end tests** (advanced): Playwright, Stable locators and waiting, Keeping tests independent, Running in CI.
+- **Visual and accessibility checks** (advanced): Screenshot comparison, Automated accessibility rules, Component workshops such as Storybook.
+
+### Build tools and delivery
+
+- **Node.js and packages** (core): npm or pnpm, Lock files and version ranges, Scripts, Choosing an LTS version.
+- **Bundling with Vite** (advanced): Dev server and production build, Rolldown, the bundler in Vite 8, Tree shaking and code splitting, Source maps, Environment variables that end up in the bundle.
+- **Linting, formatting and CI** (core): ESLint, A formatter such as Prettier or Biome, Type checking in CI, Preview deployments.
+- **Shipping and watching a frontend** (advanced): Static hosting compared with a server, Cache busting, Error reporting with source maps, Feature flags and rollback.
+
+### Browser security
+
+- **Cross-site scripting** ★ (core): Stored, reflected and DOM-based attacks, Output encoding, Dangerous sinks such as innerHTML, Sanitising user HTML.
+- **CSRF, CORS and same origin** ★ (core): Same-origin policy, What CORS does and does not protect, CSRF tokens, SameSite cookies.
+- **CSP, headers and dependencies** (advanced): Content Security Policy, Trusted Types, Clickjacking and frame protection, Secrets never belong in frontend code, npm supply chain risks.
+
+### Frontend system design
+
+- **Answering a frontend design question** ★ (advanced): Requirements and scope, Architecture and data flow, Data model, Interfaces between client and server, Optimisation and deep dives.
+- **Design a UI component** ★ (advanced): Autocomplete, Data table with sorting and paging, Modal and dropdown menu, Image carousel, Date picker.
+- **Design an application** ★ (expert): News feed, Chat, Shared document editor, Video streaming, Online shop and checkout.
+- **Design systems and large codebases** (expert): Component library and tokens, Versioning shared components, Monorepo and module boundaries, Micro frontends and their cost, Translation and right-to-left layouts.
+
+### Machine coding practice
+
+Build each one from an empty file with a timer, then handle keyboard use, loading and errors.
+
+- **JavaScript utilities** ★ (core): debounce (medium), throttle (medium), curry (medium), deepClone (medium), flatten (easy), EventEmitter (medium), Promise.all from scratch (medium), memoize (easy), classnames (easy), Run tasks with a concurrency limit (hard).
+- **Build a widget** ★ (core): Counter and stopwatch (easy), Todo list with filters (easy), Tabs and accordion (easy), Star rating (easy), Paginated table (medium), Autocomplete with debounced search (medium), Infinite scrolling list (medium).
+- **Longer machine coding rounds** (advanced): Nested comments (medium), File explorer tree (medium), Tic-tac-toe and memory game (medium), Kanban board with drag and drop (hard), Multi-step form with validation (medium).
 
 ## Interviews and lead skills
 
@@ -1120,3 +1334,13 @@ The weeks and days are a suggestion. Move faster where you already have the skil
 - **Code review and mentoring** (advanced): Kind and specific comments, Teaching by pairing, Feedback conversations.
 - **Working with stakeholders** (expert): Trade-offs in plain words, Saying no with options, Status updates, Written proposals.
 - **Owning architecture** (expert): Direction and standards, Paying down debt, Build or buy, Cost awareness.
+
+### Software engineer interview rounds
+
+Formats differ by company and change often. Ask the recruiter what each round allows.
+
+- **What the interview loop looks like** ★ (foundation): Online assessment, Phone or video screen, Coding, design and behavioural rounds, Picking one language and knowing it well.
+- **The live coding round** ★ (foundation): Clarify inputs and edge cases, Say the plan before typing, State time and space cost, Test by hand with an example.
+- **Debugging and code-reading rounds** (core): Reading unfamiliar code aloud, Reproducing before fixing, Narrowing the cause, Explaining the fix and its test.
+- **Coding rounds with an AI assistant** (core): Checking whether AI is allowed in each round, Asking for small, testable steps, Reviewing what it wrote before running it, Explaining every line you keep.
+- **Behavioural rounds and company principles** ★ (core): Reading the company's stated principles, One story that shows ownership, Answering follow-up questions with specifics, Questions to ask the interviewer.

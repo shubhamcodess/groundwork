@@ -1,0 +1,50 @@
+section: ts
+title: TypeScript in depth
+roles: {frontend: 3, fullstack: 2, firstjob: 0}
+
+topics:
+  - id: type-system
+    title: The type system
+    level: core
+    interview: high
+    job: high
+    needs: [web.typescript]
+    tags: [frontend, typescript]
+    items:
+      - Structural typing
+      - Discriminated unions
+      - unknown, never and any
+      - Type guards
+      - Exhaustive checks
+
+  - id: generics
+    title: Generics and utility types
+    level: advanced
+    interview: medium
+    job: high
+    needs: [type-system]
+    tags: [frontend, typescript]
+    items:
+      - Constraints and inference
+      - Partial, Pick, Omit and Record
+      - Mapped and conditional types
+      - Template literal types
+      - The satisfies operator
+
+  - id: project
+    title: Project setup and TypeScript 7
+    level: advanced
+    interview: low
+    job: high
+    since: TypeScript 7
+    source: https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/
+    needs: [type-system]
+    tags: [frontend, typescript, tooling]
+    items:
+      - Strict mode, now the default
+      - Module and target settings
+      - Options removed in TypeScript 7
+      - The native compiler
+      - Checking API data at runtime
+    links:
+      - {title: "Announcing TypeScript 7.0", url: "https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/"}

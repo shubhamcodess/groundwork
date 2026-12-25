@@ -1,0 +1,69 @@
+section: design
+title: Frontend system design
+roles: {frontend: 3, fullstack: 2, firstjob: 0}
+
+topics:
+  - id: method
+    title: Answering a frontend design question
+    level: advanced
+    interview: high
+    job: medium
+    source: https://greatfrontend.com/front-end-system-design-playbook/framework
+    needs: [frameworks.react]
+    tags: [frontend, system-design]
+    items:
+      - Requirements and scope
+      - Architecture and data flow
+      - Data model
+      - Interfaces between client and server
+      - Optimisation and deep dives
+    links:
+      - {title: "The RADIO framework, GreatFrontEnd", url: "https://greatfrontend.com/front-end-system-design-playbook/framework"}
+
+  - id: components
+    title: Design a UI component
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    source: https://greatfrontend.com/front-end-system-design-playbook/types-of-questions
+    needs: [method]
+    tags: [frontend, system-design, coding-exercise]
+    items:
+      - Autocomplete
+      - Data table with sorting and paging
+      - Modal and dropdown menu
+      - Image carousel
+      - Date picker
+    links:
+      - {title: "Question types, GreatFrontEnd", url: "https://greatfrontend.com/front-end-system-design-playbook/types-of-questions"}
+
+  - id: applications
+    title: Design an application
+    level: expert
+    interview: high
+    job: medium
+    kind: practice
+    source: https://greatfrontend.com/front-end-system-design-playbook/types-of-questions
+    needs: [method]
+    tags: [frontend, system-design]
+    items:
+      - News feed
+      - Chat
+      - Shared document editor
+      - Video streaming
+      - Online shop and checkout
+
+  - id: platform
+    title: Design systems and large codebases
+    level: expert
+    interview: medium
+    job: medium
+    needs: [method]
+    tags: [frontend, design, lead]
+    items:
+      - Component library and tokens
+      - Versioning shared components
+      - Monorepo and module boundaries
+      - Micro frontends and their cost
+      - Translation and right-to-left layouts

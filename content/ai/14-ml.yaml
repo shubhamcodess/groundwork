@@ -1,0 +1,61 @@
+section: ml
+title: Machine learning fundamentals
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+
+topics:
+  - id: workflow
+    title: From a question to a trained model
+    level: core
+    interview: high
+    job: high
+    needs: [foundations.ml-basics]
+    tags: [ai, ml, interview-classic]
+    items:
+      - Framing the problem and the baseline
+      - Training, validation and test sets
+      - Data leakage
+      - Cross-validation
+    links:
+      - {title: "Google Machine Learning Crash Course", url: "https://developers.google.com/machine-learning/crash-course"}
+
+  - id: models
+    title: Classic models worth knowing
+    level: core
+    interview: medium
+    job: medium
+    needs: [workflow]
+    tags: [ai, ml]
+    items:
+      - Linear and logistic regression
+      - Decision trees and gradient boosting
+      - Nearest neighbours
+      - Clustering
+      - When a small model beats an LLM
+
+  - id: generalisation
+    title: Overfitting and regularisation
+    level: core
+    interview: high
+    job: medium
+    needs: [workflow]
+    tags: [ai, ml, interview-classic]
+    items:
+      - Bias and variance
+      - Regularisation and dropout
+      - Early stopping
+      - Learning curves
+    links:
+      - {title: "Datasets, generalization and overfitting", url: "https://developers.google.com/machine-learning/crash-course/overfitting"}
+
+  - id: metrics
+    title: Choosing and reading metrics
+    level: core
+    interview: high
+    job: high
+    needs: [workflow]
+    tags: [ai, ml, evals, interview-classic]
+    items:
+      - Precision, recall and F1
+      - ROC and precision-recall curves
+      - Class imbalance
+      - Offline metrics compared with product results

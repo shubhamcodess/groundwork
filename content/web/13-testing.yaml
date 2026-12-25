@@ -1,0 +1,42 @@
+section: testing
+title: Frontend testing
+roles: {frontend: 3, fullstack: 2, firstjob: 0}
+
+topics:
+  - id: unit-component
+    title: Unit and component tests
+    level: core
+    interview: medium
+    job: high
+    needs: [frameworks.react]
+    tags: [frontend, testing]
+    items:
+      - Vitest or Jest
+      - Testing Library queries
+      - Testing behaviour, not internals
+      - Mocking the network
+
+  - id: e2e
+    title: End-to-end tests
+    level: advanced
+    interview: medium
+    job: high
+    needs: [unit-component]
+    tags: [frontend, testing]
+    items:
+      - Playwright
+      - Stable locators and waiting
+      - Keeping tests independent
+      - Running in CI
+
+  - id: visual
+    title: Visual and accessibility checks
+    level: advanced
+    interview: low
+    job: medium
+    needs: [e2e]
+    tags: [frontend, testing, accessibility]
+    items:
+      - Screenshot comparison
+      - Automated accessibility rules
+      - Component workshops such as Storybook

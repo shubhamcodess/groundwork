@@ -1,7 +1,7 @@
 # Edit topics below. Field guide: content/README.md
 section: iac
 title: Infrastructure as code
-roles: {backend: 1, fullstack: 1, lead: 2, devops: 3, firstjob: 1}
+roles: {backend: 1, fullstack: 1, lead: 2, devops: 3, firstjob: 1, frontend: 0}
 
 topics:
   - id: terraform

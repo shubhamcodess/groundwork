@@ -1,0 +1,54 @@
+section: concepts
+title: Language and machine concepts
+roles: {backend: 2, fullstack: 1, frontend: 0, lead: 1, devops: 2, firstjob: 2, aieng: 0, sde: 3}
+note: "Asked in any language. Answer with the one you code in."
+
+topics:
+  - id: memory-hierarchy
+    title: Caches and the memory hierarchy
+    level: core
+    interview: low
+    job: medium
+    needs: [os.memory]
+    tags: [cs, performance]
+    items:
+      - Registers, caches, memory and disk
+      - Locality
+      - Why arrays beat linked lists in practice
+      - Rough latency numbers
+
+  - id: runtime
+    title: How code runs
+    level: foundation
+    interview: medium
+    job: medium
+    tags: [cs, basics]
+    items:
+      - Compilers, interpreters and JIT
+      - Static and dynamic typing
+      - Stack frames and recursion limits
+      - Garbage collection compared with manual memory
+
+  - id: numbers
+    title: Numbers and text in memory
+    level: foundation
+    interview: low
+    job: medium
+    tags: [cs, basics]
+    items:
+      - Binary, hex and two's complement
+      - Integer overflow
+      - Floating point error
+      - Unicode and UTF-8
+
+  - id: oop
+    title: Object-oriented concepts in any language
+    level: foundation
+    interview: high
+    job: high
+    tags: [cs, design, interview-classic]
+    items:
+      - Encapsulation and abstraction
+      - Inheritance and polymorphism
+      - Interfaces and abstract types
+      - Composition over inheritance

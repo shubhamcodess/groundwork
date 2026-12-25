@@ -1,0 +1,58 @@
+section: data
+title: Training and evaluation data
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+
+topics:
+  - id: curation
+    title: Collecting and cleaning data
+    level: core
+    interview: medium
+    job: high
+    needs: [python.python-data]
+    tags: [ai, data]
+    items:
+      - Sources, licences and consent
+      - Filtering and deduplication
+      - Removing personal data
+      - Looking at samples by hand
+
+  - id: formats
+    title: Instruction data and chat templates
+    level: core
+    interview: medium
+    job: high
+    needs: [foundations.tokens-embeddings]
+    tags: [ai, data, training]
+    items:
+      - Message roles and templates
+      - Matching the template of the base model
+      - Masking what the loss should ignore
+      - Tool-call examples
+    links:
+      - {title: "Chat templates, Hugging Face LLM course", url: "https://huggingface.co/learn/llm-course/en/chapter11/2"}
+
+  - id: splits
+    title: Splits, leakage and labelling
+    level: advanced
+    interview: high
+    job: high
+    needs: [curation, ml.workflow]
+    tags: [ai, data, evals]
+    items:
+      - Keeping test data out of training
+      - Splitting by user or by time
+      - Writing labelling guidelines
+      - Measuring agreement between labellers
+
+  - id: synthetic
+    title: Synthetic data
+    level: advanced
+    interview: low
+    job: medium
+    needs: [curation]
+    tags: [ai, data]
+    items:
+      - Generating examples with a model
+      - Filtering generated data
+      - Keeping variety
+      - Checking licence terms of the generator

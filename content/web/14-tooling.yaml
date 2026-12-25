@@ -1,0 +1,61 @@
+section: tooling
+title: Build tools and delivery
+roles: {frontend: 3, fullstack: 2, firstjob: 0}
+
+topics:
+  - id: packages
+    title: Node.js and packages
+    level: core
+    interview: low
+    job: high
+    since: Node.js 26 LTS
+    source: https://nodejs.org/blog/announcements/evolving-the-nodejs-release-schedule
+    needs: [web.js-core]
+    tags: [frontend, tooling]
+    items:
+      - npm or pnpm
+      - Lock files and version ranges
+      - Scripts
+      - Choosing an LTS version
+
+  - id: bundlers
+    title: Bundling with Vite
+    level: advanced
+    interview: medium
+    job: high
+    since: Vite 8
+    source: https://vite.dev/blog/announcing-vite8
+    needs: [packages]
+    tags: [frontend, tooling, performance]
+    items:
+      - Dev server and production build
+      - Rolldown, the bundler in Vite 8
+      - Tree shaking and code splitting
+      - Source maps
+      - Environment variables that end up in the bundle
+
+  - id: quality-gates
+    title: Linting, formatting and CI
+    level: core
+    interview: low
+    job: high
+    needs: [packages]
+    tags: [frontend, tooling, ci]
+    items:
+      - ESLint
+      - A formatter such as Prettier or Biome
+      - Type checking in CI
+      - Preview deployments
+
+  - id: production
+    title: Shipping and watching a frontend
+    level: advanced
+    interview: low
+    job: medium
+    needs: [bundlers]
+    tags: [frontend, production, observability]
+    items:
+      - Static hosting compared with a server
+      - Cache busting
+      - Error reporting with source maps
+      - Feature flags and rollback

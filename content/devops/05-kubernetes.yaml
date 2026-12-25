@@ -1,7 +1,7 @@
 # Edit topics below. Field guide: content/README.md
 section: kubernetes
 title: Kubernetes
-roles: {backend: 1, fullstack: 2, lead: 2, devops: 3, firstjob: 1}
+roles: {backend: 1, fullstack: 2, lead: 2, devops: 3, firstjob: 1, frontend: 0}
 
 topics:
   - id: k8s-ideas

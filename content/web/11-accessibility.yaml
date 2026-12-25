@@ -1,0 +1,47 @@
+section: a11y
+title: Accessibility
+roles: {frontend: 3, fullstack: 2, firstjob: 1}
+
+topics:
+  - id: basics
+    title: Accessibility basics
+    level: core
+    interview: high
+    job: high
+    needs: [html.semantics]
+    tags: [frontend, accessibility]
+    items:
+      - Keyboard access and focus order
+      - Accessible names and labels
+      - Colour contrast
+      - Text alternatives
+      - Zoom and reflow
+
+  - id: aria-focus
+    title: ARIA and focus management
+    level: advanced
+    interview: medium
+    job: high
+    needs: [basics]
+    tags: [frontend, accessibility]
+    items:
+      - Prefer a native element over ARIA
+      - Roles, states and live regions
+      - Trapping and returning focus in dialogs
+      - ARIA authoring patterns for tabs and menus
+
+  - id: wcag
+    title: WCAG 2.2 and testing
+    level: advanced
+    interview: low
+    job: medium
+    source: https://www.w3.org/TR/2023/REC-WCAG22-20231005/
+    needs: [basics]
+    tags: [frontend, accessibility, testing]
+    items:
+      - Levels A, AA and AAA
+      - Target size and focus not hidden
+      - Automated checks and their limits
+      - Testing with a screen reader
+    links:
+      - {title: "What is new in WCAG 2.2, W3C", url: "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/"}

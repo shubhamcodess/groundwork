@@ -56,3 +56,68 @@ topics:
       - pandas basics
       - Cleaning messy input
       - Notebooks
+
+  - id: language-depth
+    title: Python beyond the basics
+    level: core
+    interview: high
+    job: high
+    needs: [python-basics]
+    roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 2}
+    tags: [python, interview-classic]
+    items:
+      - Generators and iterators
+      - Decorators
+      - Mutability and default arguments
+      - Typing and protocols
+      - Profiling slow code
+
+  - id: numpy
+    title: NumPy and vectorised code
+    level: core
+    interview: medium
+    job: high
+    needs: [python-basics]
+    roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+    tags: [python, data]
+    items:
+      - Array shapes and dtypes
+      - Vectorising loops
+      - Broadcasting rules
+      - Views compared with copies
+
+  - id: concurrency
+    title: Threads, processes, asyncio and the GIL
+    level: advanced
+    interview: high
+    job: medium
+    needs: [python-async]
+    roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 2}
+    tags: [python, concurrency, interview-classic]
+    items:
+      - What the GIL limits
+      - Threads, processes and asyncio
+      - Task groups and cancellation
+      - Free-threaded Python
+    links:
+      - {title: "A conceptual overview of asyncio", url: "https://docs.python.org/3/howto/a-conceptual-overview-of-asyncio.html"}
+
+  - id: new-versions
+    title: What Python 3.14 and 3.15 added
+    level: advanced
+    interview: low
+    job: medium
+    since: Python 3.15
+    year: 2026
+    source: https://docs.python.org/3/whatsnew/3.15.html
+    needs: [language-depth]
+    roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+    tags: [python]
+    items:
+      - Template strings and deferred annotations
+      - Lazy imports
+      - frozendict and sentinel
+      - UTF-8 as the default encoding
+    links:
+      - {title: "What is new in Python 3.14", url: "https://docs.python.org/3/whatsnew/3.14.html"}
+

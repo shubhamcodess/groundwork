@@ -1,0 +1,44 @@
+section: math
+title: Maths you actually need
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 3, fde: 1}
+note: "Aim to explain each idea with a small example and compute it in NumPy. Proofs are rarely asked of engineers."
+
+topics:
+  - id: linear-algebra
+    title: Vectors and matrices
+    level: foundation
+    interview: medium
+    job: high
+    tags: [ai, maths]
+    items:
+      - Dot products and norms
+      - Matrix multiplication and shapes
+      - Broadcasting
+      - Projections and similarity
+
+  - id: probability
+    title: Probability and statistics
+    level: foundation
+    interview: medium
+    job: high
+    tags: [ai, maths]
+    items:
+      - Distributions, mean and variance
+      - Conditional probability and Bayes
+      - Sampling and confidence intervals
+      - Telling a real improvement from noise
+
+  - id: calculus
+    title: Gradients and optimisation
+    level: core
+    interview: medium
+    job: medium
+    needs: [linear-algebra]
+    tags: [ai, maths]
+    items:
+      - Derivatives and the chain rule
+      - Gradient descent and learning rate
+      - Softmax and cross-entropy
+      - Why gradients vanish or explode
+    links:
+      - {title: "Gradient descent, Google Machine Learning Crash Course", url: "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent"}

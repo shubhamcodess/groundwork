@@ -1,0 +1,69 @@
+section: html
+title: HTML and forms
+roles: {frontend: 3, fullstack: 2, firstjob: 1}
+
+topics:
+  - id: semantics
+    title: Semantic HTML and document structure
+    level: foundation
+    interview: high
+    job: high
+    tags: [frontend, accessibility, basics]
+    items:
+      - Landmarks and headings
+      - Lists, tables and buttons versus links
+      - Block and inline content
+      - What the browser gives you for free
+
+  - id: forms
+    title: Forms and validation
+    level: core
+    interview: medium
+    job: high
+    needs: [semantics]
+    tags: [frontend, forms]
+    items:
+      - Labels and input types
+      - Built-in constraint validation
+      - Autocomplete attributes
+      - Showing errors people can act on
+      - Submitting with and without JavaScript
+
+  - id: media
+    title: Images, video and responsive media
+    level: core
+    interview: low
+    job: high
+    needs: [semantics]
+    tags: [frontend, performance]
+    items:
+      - srcset and sizes
+      - Modern image formats
+      - Lazy loading
+      - Captions and alternative text
+
+  - id: head-seo
+    title: Metadata, sharing cards and search engines
+    level: core
+    interview: low
+    job: medium
+    needs: [semantics]
+    tags: [frontend, seo]
+    items:
+      - Title, description and canonical address
+      - Open Graph tags
+      - Structured data
+      - robots.txt and sitemaps
+
+  - id: native-ui
+    title: Native dialogs, popovers and disclosure
+    level: advanced
+    interview: low
+    job: medium
+    needs: [forms]
+    tags: [frontend, accessibility]
+    items:
+      - The dialog element
+      - The popover attribute
+      - details and summary
+      - When a custom widget is worth it
