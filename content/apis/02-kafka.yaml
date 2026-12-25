@@ -1,0 +1,73 @@
+# Edit topics below. Field guide: content/README.md
+section: kafka
+title: Kafka and messaging
+roles: {backend: 3, fullstack: 2, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: messaging-basics
+    title: Why use messaging
+    level: core
+    interview: high
+    job: high
+    needs: [http.rest-design]
+    tags: [messaging, distributed, interview-classic]
+    items:
+      - Decoupling and buffering
+      - Queue compared with log
+      - At most once, at least once
+      - Idempotent consumers
+
+  - id: kafka-core
+    title: Kafka core
+    level: advanced
+    interview: high
+    job: high
+    needs: [messaging-basics]
+    tags: [messaging, kafka, interview-classic]
+    items:
+      - Topics and partitions
+      - Producers and keys
+      - Consumer groups and offsets
+      - Ordering
+      - Replication and acknowledgements
+
+  - id: kafka-deeper
+    title: Kafka in production
+    level: expert
+    interview: medium
+    job: medium
+    needs: [kafka-core]
+    tags: [messaging, kafka, production]
+    items:
+      - Rebalancing
+      - Lag and monitoring
+      - Retries and dead letters
+      - Exactly-once processing
+      - Schema changes
+      - Running without ZooKeeper
+
+  - id: brokers
+    title: RabbitMQ and cloud queues
+    level: advanced
+    interview: low
+    job: medium
+    needs: [messaging-basics]
+    tags: [messaging]
+    items:
+      - Exchanges and routing
+      - Acknowledgements
+      - SQS and SNS
+      - Choosing a broker
+
+  - id: event-design
+    title: Event-driven design
+    level: expert
+    interview: medium
+    job: medium
+    needs: [kafka-core]
+    tags: [messaging, distributed, architecture]
+    items:
+      - Outbox pattern
+      - Sagas
+      - Change data capture
+      - Event versioning

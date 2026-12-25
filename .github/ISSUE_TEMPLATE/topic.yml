@@ -1,0 +1,23 @@
+name: Suggest or correct a topic
+description: A missing topic, a mistake, a better link or a change to a must-study list
+labels: [content]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it
+      options: [Missing topic, Mistake, Better link, Must-study list, Something else]
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Area and topic
+      placeholder: "Databases, Indexes"
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Say what should change and, if you can, link an official source.
+    validations:
+      required: true

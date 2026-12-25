@@ -1,0 +1,73 @@
+# Edit topics below. Field guide: content/README.md
+section: reliability
+title: Running a service
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 3, firstjob: 1}
+
+topics:
+  - id: readiness
+    title: Production readiness checklist
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [observability.logging]
+    tags: [production, reliability]
+    items:
+      - Health checks
+      - Timeouts everywhere
+      - Configuration and secrets
+      - Graceful shutdown
+      - Backups tested
+      - Capacity headroom
+
+  - id: releases
+    title: Releasing without surprises
+    level: core
+    interview: medium
+    job: high
+    needs: [readiness]
+    tags: [production, reliability, ci-cd]
+    items:
+      - Small changes
+      - Feature flags
+      - Canary and rollback
+      - Backward compatible migrations
+
+  - id: incidents
+    title: Handling an incident
+    level: advanced
+    interview: high
+    job: high
+    needs: [observability.metrics]
+    tags: [production, reliability, interview-classic, lead]
+    items:
+      - Triage and severity
+      - Stop the harm first
+      - Roles and updates
+      - Blameless review
+      - Follow-up actions
+
+  - id: on-call
+    title: On call
+    level: advanced
+    interview: low
+    job: high
+    needs: [incidents]
+    tags: [production, reliability]
+    items:
+      - Handover
+      - Escalation
+      - Reducing noisy alerts
+
+  - id: resilience-test
+    title: Load and failure testing
+    level: expert
+    interview: low
+    job: medium
+    needs: [readiness]
+    tags: [production, performance, testing]
+    items:
+      - Load tests
+      - Soak and spike tests
+      - Fault injection
+      - Capacity planning

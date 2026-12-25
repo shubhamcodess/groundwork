@@ -1,0 +1,61 @@
+# Site-wide settings. Change a line, push, and the site rebuilds.
+name: Groundwork
+heading: Study what matters for your next role
+summary: Answer a few questions and get a study sheet matched to your role, experience and time. Nothing to sign up for.
+# Set this to the repository address once it exists, for example https://github.com/you/groundwork
+# It adds "Edit on GitHub" links to every topic.
+repo: "https://github.com/shubhamcodess/groundwork"
+
+# What the form shows on a first visit. hw is hours a week.
+defaults: {role: backend, from: 3, to: 5, hw: 8}
+
+roles:
+  backend: Java backend developer
+  fullstack: Java full stack developer
+  aieng: AI engineer
+  fde: Forward deployed engineer
+  lead: Backend lead
+  devops: DevOps and cloud
+  firstjob: First job
+
+# One short line under each role on the form.
+role_hints:
+  backend: Java, Spring, databases, system design
+  fullstack: Backend work plus the web front end
+  aieng: Models, retrieval, agents, Python
+  fde: Building with customers, from discovery to deploy
+  lead: Design, production and team topics
+  devops: Pipelines, containers, cloud
+  firstjob: Basics and problem solving
+
+# A role listed here borrows another role's weights wherever a section does not set its own.
+# 'except' names blocks that are left out for it.
+role_weights_from:
+  aieng: {role: backend, except: [java, spring]}
+  fde: {role: fullstack}
+
+# Sections a role begins with. They come first in the study order and week plan.
+start_with:
+  fde: [fde.role, fde.plan]
+  aieng: [ai.foundations, ai.python]
+
+# Address of the published site, for example https://you.github.io/groundwork
+# Set it to add the canonical link, the preview image for shared links and sitemap.xml.
+url: "https://shubhamcodess.github.io/groundwork"
+
+# The levels ticked on the form. junior: under 1 year or first job. mid: under 6 years.
+# senior: 6 years or more. lead: the lead role.
+targets:
+  junior: {label: Junior, levels: [foundation, core]}
+  mid: {label: Mid level, levels: [foundation, core, advanced]}
+  senior: {label: Senior, levels: [foundation, core, advanced, expert]}
+  lead: {label: Lead, levels: [foundation, core, advanced, expert]}
+
+# What to do with a topic, by years of experience and topic level.
+# A row applies to years below its number. Values: Learn, Revise, Skim, Later.
+experience:
+  - {below: 1, foundation: Learn, core: Learn, advanced: Later, expert: Later}
+  - {below: 3, foundation: Revise, core: Learn, advanced: Learn, expert: Later}
+  - {below: 6, foundation: Skim, core: Revise, advanced: Learn, expert: Later}
+  - {below: 9, foundation: Skim, core: Revise, advanced: Learn, expert: Learn}
+  - {below: 100, foundation: Skim, core: Skim, advanced: Revise, expert: Learn}

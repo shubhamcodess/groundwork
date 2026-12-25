@@ -1,0 +1,69 @@
+# Edit topics below. Field guide: content/README.md
+section: retrieval
+title: Retrieval and RAG
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 1, firstjob: 1, aieng: 3, fde: 3}
+
+topics:
+  - id: ingestion
+    title: Preparing documents
+    level: advanced
+    interview: medium
+    job: high
+    needs: [building-ai.rag]
+    tags: [ai, data, search]
+    items:
+      - Parsing PDFs and tables
+      - Chunk size and overlap
+      - Metadata
+      - Keeping the index fresh
+
+  - id: hybrid-search
+    title: Better retrieval
+    level: advanced
+    interview: high
+    job: high
+    needs: [ingestion]
+    tags: [ai, search, interview-classic]
+    items:
+      - Keyword and vector search together
+      - Reranking
+      - Query rewriting
+      - Filtering by metadata
+
+  - id: rag-permissions
+    title: RAG over private data
+    level: advanced
+    interview: high
+    job: high
+    needs: [hybrid-search]
+    tags: [ai, security, search, interview-classic]
+    items:
+      - Per-user access checks
+      - Citations
+      - Saying when the answer is not there
+      - Deleting data on request
+
+  - id: rag-evals
+    title: Measuring retrieval and answers
+    level: advanced
+    interview: high
+    job: high
+    needs: [hybrid-search, building-ai.evals]
+    tags: [ai, testing]
+    items:
+      - Recall and precision at k
+      - Groundedness
+      - Answer relevance
+      - Building a test set
+
+  - id: advanced-rag
+    title: Agentic and graph retrieval
+    level: expert
+    interview: low
+    job: medium
+    needs: [hybrid-search]
+    tags: [ai, search]
+    items:
+      - Multi step retrieval
+      - Knowledge graphs
+      - Long context compared with retrieval

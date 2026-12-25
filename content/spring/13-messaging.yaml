@@ -1,0 +1,94 @@
+# Edit topics below. Field guide: content/README.md
+section: messaging
+title: Messaging with Spring
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 1, firstjob: 1}
+
+topics:
+  - id: messaging-basics
+    title: Queues and topics in a Spring app
+    level: core
+    interview: medium
+    job: medium
+    needs: [core.events]
+    tags: [messaging, distributed, design]
+    items:
+      - Sync compared with async calls
+      - Queue and topic
+      - At least once delivery
+
+  - id: kafka
+    title: Spring for Apache Kafka
+    level: advanced
+    interview: high
+    job: high
+    needs: [messaging-basics]
+    tags: [messaging, distributed, interview-classic]
+    items:
+      - KafkaTemplate
+      - "@KafkaListener"
+      - Consumer groups and offsets
+      - Serialization
+
+  - id: kafka-errors
+    title: Retries, dead letters and idempotent consumers
+    level: advanced
+    interview: high
+    job: high
+    needs: [kafka]
+    tags: [messaging, resilience, distributed, interview-classic]
+    items:
+      - Error handlers
+      - Dead letter topics
+      - Idempotent processing
+      - Exactly-once limits ^
+
+  - id: rabbitmq
+    title: RabbitMQ and AMQP
+    level: core
+    interview: low
+    job: medium
+    needs: [messaging-basics]
+    tags: [messaging]
+    items:
+      - Exchanges and queues
+      - Listeners and acknowledgements
+      - AMQP 1.0 support ^
+
+  - id: jms
+    title: JMS
+    level: expert
+    interview: low
+    job: low
+    needs: [messaging-basics]
+    tags: [messaging]
+    items:
+      - JmsClient
+      - Legacy brokers
+
+  - id: outbox
+    title: Publishing events reliably (outbox)
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [kafka, tx.transactional]
+    tags: [messaging, transactions, distributed, microservices, interview-classic]
+    items:
+      - The dual write problem
+      - Outbox table
+      - Change data capture ^
+
+  - id: kafka-queues
+    title: Kafka share consumers
+    level: expert
+    interview: low
+    job: low
+    since: Boot 4.0
+    year: 2025
+    source: https://spring.io/blog/2025/11/20/spring-boot-4-0-0-available-now/
+    preview: true
+    needs: [kafka]
+    tags: [messaging, upgrade]
+    items:
+      - Queue-style consumption
+      - Current limits

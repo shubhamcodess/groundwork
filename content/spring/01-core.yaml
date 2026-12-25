@@ -1,0 +1,184 @@
+# Edit topics below. Field guide: content/README.md
+section: core
+title: Container and dependency injection
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 1, firstjob: 3}
+
+topics:
+  - id: why-spring
+    title: What Spring and Spring Boot are for
+    level: foundation
+    interview: high
+    job: medium
+    needs: [java.oop.abstract-interface]
+    tags: [spring, basics, interview-classic]
+    items:
+      - Framework and Boot compared
+      - Inversion of control
+      - Dependency injection idea
+
+  - id: beans-context
+    title: Beans and the application context
+    level: foundation
+    interview: high
+    job: high
+    needs: [why-spring]
+    tags: [spring, di, interview-classic]
+    items:
+      - Bean definition
+      - BeanFactory and ApplicationContext
+      - Container startup ^
+
+  - id: injection-types
+    title: Constructor, setter and field injection
+    level: foundation
+    interview: high
+    job: high
+    needs: [beans-context]
+    tags: [di, design, testing, interview-classic]
+    items:
+      - Constructor injection
+      - Setter injection
+      - Field injection and its problems
+      - Optional dependencies
+
+  - id: stereotypes
+    title: Component scanning and stereotypes
+    level: foundation
+    interview: high
+    job: high
+    needs: [beans-context]
+    tags: [di, basics, interview-classic]
+    items:
+      - "@Component"
+      - "@Service"
+      - "@Repository"
+      - "@Controller"
+      - Scan base packages
+
+  - id: java-config
+    title: "@Configuration and @Bean"
+    level: foundation
+    interview: medium
+    job: high
+    needs: [beans-context]
+    tags: [di, configuration]
+    items:
+      - "@Bean methods"
+      - Full and lite mode ^
+      - "@Import"
+
+  - id: qualifiers
+    title: Choosing between beans of one type
+    level: core
+    interview: medium
+    job: high
+    needs: [injection-types]
+    tags: [di, configuration]
+    items:
+      - "@Primary"
+      - "@Qualifier"
+      - Injecting lists and maps
+      - "@Fallback ^"
+
+  - id: scopes
+    title: Bean scopes
+    level: core
+    interview: high
+    job: medium
+    needs: [beans-context]
+    tags: [di, memory, interview-classic]
+    items:
+      - Singleton
+      - Prototype
+      - Request and session
+      - Prototype inside singleton ^
+
+  - id: lifecycle
+    title: Bean lifecycle
+    level: core
+    interview: high
+    job: medium
+    needs: [beans-context]
+    tags: [di, interview-classic]
+    items:
+      - Instantiate and populate
+      - "@PostConstruct and @PreDestroy"
+      - Aware interfaces ^
+      - Lazy beans
+
+  - id: post-processors
+    title: Bean and bean factory post-processors
+    level: advanced
+    interview: medium
+    job: low
+    needs: [lifecycle]
+    tags: [di, jvm]
+    items:
+      - BeanPostProcessor
+      - BeanFactoryPostProcessor
+      - Where proxies are added
+
+  - id: circular
+    title: Circular dependencies
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [injection-types]
+    tags: [di, design, debugging, interview-classic]
+    items:
+      - Why they happen
+      - Why Boot fails fast
+      - Ways to break them
+
+  - id: events
+    title: Application events
+    level: core
+    interview: medium
+    job: medium
+    needs: [beans-context]
+    tags: [events, design]
+    items:
+      - Publishing events
+      - "@EventListener"
+      - "@TransactionalEventListener ^"
+      - Ordering and async listeners ^
+
+  - id: spel
+    title: Spring Expression Language and resources
+    level: advanced
+    interview: low
+    job: medium
+    needs: [java-config]
+    tags: [configuration]
+    items:
+      - "@Value expressions"
+      - SpEL basics
+      - Resource loading
+      - Validation and type conversion
+
+  - id: programmatic-beans
+    title: Registering beans in code
+    level: expert
+    interview: low
+    job: low
+    since: Boot 4.0
+    year: 2025
+    source: https://spring.io/blog/2025/11/20/spring-boot-4-0-0-available-now/
+    needs: [java-config]
+    tags: [di, upgrade]
+    items:
+      - BeanRegistrar
+      - Conditional registration
+
+  - id: design-patterns
+    title: Design patterns inside Spring
+    level: core
+    interview: high
+    job: low
+    needs: [beans-context]
+    tags: [design, spring, interview-classic]
+    items:
+      - Singleton and factory
+      - Proxy
+      - Template method
+      - Observer and strategy

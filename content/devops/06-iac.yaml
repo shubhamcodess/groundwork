@@ -1,0 +1,32 @@
+# Edit topics below. Field guide: content/README.md
+section: iac
+title: Infrastructure as code
+roles: {backend: 1, fullstack: 1, lead: 2, devops: 3, firstjob: 1}
+
+topics:
+  - id: terraform
+    title: Terraform and OpenTofu
+    level: advanced
+    interview: medium
+    job: high
+    kind: tool
+    needs: [cicd.ci-concepts]
+    tags: [iac, devops, cloud]
+    items:
+      - Providers and resources
+      - State and remote state
+      - Plan and apply
+      - Modules
+      - Drift
+
+  - id: gitops
+    title: GitOps
+    level: expert
+    interview: low
+    job: medium
+    needs: [kubernetes.workloads, git.git-team]
+    tags: [devops, kubernetes, ci-cd]
+    items:
+      - The repository as the source of truth
+      - Argo CD and Flux
+      - Promotion between environments

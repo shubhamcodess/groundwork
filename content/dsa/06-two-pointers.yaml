@@ -1,0 +1,38 @@
+# Edit topics below. Field guide: content/README.md
+section: two-pointers
+title: Two pointers
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: pointers-opposite
+    title: Pointers from both ends
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [arrays.array-basics]
+    tags: [two-pointers, patterns, coding-exercise]
+    note: "Spot it: the input is sorted, or moving one end can only make things better or worse."
+    items:
+      - Two Sum II - Input Array Is Sorted [medium]
+      - 3Sum [medium] | https://leetcode.com/problems/3sum/
+      - 3Sum Closest [medium]
+      - 4Sum [medium]
+      - Container With Most Water [medium] | https://leetcode.com/problems/container-with-most-water/
+      - Trapping Rain Water [hard] | https://leetcode.com/problems/trapping-rain-water/
+      - Squares of a Sorted Array [easy]
+
+  - id: pointers-same
+    title: Pointers moving the same way
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [arrays.array-basics]
+    tags: [two-pointers, patterns, coding-exercise]
+    note: "Spot it: partition in place, or walk two sequences together."
+    items:
+      - Sort Colors [medium] | https://leetcode.com/problems/sort-colors/
+      - Is Subsequence [easy]
+      - Backspace String Compare [easy]
+      - Interval List Intersections [medium]

@@ -1,0 +1,7 @@
+# Settings for the Forward deployed engineering block. Blocks are shown in 'order'.
+title: Forward deployed engineering
+short: FDE
+order: 12
+checked_against:
+  - https://careerservices.fas.harvard.edu/blog/2026/08/01/forward-deployed-engineer-interview-the-definitive-2026-guide-fde/
+  - https://www.landed.jobs/articles/forward-deployed-engineer-interview

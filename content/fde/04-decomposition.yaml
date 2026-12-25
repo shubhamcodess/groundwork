@@ -1,0 +1,33 @@
+# Edit topics below. Field guide: content/README.md
+section: decomposition
+title: Decomposition and case rounds
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 1, fde: 3}
+
+topics:
+  - id: decomposition-method
+    title: Breaking down a vague problem
+    level: core
+    interview: high
+    job: high
+    needs: [discovery.discovery]
+    tags: [fde, communication, interview-classic]
+    items:
+      - Clarify before solving
+      - Split into parts that do not overlap
+      - Pick the first thing to test
+      - Summarise and check with the listener
+
+  - id: practice-cases
+    title: Practice cases
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [decomposition-method]
+    tags: [fde, case-study, interview-classic]
+    items:
+      - Cut emergency response times in a city
+      - Merge fraud checks from two acquired systems
+      - Plan an assistant for a regulated company
+      - Forecast stock for a retailer
+      - Route support tickets for a large product

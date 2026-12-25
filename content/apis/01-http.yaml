@@ -1,0 +1,62 @@
+# Edit topics below. Field guide: content/README.md
+section: http
+title: HTTP and APIs
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: http
+    title: HTTP in depth
+    level: foundation
+    interview: high
+    job: high
+    tags: [http, networking, interview-classic]
+    items:
+      - Methods and safety
+      - Status codes
+      - Headers and content types
+      - Cookies
+      - HTTP/2 and HTTP/3^
+      - TLS in the request path
+
+  - id: rest-design
+    title: REST API design
+    level: core
+    interview: high
+    job: high
+    needs: [http]
+    tags: [rest, design, interview-classic]
+    items:
+      - Resources and URLs
+      - Idempotency
+      - Pagination and filtering
+      - Versioning
+      - Error format
+      - OpenAPI documents
+
+  - id: other-styles
+    title: gRPC, GraphQL and realtime
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [rest-design]
+    tags: [api, http]
+    items:
+      - gRPC and protocol buffers
+      - GraphQL and the N+1 problem
+      - WebSockets
+      - Server-sent events
+      - Webhooks
+
+  - id: api-care
+    title: Keeping an API healthy
+    level: advanced
+    interview: medium
+    job: high
+    needs: [rest-design]
+    tags: [api, production]
+    items:
+      - Rate limits
+      - Idempotency keys
+      - Backward compatibility
+      - Contract tests
+      - Deprecation

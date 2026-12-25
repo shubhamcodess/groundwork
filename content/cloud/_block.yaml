@@ -1,0 +1,6 @@
+# Settings for the Cloud block. Blocks are shown in 'order'.
+title: Cloud
+short: Cloud
+order: 9
+checked_against:
+  - https://kubernetes.io/releases/

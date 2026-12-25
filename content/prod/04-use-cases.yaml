@@ -1,0 +1,104 @@
+# Edit topics below. Field guide: content/README.md
+section: use-cases
+title: Production use cases
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 2, firstjob: 1}
+note: "Practise each one as a story: what you saw, how you narrowed it down, what you changed."
+
+topics:
+  - id: slow-api
+    title: An API got slow
+    level: core
+    interview: high
+    job: high
+    kind: practice
+    needs: [performance.perf-method]
+    tags: [use-case, performance, debugging, interview-classic]
+    items:
+      - Check what changed
+      - Read traces and query plans
+      - Find N+1 and missing indexes
+      - Fix and verify
+
+  - id: memory-cpu
+    title: Memory keeps growing or CPU is pegged
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [performance.profiling]
+    tags: [use-case, jvm, debugging, interview-classic]
+    items:
+      - Take dumps safely
+      - Find the leak or hot loop
+      - Garbage collection logs
+      - Pool exhaustion
+
+  - id: duplicates
+    title: Duplicate orders or double charges
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [reliability.releases]
+    tags: [use-case, distributed, transactions, interview-classic]
+    items:
+      - Why retries duplicate
+      - Idempotency keys
+      - Unique constraints
+      - Reconciliation
+
+  - id: traffic-spike
+    title: A sudden traffic spike
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [reliability.readiness]
+    tags: [use-case, scalability, reliability]
+    items:
+      - Rate limits
+      - Queue and shed load
+      - Scale out
+      - Protect the database
+
+  - id: dependency-down
+    title: A dependency is failing
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [reliability.incidents]
+    tags: [use-case, reliability]
+    items:
+      - Timeouts and circuit breakers
+      - Fallbacks
+      - Retry storms
+      - Communicating status
+
+  - id: migration
+    title: Changing a live system
+    level: expert
+    interview: medium
+    job: high
+    kind: practice
+    needs: [reliability.releases]
+    tags: [use-case, database, architecture]
+    items:
+      - Expand and contract migrations
+      - Backfills
+      - Dual writes and their traps
+      - Switching traffic gradually
+
+  - id: data-fix
+    title: Fixing bad data in production
+    level: advanced
+    interview: medium
+    job: high
+    kind: practice
+    needs: [reliability.incidents]
+    tags: [use-case, database, production]
+    items:
+      - Stop the source
+      - Script, review and dry run
+      - Audit trail
+      - Prevent it again

@@ -1,0 +1,10 @@
+# Settings for the Databases block. Blocks are shown in 'order'.
+title: Databases
+short: Databases
+order: 3
+checked_against:
+  - https://www.postgresql.org/docs/current/index.html
+  - https://use-the-index-luke.com/sql
+  - https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/
+  - https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling.html
+  - https://meetassist.io/interview-questions/sql

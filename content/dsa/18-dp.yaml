@@ -1,0 +1,104 @@
+# Edit topics below. Field guide: content/README.md
+section: dp
+title: Dynamic programming
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: dp-intro
+    title: One dimensional DP
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [basics.recursion]
+    tags: [dp, patterns, interview-classic]
+    note: "Spot it: the answer for n is built from smaller answers."
+    items:
+      - Climbing Stairs [easy] | https://leetcode.com/problems/climbing-stairs/
+      - Min Cost Climbing Stairs [easy]
+      - House Robber [medium] | https://leetcode.com/problems/house-robber/
+      - House Robber II [medium] | https://leetcode.com/problems/house-robber-ii/
+      - Decode Ways [medium] | https://leetcode.com/problems/decode-ways/
+      - Word Break [medium] | https://leetcode.com/problems/word-break/
+      - Recursion with memory, then a table
+
+  - id: dp-grid
+    title: Grid DP
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [dp-intro]
+    tags: [dp, matrix, coding-exercise]
+    note: "Spot it: move through a grid collecting a best or a count."
+    items:
+      - Unique Paths [medium] | https://leetcode.com/problems/unique-paths/
+      - Minimum Path Sum [medium]
+      - Maximal Square [medium]
+      - Triangle [medium]
+
+  - id: dp-knapsack
+    title: Knapsack patterns
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [dp-intro]
+    tags: [dp, patterns, coding-exercise]
+    note: "Spot it: pick items to reach a total."
+    items:
+      - Coin Change [medium] | https://leetcode.com/problems/coin-change/
+      - Coin Change II [medium]
+      - Partition Equal Subset Sum [medium] | https://leetcode.com/problems/partition-equal-subset-sum/
+      - Target Sum [medium]
+      - Combination Sum IV [medium] | https://leetcode.com/problems/combination-sum-iv/
+      - Perfect Squares [medium]
+
+  - id: dp-sequence
+    title: Sequences and two strings
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [dp-intro]
+    tags: [dp, strings, patterns]
+    note: "Spot it: compare two sequences position by position."
+    items:
+      - Longest Increasing Subsequence [medium] | https://leetcode.com/problems/longest-increasing-subsequence/
+      - Longest Common Subsequence [medium] | https://leetcode.com/problems/longest-common-subsequence/
+      - Longest Palindromic Subsequence [medium] | https://leetcode.com/problems/longest-palindromic-subsequence/
+      - Edit Distance [medium]
+      - Interleaving String [medium]
+      - Distinct Subsequences [hard]
+
+  - id: dp-state
+    title: Buy, sell and other state machines
+    level: advanced
+    interview: medium
+    job: low
+    kind: practice
+    needs: [dp-intro]
+    tags: [dp, patterns, coding-exercise]
+    note: "Spot it: a small set of states that change step by step."
+    items:
+      - Best Time to Buy and Sell Stock II [medium]
+      - Best Time to Buy and Sell Stock with Cooldown [medium]
+      - Best Time to Buy and Sell Stock with Transaction Fee [medium]
+      - Best Time to Buy and Sell Stock III [hard]
+
+  - id: dp-hard
+    title: Tree, interval and bitmask DP
+    level: expert
+    interview: low
+    job: low
+    kind: practice
+    needs: [dp-sequence]
+    tags: [dp, algorithms]
+    note: "Spot it: the state is a subtree, a range or a set of used items."
+    items:
+      - House Robber III [medium]
+      - Burst Balloons [hard]
+      - Regular Expression Matching [hard]
+      - Longest Increasing Path in a Matrix [hard]
+      - Partition to K Equal Sum Subsets [medium]
+      - Digit DP

@@ -1,0 +1,36 @@
+# Edit topics below. Field guide: content/README.md
+section: hashing
+title: Hashing
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: hash-basics
+    title: Maps and sets
+    level: foundation
+    interview: high
+    job: high
+    needs: [basics.java-toolbox]
+    tags: [hashing, java-dsa, basics]
+    items:
+      - How a HashMap finds a key
+      - equals and hashCode together
+      - Frequency maps
+      - Seen sets
+      - LinkedHashMap and TreeMap
+
+  - id: hash-patterns
+    title: Hashing questions
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    needs: [hash-basics]
+    tags: [hashing, coding-exercise, interview-classic]
+    note: "Spot it: you keep asking whether you have seen something before."
+    items:
+      - Group Anagrams [medium] | https://leetcode.com/problems/group-anagrams/
+      - Top K Frequent Elements [medium] | https://leetcode.com/problems/top-k-frequent-elements/
+      - Longest Consecutive Sequence [medium]
+      - Insert Delete GetRandom O(1) [medium] | https://leetcode.com/problems/insert-delete-getrandom-o1/
+      - Intersection of Two Arrays [easy]
+      - Happy Number [easy]

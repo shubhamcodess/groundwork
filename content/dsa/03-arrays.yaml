@@ -1,0 +1,72 @@
+# Edit topics below. Field guide: content/README.md
+section: arrays
+title: Arrays and ArrayList
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: array-basics
+    title: Array traversal and in-place updates
+    level: foundation
+    interview: high
+    job: medium
+    kind: practice
+    needs: [basics.big-o]
+    tags: [arrays, coding-exercise]
+    note: "Spot it: change the array without extra space. Keep a write index and a read index."
+    items:
+      - Remove Duplicates from Sorted Array [easy]
+      - Remove Element [easy]
+      - Move Zeroes [easy]
+      - Merge Sorted Array [easy] | https://leetcode.com/problems/merge-sorted-array/
+      - Plus One [easy]
+      - Rotate Array [medium]
+
+  - id: array-first
+    title: Core array questions
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    needs: [array-basics]
+    tags: [arrays, interview-classic, coding-exercise]
+    note: "Spot it: one pass while remembering the best value so far."
+    items:
+      - Two Sum [easy] | https://leetcode.com/problems/two-sum/
+      - Best Time to Buy and Sell Stock [easy] | https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+      - Contains Duplicate [easy] | https://leetcode.com/problems/contains-duplicate/
+      - Majority Element [easy]
+      - Product of Array Except Self [medium] | https://leetcode.com/problems/product-of-array-except-self/
+      - Maximum Subarray [medium] | https://leetcode.com/problems/maximum-subarray/
+      - Maximum Product Subarray [medium] | https://leetcode.com/problems/maximum-product-subarray/
+
+  - id: index-as-key
+    title: Numbers from 1 to n and cyclic sort
+    level: core
+    interview: medium
+    job: low
+    kind: practice
+    needs: [array-basics]
+    tags: [arrays, patterns, coding-exercise]
+    note: "Spot it: values fall in a known range, so each value has a home index."
+    items:
+      - Missing Number [easy] | https://leetcode.com/problems/missing-number/
+      - Find All Numbers Disappeared in an Array [easy]
+      - Find All Duplicates in an Array [medium]
+      - Find the Duplicate Number [medium]
+      - First Missing Positive [hard] | https://leetcode.com/problems/first-missing-positive/
+
+  - id: matrix
+    title: Matrix and grid traversal
+    level: core
+    interview: medium
+    job: medium
+    kind: practice
+    needs: [array-basics]
+    tags: [matrix, coding-exercise]
+    note: "Spot it: walk a grid with row and column bounds, or layer by layer."
+    items:
+      - Valid Sudoku [medium] | https://leetcode.com/problems/valid-sudoku/
+      - Rotate Image [medium] | https://leetcode.com/problems/rotate-image/
+      - Spiral Matrix [medium] | https://leetcode.com/problems/spiral-matrix/
+      - Set Matrix Zeroes [medium] | https://leetcode.com/problems/set-matrix-zeroes/
+      - Game of Life [medium]

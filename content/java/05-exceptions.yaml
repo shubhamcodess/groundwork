@@ -1,0 +1,127 @@
+# Edit topics below. Field guide: content/README.md
+section: exceptions
+title: Exceptions
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 1, firstjob: 3}
+
+topics:
+  - id: hierarchy
+    title: Throwable hierarchy, errors and exceptions
+    level: foundation
+    interview: high
+    job: high
+    needs: [oop.inheritance]
+    tags: [errors, interview-classic]
+    items:
+      - Throwable
+      - Error
+      - Exception
+      - RuntimeException
+
+  - id: checked-unchecked
+    title: Checked compared with unchecked exceptions
+    level: foundation
+    interview: high
+    job: high
+    needs: [hierarchy]
+    tags: [errors, design, interview-classic]
+    items:
+      - Compiler rules
+      - When to use each
+      - Wrapping checked exceptions
+
+  - id: try-finally
+    title: try, catch, finally and multi-catch
+    level: foundation
+    interview: medium
+    job: high
+    needs: [hierarchy]
+    tags: [errors, syntax]
+    items:
+      - try and catch
+      - finally
+      - Multi-catch
+      - Return inside finally ^
+
+  - id: throw-custom
+    title: throw, throws and custom exceptions
+    level: core
+    interview: medium
+    job: high
+    needs: [checked-unchecked]
+    tags: [errors, design]
+    items:
+      - throw and throws
+      - Custom exception classes
+      - Error messages
+
+  - id: try-resources
+    title: try-with-resources and suppressed exceptions
+    level: core
+    interview: high
+    job: high
+    needs: [try-finally]
+    tags: [errors, io, interview-classic]
+    items:
+      - AutoCloseable
+      - Close order
+      - Suppressed exceptions ^
+
+  - id: override-rules
+    title: Exception rules when overriding
+    level: core
+    interview: medium
+    job: low
+    needs: [checked-unchecked]
+    tags: [errors, oop]
+    items:
+      - Narrower checked exceptions
+      - Unchecked exceptions
+
+  - id: chaining
+    title: Wrapping and chaining causes
+    level: core
+    interview: low
+    job: high
+    needs: [throw-custom]
+    tags: [errors, production]
+    items:
+      - Causes
+      - Keeping the stack trace
+
+  - id: npe-messages
+    title: Reading NullPointerException messages
+    level: foundation
+    interview: low
+    job: medium
+    since: Java 14
+    source: https://openjdk.org/projects/jdk/17/jeps-since-jdk-11
+    needs: [hierarchy]
+    tags: [errors, debugging]
+    items:
+      - Reading the message
+      - Objects.requireNonNull
+
+  - id: practices
+    title: Error handling practices and anti-patterns
+    level: advanced
+    interview: medium
+    job: high
+    needs: [chaining]
+    tags: [errors, design, production]
+    items:
+      - Catching too broadly
+      - Swallowed exceptions
+      - Logging once
+      - Error responses in services ^
+
+  - id: stack-traces
+    title: Reading stack traces
+    level: foundation
+    interview: medium
+    job: high
+    needs: [hierarchy]
+    tags: [debugging, errors]
+    items:
+      - Reading frames
+      - Caused by chains
+      - Finding your line

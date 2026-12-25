@@ -1,0 +1,82 @@
+# Edit topics below. Field guide: content/README.md
+section: security
+title: Security in Java code
+roles: {backend: 2, fullstack: 2, lead: 3, devops: 2, firstjob: 1}
+
+topics:
+  - id: secure-coding
+    title: Input validation and secure coding habits
+    level: core
+    interview: medium
+    job: high
+    needs: [exceptions.throw-custom]
+    tags: [security, design]
+    items:
+      - Validating input
+      - Least privilege
+      - Secrets out of code
+      - Injection risks
+
+  - id: deserialization
+    title: Unsafe deserialization
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [time-io-net.serialization]
+    tags: [security, io]
+    items:
+      - Why it is risky
+      - Filters
+      - Safer formats
+
+  - id: hashing-crypto
+    title: Hashing, encryption and the Java crypto APIs
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [secure-coding]
+    tags: [security]
+    items:
+      - Hashes and password hashing
+      - Symmetric encryption
+      - Public keys and signatures
+
+  - id: keystores-tls
+    title: Keystores, certificates and TLS
+    level: advanced
+    interview: low
+    job: medium
+    needs: [hashing-crypto]
+    tags: [security, networking, production]
+    items:
+      - Keystores and truststores
+      - Certificates
+      - Fixing TLS handshake errors ^
+
+  - id: kdf
+    title: Key derivation API
+    level: expert
+    interview: low
+    job: low
+    since: Java 25
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [hashing-crypto]
+    tags: [security, modern-java]
+    items:
+      - What a KDF does
+      - Using the API
+
+  - id: post-quantum
+    title: Post-quantum algorithms, and post-quantum TLS in 27
+    level: expert
+    interview: low
+    job: low
+    since: Java 24
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [keystores-tls]
+    tags: [security, modern-java]
+    items:
+      - ML-KEM and ML-DSA
+      - Hybrid TLS

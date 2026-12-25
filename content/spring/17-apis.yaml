@@ -1,0 +1,32 @@
+# Edit topics below. Field guide: content/README.md
+section: apis
+title: GraphQL and gRPC
+roles: {backend: 2, fullstack: 2, lead: 1, devops: 0, firstjob: 1}
+
+topics:
+  - id: graphql
+    title: Spring for GraphQL
+    level: advanced
+    interview: low
+    job: medium
+    needs: [web.controllers]
+    tags: [graphql, web, design]
+    items:
+      - Schema and resolvers
+      - Batch loading
+      - Security and limits ^
+
+  - id: grpc
+    title: gRPC in Spring Boot
+    level: advanced
+    interview: low
+    job: medium
+    since: Boot 4.1
+    year: 2026
+    source: https://www.infoq.com/news/2026/06/spring-boot-4-1/
+    needs: [web.controllers]
+    tags: [grpc, networking, microservices, upgrade]
+    items:
+      - Protocol buffers
+      - Server and client setup
+      - Streaming calls ^

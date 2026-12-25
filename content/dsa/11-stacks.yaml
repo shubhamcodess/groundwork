@@ -1,0 +1,54 @@
+# Edit topics below. Field guide: content/README.md
+section: stacks
+title: Stacks and queues
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: stack-basics
+    title: Stack and queue questions
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    needs: [basics.java-toolbox]
+    tags: [stack, queue, coding-exercise]
+    note: "Spot it: the latest item must be handled first, or items are handled in arrival order."
+    items:
+      - Valid Parentheses [easy] | https://leetcode.com/problems/valid-parentheses/
+      - Implement Queue using Stacks [easy] | https://leetcode.com/problems/implement-queue-using-stacks/
+      - Implement Stack using Queues [easy] | https://leetcode.com/problems/implement-stack-using-queues/
+      - Min Stack [medium] | https://leetcode.com/problems/min-stack/
+      - Design Circular Queue [medium] | https://leetcode.com/problems/design-circular-queue/
+
+  - id: expression-stack
+    title: Expressions and nested input
+    level: core
+    interview: medium
+    job: low
+    kind: practice
+    needs: [stack-basics]
+    tags: [stack, strings, coding-exercise]
+    note: "Spot it: nested brackets or operators with precedence."
+    items:
+      - Evaluate Reverse Polish Notation [medium] | https://leetcode.com/problems/evaluate-reverse-polish-notation/
+      - Decode String [medium]
+      - Simplify Path [medium]
+      - Asteroid Collision [medium] | https://leetcode.com/problems/asteroid-collision/
+      - Basic Calculator II [medium] | https://leetcode.com/problems/basic-calculator-ii/
+      - Basic Calculator [hard] | https://leetcode.com/problems/basic-calculator/
+
+  - id: monotonic-stack
+    title: Monotonic stack
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [stack-basics]
+    tags: [stack, patterns, coding-exercise]
+    note: "Spot it: the next or previous larger or smaller value for every item."
+    items:
+      - Next Greater Element I [easy]
+      - Daily Temperatures [medium] | https://leetcode.com/problems/daily-temperatures/
+      - Car Fleet [medium]
+      - Largest Rectangle in Histogram [hard] | https://leetcode.com/problems/largest-rectangle-in-histogram/
+      - Number of Visible People in a Queue [hard] | https://leetcode.com/problems/number-of-visible-people-in-a-queue/

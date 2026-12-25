@@ -1,0 +1,119 @@
+# Edit topics below. Field guide: content/README.md
+section: testing
+title: Testing Spring applications
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 2}
+
+topics:
+  - id: unit-vs-spring
+    title: Unit tests compared with Spring tests
+    level: foundation
+    interview: high
+    job: high
+    needs: [core.injection-types, java.testing.junit]
+    tags: [testing, design, basics, interview-classic]
+    items:
+      - Testing without Spring
+      - Test pyramid
+      - Spring TestContext caching ^
+
+  - id: boot-test
+    title: "@SpringBootTest"
+    level: core
+    interview: medium
+    job: high
+    needs: [unit-vs-spring]
+    tags: [testing]
+    items:
+      - Full context tests
+      - Web environment options
+      - Test properties and profiles
+
+  - id: slices
+    title: Test slices
+    level: core
+    interview: high
+    job: high
+    kind: practice
+    needs: [boot-test]
+    tags: [testing, interview-classic]
+    items:
+      - "@WebMvcTest"
+      - "@DataJpaTest"
+      - "@JsonTest and others ^"
+
+  - id: mock-mvc
+    title: MockMvc and RestTestClient
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [slices, web.controllers]
+    tags: [testing, rest, web]
+    items:
+      - MockMvc
+      - RestTestClient
+      - Asserting JSON
+      - WebTestClient
+
+  - id: mocking-beans
+    title: Replacing beans in tests
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [boot-test, java.testing.mockito]
+    tags: [testing, upgrade]
+    items:
+      - "@MockitoBean"
+      - "@MockitoSpyBean"
+      - Moving off @MockBean
+      - Test configuration
+
+  - id: testcontainers
+    title: Testcontainers
+    level: advanced
+    interview: medium
+    job: high
+    kind: practice
+    needs: [boot-test]
+    tags: [testing, database, tooling]
+    items:
+      - Real database in tests
+      - "@ServiceConnection"
+      - Reusing containers ^
+
+  - id: security-tests
+    title: Testing security rules
+    level: advanced
+    interview: low
+    job: medium
+    kind: practice
+    needs: [mock-mvc, security.authorization-rules]
+    tags: [testing, security]
+    items:
+      - "@WithMockUser"
+      - JWT test support
+
+  - id: test-data
+    title: Test data and transactions in tests
+    level: core
+    interview: low
+    job: medium
+    needs: [slices]
+    tags: [testing, database]
+    items:
+      - SQL scripts
+      - Rollback after tests
+      - Cleaning up
+
+  - id: contract-tests
+    title: Contract and architecture tests
+    level: expert
+    interview: low
+    job: medium
+    needs: [slices]
+    tags: [testing, microservices, design]
+    items:
+      - Spring Cloud Contract
+      - ArchUnit
+      - Module tests ^

@@ -1,0 +1,194 @@
+# Edit topics below. Field guide: content/README.md
+section: web
+title: REST APIs with Spring MVC
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 1, firstjob: 3}
+
+topics:
+  - id: dispatcher
+    title: How a request travels through MVC
+    level: core
+    interview: high
+    job: medium
+    needs: [core.stereotypes]
+    tags: [web, interview-classic]
+    items:
+      - DispatcherServlet
+      - Handler mapping
+      - Message conversion
+      - Servlet container threads
+
+  - id: controllers
+    title: Controllers and request mapping
+    level: foundation
+    interview: high
+    job: high
+    needs: [core.stereotypes]
+    tags: [web, rest, basics, interview-classic]
+    items:
+      - "@RestController and @Controller"
+      - Path and query parameters
+      - Request body
+      - ResponseEntity and status codes
+
+  - id: dto-mapping
+    title: DTOs, JSON and serialization
+    level: foundation
+    interview: medium
+    job: high
+    needs: [controllers]
+    tags: [web, rest, design]
+    items:
+      - Keep entities out of responses
+      - Jackson annotations
+      - Jackson 3 changes
+      - Date formats
+
+  - id: validation
+    title: Request validation
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [controllers]
+    tags: [web, rest, errors]
+    items:
+      - Bean Validation
+      - "@Valid and @Validated"
+      - Custom validators
+      - Validation errors
+
+  - id: exception-handling
+    title: Error handling and Problem Details
+    level: core
+    interview: high
+    job: high
+    needs: [controllers, java.exceptions.throw-custom]
+    tags: [web, rest, errors, interview-classic]
+    items:
+      - "@ExceptionHandler"
+      - "@ControllerAdvice"
+      - Problem Details format
+      - Unhandled errors as problems ^
+
+  - id: filters-interceptors
+    title: Filters and interceptors
+    level: core
+    interview: high
+    job: medium
+    needs: [dispatcher]
+    tags: [web, design, interview-classic]
+    items:
+      - Servlet filters
+      - HandlerInterceptor
+      - Which runs when
+
+  - id: rest-design
+    title: Pagination, idempotency and API design in Spring
+    level: core
+    interview: medium
+    job: high
+    needs: [controllers]
+    tags: [rest, design, performance]
+    items:
+      - Pageable requests
+      - Idempotent methods
+      - Idempotency keys ^
+      - Caching headers and ETags
+
+  - id: api-versioning
+    title: API versioning
+    level: advanced
+    interview: medium
+    job: medium
+    since: Boot 4.0
+    year: 2025
+    source: https://spring.io/blog/2025/11/20/spring-boot-4-0-0-available-now/
+    needs: [rest-design]
+    tags: [rest, design, upgrade]
+    items:
+      - Version by path, header or parameter
+      - Version attribute on mappings
+      - Client support
+      - Retiring versions ^
+
+  - id: openapi
+    title: API documentation with OpenAPI
+    level: core
+    interview: low
+    job: high
+    kind: tool
+    needs: [controllers]
+    tags: [rest, tooling]
+    items:
+      - springdoc
+      - Describing errors
+      - Generating clients ^
+
+  - id: files-streaming
+    title: File upload, download and streaming
+    level: core
+    interview: low
+    job: medium
+    needs: [controllers]
+    tags: [web, io, performance]
+    items:
+      - Multipart upload
+      - Size limits
+      - Streaming responses
+      - Server-sent events ^
+
+  - id: cors
+    title: CORS
+    level: core
+    interview: medium
+    job: high
+    needs: [controllers]
+    tags: [web, security]
+    items:
+      - Preflight requests
+      - Global and per-controller rules
+
+  - id: async-mvc
+    title: Async request handling
+    level: expert
+    interview: low
+    job: low
+    needs: [dispatcher, java.juc.completable-future]
+    tags: [web, async, concurrency]
+    items:
+      - Returning futures
+      - Async timeouts
+
+  - id: servlet-basics
+    title: HTTP and servlet basics under MVC
+    level: foundation
+    interview: medium
+    job: high
+    tags: [web, networking, basics, interview-classic]
+    items:
+      - Methods and status codes
+      - Headers
+      - Servlet and thread per request
+
+  - id: layering
+    title: "Layering a service: controller, service, repository"
+    level: foundation
+    interview: high
+    job: high
+    needs: [controllers]
+    tags: [design, architecture, interview-classic]
+    items:
+      - Layer responsibilities
+      - Package by feature
+      - Hexagonal style ^
+
+  - id: content-negotiation
+    title: Message converters and content negotiation
+    level: core
+    interview: low
+    job: medium
+    needs: [dispatcher]
+    tags: [web, rest]
+    items:
+      - Accept and content type
+      - Custom converters ^

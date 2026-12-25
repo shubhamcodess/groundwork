@@ -1,0 +1,66 @@
+# Edit topics below. Field guide: content/README.md
+section: upgrade
+title: Versions and upgrades
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 1, firstjob: 0}
+
+topics:
+  - id: boot-3
+    title: Moving from Boot 2 to Boot 3
+    level: core
+    interview: medium
+    job: high
+    since: Boot 3.0
+    year: 2022
+    needs: [boot.starters]
+    tags: [upgrade, production, interview-classic]
+    items:
+      - Java 17 baseline
+      - javax to jakarta
+      - Security configuration changes
+
+  - id: boot-4
+    title: Moving from Boot 3 to Boot 4
+    level: advanced
+    interview: medium
+    job: high
+    since: Boot 4.0
+    year: 2025
+    source: https://spring.io/blog/2025/11/20/spring-boot-4-0-0-available-now/
+    needs: [boot-3]
+    tags: [upgrade, production]
+    items:
+      - Modular starters
+      - Jackson 3
+      - Removed Undertow
+      - Test changes
+      - Renamed properties
+
+  - id: boot-4x
+    title: What 4.1 and 4.2 added
+    level: advanced
+    interview: low
+    job: medium
+    since: Boot 4.2
+    year: 2026
+    source: https://spring.io/blog/2026/11/19/spring-boot-4-2-0-available-now/
+    needs: [boot-4]
+    tags: [upgrade]
+    items:
+      - gRPC support
+      - Async context propagation
+      - AMQP 1.0
+      - RestTemplate deprecated
+
+  - id: null-safety
+    title: Null safety with JSpecify
+    level: expert
+    interview: low
+    job: low
+    since: Boot 4.0
+    year: 2025
+    source: https://spring.io/blog/2025/11/20/spring-boot-4-0-0-available-now/
+    needs: [boot-4]
+    tags: [upgrade, design]
+    items:
+      - Nullness annotations
+      - Checking them in the build ^

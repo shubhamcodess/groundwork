@@ -1,0 +1,37 @@
+# Edit topics below. Field guide: content/README.md
+section: heaps
+title: Heaps
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: heap-basics
+    title: Priority queues and top k
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    needs: [trees.tree-basics]
+    tags: [heap, patterns, coding-exercise]
+    note: "Spot it: the k largest or smallest, or always taking the best next item."
+    items:
+      - Last Stone Weight [easy]
+      - Kth Largest Element in a Stream [easy]
+      - Kth Largest Element in an Array [medium] | https://leetcode.com/problems/kth-largest-element-in-an-array/
+      - K Closest Points to Origin [medium] | https://leetcode.com/problems/k-closest-points-to-origin/
+      - Top K Frequent Words [medium]
+      - Find K Pairs with Smallest Sums [medium]
+
+  - id: heap-advanced
+    title: Merging and two heaps
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [heap-basics]
+    tags: [heap, patterns, coding-exercise]
+    note: "Spot it: several sorted streams, or a running median."
+    items:
+      - Task Scheduler [medium]
+      - Merge k Sorted Lists [hard] | https://leetcode.com/problems/merge-k-sorted-lists/
+      - Find Median from Data Stream [hard] | https://leetcode.com/problems/find-median-from-data-stream/
+      - Smallest Range Covering Elements from K Lists [hard]

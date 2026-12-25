@@ -1,0 +1,30 @@
+# Edit topics below. Field guide: content/README.md
+section: finetuning
+title: Fine-tuning
+roles: {backend: 1, fullstack: 1, lead: 1, devops: 0, firstjob: 0, aieng: 3, fde: 2}
+
+topics:
+  - id: when-to-tune
+    title: Prompt, retrieval or fine-tune
+    level: advanced
+    interview: high
+    job: medium
+    needs: [building-ai.rag]
+    tags: [ai, architecture, interview-classic]
+    items:
+      - What each one fixes
+      - Cost of keeping a tuned model
+      - Trying cheaper options first
+
+  - id: tuning-basics
+    title: Fine-tuning basics
+    level: expert
+    interview: medium
+    job: low
+    needs: [when-to-tune]
+    tags: [ai]
+    items:
+      - Preparing training data
+      - LoRA
+      - Distillation
+      - Comparing against the base model

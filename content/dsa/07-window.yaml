@@ -1,0 +1,39 @@
+# Edit topics below. Field guide: content/README.md
+section: window
+title: Sliding window
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: window-fixed
+    title: Fixed size windows
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [two-pointers.pointers-same]
+    tags: [sliding-window, patterns, coding-exercise]
+    note: "Spot it: every window of size k."
+    items:
+      - Maximum Average Subarray I [easy]
+      - Permutation in String [medium]
+      - Find All Anagrams in a String [medium] | https://leetcode.com/problems/find-all-anagrams-in-a-string/
+      - Sliding Window Maximum [hard] | https://leetcode.com/problems/sliding-window-maximum/
+      - Sliding Window Median [hard]
+
+  - id: window-variable
+    title: Windows that grow and shrink
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [window-fixed]
+    tags: [sliding-window, patterns, coding-exercise]
+    note: "Spot it: the longest or shortest contiguous part that meets a rule."
+    items:
+      - Longest Substring Without Repeating Characters [medium] | https://leetcode.com/problems/longest-substring-without-repeating-characters/
+      - Longest Repeating Character Replacement [medium] | https://leetcode.com/problems/longest-repeating-character-replacement/
+      - Minimum Size Subarray Sum [medium] | https://leetcode.com/problems/minimum-size-subarray-sum/
+      - Fruit Into Baskets [medium]
+      - Max Consecutive Ones III [medium]
+      - Subarray Product Less Than K [medium]
+      - Minimum Window Substring [hard] | https://leetcode.com/problems/minimum-window-substring/

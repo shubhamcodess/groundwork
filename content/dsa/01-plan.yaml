@@ -1,0 +1,92 @@
+# Edit topics below. Field guide: content/README.md
+section: plan
+title: How much DSA, and how to practise
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+note: "The counts are suggestions, not rules. Depth on each pattern matters more than the number solved."
+
+topics:
+  - id: starting-out
+    title: If you are starting out (0 to 1 year)
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    tags: [dsa-plan, coding-exercise]
+    items:
+      - Arrays, strings and hashing
+      - Stacks, queues and linked lists
+      - Binary search and simple trees
+      - About 80 to 100 problems, mostly easy
+
+  - id: early-career
+    title: At 1 to 3 years
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    tags: [dsa-plan, coding-exercise]
+    items:
+      - Two pointers and sliding window
+      - Trees, heaps, BFS and DFS
+      - Backtracking basics and one dimensional DP
+      - About 150 problems, easy and medium
+
+  - id: mid-career
+    title: At 3 to 6 years
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    tags: [dsa-plan, coding-exercise]
+    items:
+      - Graphs, topological sort and union find
+      - Knapsack and two string DP
+      - Monotonic stack and binary search on the answer
+      - About 150 to 200 problems, mostly medium
+
+  - id: senior
+    title: At 6 years and up, or for a lead role
+    level: foundation
+    interview: medium
+    job: low
+    kind: practice
+    tags: [dsa-plan, coding-exercise]
+    items:
+      - Keep the common patterns fresh
+      - 60 to 100 medium problems before interviews
+      - Explain trade-offs out loud
+      - Give more time to system design
+
+  - id: method
+    title: How to practise one problem
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    tags: [dsa-plan, interview-classic]
+    items:
+      - Restate it with an example
+      - Say the simple solution first
+      - Name the pattern before coding
+      - Write Java without autocomplete
+      - Test empty, one item and large inputs
+      - Solve it again after a week
+
+  - id: recognise
+    title: Recognising which pattern a question needs
+    level: core
+    interview: high
+    job: low
+    tags: [dsa-plan, patterns, interview-classic]
+    items:
+      - Sorted input points to binary search or two pointers
+      - Longest or shortest run points to a sliding window
+      - Subarray sum points to prefix sums with a map
+      - Next greater or smaller points to a monotonic stack
+      - Top k or kth points to a heap
+      - All combinations points to backtracking
+      - Count the ways or best value points to DP
+      - Order with prerequisites points to topological sort
+      - Connected groups points to union find or DFS
+      - Fewest steps points to BFS
+      - Minimise the maximum points to binary search on the answer

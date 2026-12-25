@@ -1,0 +1,66 @@
+# Edit topics below. Field guide: content/README.md
+section: search
+title: Binary search and sorting
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: sorting
+    title: Sorting algorithms
+    level: foundation
+    interview: medium
+    job: medium
+    needs: [basics.big-o]
+    tags: [sorting, algorithms, interview-classic]
+    items:
+      - Merge sort
+      - Quicksort
+      - Heap sort
+      - Counting and bucket sort^
+      - Stability
+      - What Arrays.sort does in Java
+
+  - id: binary-search
+    title: Binary search on a sorted list
+    level: foundation
+    interview: high
+    job: medium
+    kind: practice
+    needs: [basics.big-o]
+    tags: [binary-search, patterns, coding-exercise]
+    note: "Spot it: sorted data, or a yes or no test that flips only once."
+    items:
+      - Binary Search [easy] | https://leetcode.com/problems/binary-search/
+      - First Bad Version [easy]
+      - Search Insert Position [easy]
+      - Find First and Last Position of Element in Sorted Array [medium]
+      - Search a 2D Matrix [medium] | https://leetcode.com/problems/search-a-2d-matrix/
+      - Find Peak Element [medium]
+
+  - id: rotated-search
+    title: Rotated and unusual arrays
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [binary-search]
+    tags: [binary-search, coding-exercise]
+    note: "Spot it: one half is still sorted."
+    items:
+      - Find Minimum in Rotated Sorted Array [medium] | https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+      - Search in Rotated Sorted Array [medium] | https://leetcode.com/problems/search-in-rotated-sorted-array/
+      - Time Based Key-Value Store [medium]
+      - Median of Two Sorted Arrays [hard] | https://leetcode.com/problems/median-of-two-sorted-arrays/
+
+  - id: answer-search
+    title: Binary search on the answer
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [binary-search]
+    tags: [binary-search, patterns, coding-exercise]
+    note: "Spot it: minimise a maximum or maximise a minimum, and checking one guess is easy."
+    items:
+      - Koko Eating Bananas [medium]
+      - Capacity To Ship Packages Within D Days [medium]
+      - Split Array Largest Sum [hard]

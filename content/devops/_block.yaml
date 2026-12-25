@@ -1,0 +1,9 @@
+# Settings for the Git, CI/CD and containers block. Blocks are shown in 'order'.
+title: Git, CI/CD and containers
+short: DevOps
+order: 8
+checked_against:
+  - https://kubernetes.io/releases/
+  - https://docs.docker.com/engine/release-notes/29/
+  - https://github.blog/changelog/2026-09-03-github-actions-early-september-2026-updates/
+  - https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/

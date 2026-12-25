@@ -1,0 +1,175 @@
+# Edit topics below. Field guide: content/README.md
+section: functional
+title: Lambdas and streams
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 0, firstjob: 2}
+
+topics:
+  - id: lambdas
+    title: Lambda expressions and effectively final variables
+    level: core
+    interview: high
+    job: high
+    needs: [oop.abstract-interface]
+    tags: [functional, syntax, interview-classic]
+    items:
+      - Syntax
+      - Effectively final capture
+      - Target typing
+      - this inside a lambda ^
+
+  - id: functional-interfaces
+    title: Predicate, Function, Consumer, Supplier and custom ones
+    level: core
+    interview: high
+    job: high
+    needs: [lambdas]
+    tags: [functional, interview-classic]
+    items:
+      - Predicate
+      - Function
+      - Consumer
+      - Supplier
+      - BinaryOperator
+      - "@FunctionalInterface"
+
+  - id: method-refs
+    title: Method references
+    level: core
+    interview: medium
+    job: high
+    needs: [lambdas]
+    tags: [functional, syntax]
+    items:
+      - Static
+      - Bound instance
+      - Unbound instance
+      - Constructor
+
+  - id: optional
+    title: Optional and how to misuse it
+    level: core
+    interview: high
+    job: high
+    needs: [lambdas]
+    tags: [functional, design, errors, interview-classic]
+    items:
+      - Creating
+      - map and flatMap
+      - orElse and orElseGet
+      - Misuse as field or parameter
+
+  - id: streams-basics
+    title: Stream sources, intermediate and terminal operations
+    level: core
+    interview: high
+    job: high
+    needs: [functional-interfaces, collections.overview]
+    tags: [streams, functional, collections, interview-classic]
+    items:
+      - Creating streams
+      - filter and map
+      - sorted and distinct
+      - Terminal operations
+
+  - id: lazy
+    title: Laziness and short-circuiting
+    level: core
+    interview: medium
+    job: medium
+    needs: [streams-basics]
+    tags: [streams, performance]
+    items:
+      - Lazy intermediate steps
+      - Short-circuit operations
+
+  - id: flatmap-reduce
+    title: flatMap and reduce
+    level: core
+    interview: high
+    job: high
+    needs: [streams-basics]
+    tags: [streams, functional, interview-classic]
+    items:
+      - flatMap
+      - reduce with identity
+      - Combiner ^
+
+  - id: collectors
+    title: "Collectors: grouping, partitioning, toMap"
+    level: core
+    interview: high
+    job: high
+    needs: [streams-basics]
+    tags: [streams, collections, interview-classic]
+    items:
+      - toList and toMap
+      - groupingBy
+      - partitioningBy
+      - Downstream collectors
+      - Custom collector ^
+
+  - id: primitive-streams
+    title: Primitive streams
+    level: core
+    interview: low
+    job: medium
+    needs: [streams-basics]
+    tags: [streams, performance]
+    items:
+      - IntStream and friends
+      - Ranges
+      - Boxing
+
+  - id: parallel-streams
+    title: Parallel streams and when they hurt
+    level: advanced
+    interview: high
+    job: medium
+    needs: [streams-basics]
+    tags: [streams, concurrency, performance, interview-classic]
+    items:
+      - Common pool
+      - Splitting cost
+      - Ordering
+      - Shared state bugs
+
+  - id: gatherers
+    title: Stream gatherers
+    level: advanced
+    interview: low
+    job: low
+    since: Java 24
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [collectors]
+    tags: [streams, modern-java]
+    items:
+      - Built-in gatherers
+      - Writing one ^
+
+  - id: stream-pitfalls
+    title: Side effects, reuse and debugging of streams
+    level: advanced
+    interview: medium
+    job: high
+    needs: [streams-basics]
+    tags: [streams, debugging]
+    items:
+      - Side effects
+      - Reusing a stream
+      - Debugging with peek
+
+  - id: stream-exercises
+    title: Common stream coding exercises
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [collectors]
+    tags: [streams, coding-exercise, interview-classic]
+    items:
+      - Group employees
+      - Second highest value
+      - Frequency counts
+      - First non-repeated character
+      - Flatten lists

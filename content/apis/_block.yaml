@@ -1,0 +1,6 @@
+# Settings for the APIs, messaging and security block. Blocks are shown in 'order'.
+title: APIs, messaging and security
+short: APIs
+order: 7
+checked_against:
+  - https://github.com/OWASP/CheatSheetSeries/

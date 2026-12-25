@@ -1,0 +1,55 @@
+# Edit topics below. Field guide: content/README.md
+section: discovery
+title: Discovery and scoping
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 1, fde: 3}
+
+topics:
+  - id: discovery
+    title: Customer discovery
+    level: core
+    interview: high
+    job: high
+    needs: [role.what-fde-does]
+    tags: [fde, communication, interview-classic]
+    items:
+      - Questions about users, data and constraints
+      - Finding the real problem
+      - Mapping stakeholders
+      - Agreeing what success means
+
+  - id: scoping
+    title: Scoping and planning
+    level: advanced
+    interview: high
+    job: high
+    needs: [discovery]
+    tags: [fde, communication]
+    items:
+      - Thin end to end first version
+      - Cutting scope with reasons
+      - Risks and unknowns
+      - A 90 day delivery plan
+
+  - id: success-metrics
+    title: Measuring value
+    level: advanced
+    interview: medium
+    job: high
+    needs: [discovery]
+    tags: [fde, communication]
+    items:
+      - Baseline before building
+      - Business and quality metrics
+      - Reporting progress honestly
+
+  - id: saying-no
+    title: Saying no or not yet
+    level: advanced
+    interview: medium
+    job: high
+    needs: [scoping]
+    tags: [fde, communication]
+    items:
+      - Requests that break policy or security
+      - Offering another route
+      - Escalating early

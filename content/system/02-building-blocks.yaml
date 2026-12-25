@@ -1,0 +1,85 @@
+# Edit topics below. Field guide: content/README.md
+section: building-blocks
+title: Building blocks
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 2, firstjob: 1}
+
+topics:
+  - id: dns-cdn
+    title: DNS and content delivery
+    level: core
+    interview: medium
+    job: medium
+    needs: [basics.scalability]
+    tags: [system-design, networking]
+    items:
+      - How DNS resolves a name
+      - CDN caching
+      - Push and pull CDNs^
+      - Cache headers
+
+  - id: load-balancing
+    title: Load balancers and reverse proxies
+    level: core
+    interview: high
+    job: high
+    needs: [basics.scalability]
+    tags: [system-design, networking, interview-classic]
+    items:
+      - Layer 4 and layer 7
+      - Balancing methods
+      - Health checks
+      - Sticky sessions
+      - Reverse proxy
+
+  - id: caching
+    title: Caching
+    level: core
+    interview: high
+    job: high
+    needs: [basics.scalability]
+    tags: [system-design, caching, performance, interview-classic]
+    items:
+      - Where to cache
+      - Cache-aside and write-through
+      - Expiry and invalidation
+      - Hot keys and stampedes^
+
+  - id: data-choice
+    title: Choosing where data lives
+    level: core
+    interview: high
+    job: high
+    needs: [basics.scalability]
+    tags: [system-design, database]
+    items:
+      - Relational or document or key-value
+      - Object storage for files
+      - Search index
+      - Replicas and shards in a design
+
+  - id: queues
+    title: Queues and streams
+    level: advanced
+    interview: high
+    job: high
+    needs: [basics.scalability]
+    tags: [system-design, messaging, interview-classic]
+    items:
+      - Work queues
+      - Publish and subscribe
+      - Delivery guarantees
+      - Back pressure
+      - Dead letter queues
+
+  - id: api-gateway
+    title: API gateways and service discovery
+    level: advanced
+    interview: medium
+    job: high
+    needs: [load-balancing]
+    tags: [system-design, microservices]
+    items:
+      - Routing
+      - Authentication at the edge
+      - Request limits
+      - Service registry

@@ -1,0 +1,11 @@
+# Settings for the Spring and Spring Boot block. Blocks are shown in 'order'.
+title: Spring and Spring Boot
+short: Spring
+order: 2
+checked_against:
+  - https://docs.spring.io/spring-framework/reference/index.html
+  - https://docs.spring.io/spring-security/reference/7.0/whats-new.html
+  - https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide
+  - https://spring.io/blog/2026/11/19/spring-boot-4-2-0-available-now/
+  - https://meetassist.io/interview-questions/spring-boot
+  - https://www.springcertified.com/exam-guide

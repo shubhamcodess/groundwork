@@ -1,0 +1,110 @@
+# Edit topics below. Field guide: content/README.md
+section: basics
+title: Relational model and SQL basics
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 2, firstjob: 3}
+
+topics:
+  - id: what-db
+    title: What a database does and the main kinds
+    level: foundation
+    interview: medium
+    job: medium
+    tags: [database, basics, interview-classic]
+    items:
+      - Why not plain files
+      - Relational and non-relational
+      - Client and server
+      - Choosing a kind of store
+
+  - id: tables-keys
+    title: Tables, rows, columns and keys
+    level: foundation
+    interview: high
+    job: high
+    needs: [what-db]
+    tags: [database, basics, sql, interview-classic]
+    items:
+      - Primary key
+      - Foreign key
+      - Unique key
+      - Natural and surrogate keys ^
+
+  - id: ddl-dml
+    title: Creating and changing data
+    level: foundation
+    interview: medium
+    job: high
+    needs: [tables-keys]
+    tags: [sql, basics, interview-classic]
+    items:
+      - CREATE and ALTER
+      - INSERT, UPDATE, DELETE
+      - DELETE, TRUNCATE and DROP
+      - Upsert ^
+
+  - id: select-filter
+    title: SELECT, filtering and sorting
+    level: foundation
+    interview: high
+    job: high
+    kind: practice
+    needs: [tables-keys]
+    tags: [sql, basics]
+    items:
+      - WHERE
+      - ORDER BY
+      - LIMIT
+      - DISTINCT
+      - LIKE and IN
+
+  - id: null-logic
+    title: NULL and three-valued logic
+    level: foundation
+    interview: medium
+    job: high
+    needs: [select-filter]
+    tags: [sql, basics, debugging]
+    items:
+      - IS NULL
+      - NULL in comparisons
+      - COALESCE
+      - NULL in aggregates and NOT IN ^
+
+  - id: types
+    title: Choosing data types
+    level: foundation
+    interview: low
+    job: high
+    needs: [tables-keys]
+    tags: [database, types, design]
+    items:
+      - Numbers and money
+      - Text
+      - Dates and time zones
+      - Booleans and enums
+      - UUIDs as keys ^
+
+  - id: constraints
+    title: Constraints and integrity
+    level: core
+    interview: medium
+    job: high
+    needs: [tables-keys]
+    tags: [database, design]
+    items:
+      - NOT NULL
+      - CHECK
+      - Foreign key actions
+      - Deferrable constraints ^
+
+  - id: sql-vs-orm
+    title: SQL compared with an ORM
+    level: core
+    interview: medium
+    job: high
+    needs: [select-filter]
+    tags: [sql, orm, design, interview-classic]
+    items:
+      - What the ORM writes
+      - When to drop to SQL
+      - Logging generated SQL

@@ -1,0 +1,83 @@
+# Edit topics below. Field guide: content/README.md
+section: building-ai
+title: Building with models
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 2, firstjob: 1}
+
+topics:
+  - id: llm-basics
+    title: How language models work
+    level: core
+    interview: high
+    job: medium
+    tags: [ai, basics, interview-classic]
+    items:
+      - Tokens and context window
+      - Temperature
+      - Hallucination
+      - Cost and latency
+
+  - id: calling-models
+    title: Calling a model from code
+    level: core
+    interview: medium
+    job: high
+    needs: [llm-basics]
+    tags: [ai, api]
+    items:
+      - Prompts and roles
+      - Structured output
+      - Streaming
+      - Retries and limits
+
+  - id: rag
+    title: Retrieval augmented generation
+    level: advanced
+    interview: high
+    job: high
+    needs: [calling-models]
+    tags: [ai, database, search, interview-classic]
+    items:
+      - Chunking
+      - Embeddings
+      - Vector search
+      - Citing sources
+      - Measuring retrieval
+
+  - id: tools-agents
+    title: Tool use and agents
+    level: advanced
+    interview: medium
+    job: high
+    needs: [calling-models]
+    tags: [ai, api, architecture]
+    items:
+      - Function calling
+      - Agent loops
+      - Model Context Protocol
+      - Human approval steps
+
+  - id: evals
+    title: Testing AI features
+    level: advanced
+    interview: medium
+    job: high
+    needs: [calling-models]
+    tags: [ai, testing]
+    items:
+      - Test sets
+      - Automated grading
+      - Regression checks
+      - User feedback
+
+  - id: ai-production
+    title: AI features in production
+    level: expert
+    interview: medium
+    job: medium
+    needs: [rag, evals]
+    tags: [ai, production, security]
+    items:
+      - Guardrails
+      - Prompt injection defence
+      - Caching and cost
+      - Tracing model calls

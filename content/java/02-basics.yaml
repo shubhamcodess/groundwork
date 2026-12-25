@@ -1,0 +1,183 @@
+# Edit topics below. Field guide: content/README.md
+section: basics
+title: Language basics
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: variables-types
+    title: Variables and primitive types
+    level: foundation
+    interview: medium
+    job: high
+    needs: [setup.compile-run]
+    tags: [types, syntax, basics]
+    items:
+      - byte, short, int, long
+      - float and double
+      - char
+      - boolean
+      - Default values
+      - Local, instance and static variables
+
+  - id: casting
+    title: Type conversion, promotion and casting
+    level: foundation
+    interview: medium
+    job: medium
+    needs: [variables-types]
+    tags: [types, numbers]
+    items:
+      - Widening
+      - Narrowing
+      - Numeric promotion
+      - String to number parsing
+
+  - id: operators
+    title: Operators, precedence and short-circuiting
+    level: foundation
+    interview: low
+    job: high
+    needs: [variables-types]
+    tags: [syntax, basics]
+    items:
+      - Arithmetic
+      - Relational and logical
+      - Bitwise and shifts ^
+      - Ternary
+      - Increment and decrement
+      - Precedence
+
+  - id: overflow-precision
+    title: Integer overflow, floating point and precision
+    level: foundation
+    interview: medium
+    job: high
+    needs: [variables-types]
+    tags: [numbers, interview-classic]
+    items:
+      - Integer overflow
+      - Exact math methods
+      - Floating point error
+      - Comparing doubles
+
+  - id: var
+    title: Local variable type inference (var)
+    level: foundation
+    interview: low
+    job: high
+    since: Java 10
+    needs: [variables-types]
+    tags: [types, modern-java]
+    items:
+      - Where var works
+      - Where it does not
+      - Readability rules
+
+  - id: control-flow
+    title: Conditions and loops, labels, break and continue
+    level: foundation
+    interview: low
+    job: high
+    needs: [operators]
+    tags: [loops, syntax, basics]
+    items:
+      - if and else
+      - for loop
+      - Enhanced for loop
+      - while loop
+      - do-while loop
+      - break and continue
+      - Labelled break and continue ^
+
+  - id: switch-expr
+    title: Switch expressions and yield
+    level: foundation
+    interview: medium
+    job: high
+    since: Java 14
+    source: https://openjdk.org/projects/jdk/17/jeps-since-jdk-11
+    needs: [control-flow]
+    tags: [syntax, modern-java]
+    items:
+      - Classic switch and fall-through
+      - Arrow form
+      - yield
+      - Exhaustiveness ^
+
+  - id: arrays
+    title: Arrays, including multidimensional and jagged
+    level: foundation
+    interview: medium
+    job: high
+    needs: [control-flow]
+    tags: [data-structures, basics]
+    items:
+      - Declaring and initialising
+      - Length and bounds errors
+      - Multidimensional arrays
+      - Jagged arrays
+      - Copying arrays
+      - Sorting and binary search
+
+  - id: methods
+    title: Methods, overloading and varargs
+    level: foundation
+    interview: medium
+    job: high
+    needs: [control-flow]
+    tags: [syntax, basics]
+    items:
+      - Parameters and return types
+      - Overloading
+      - Varargs
+      - static methods
+
+  - id: pass-by-value
+    title: Pass-by-value with primitives and references
+    level: foundation
+    interview: high
+    job: high
+    needs: [methods]
+    tags: [memory, interview-classic]
+    items:
+      - Primitives
+      - Object references
+      - Reassignment inside a method
+
+  - id: recursion-stack
+    title: Recursion and the call stack
+    level: foundation
+    interview: medium
+    job: medium
+    needs: [methods]
+    tags: [algorithms, memory]
+    items:
+      - Base case
+      - Call stack frames
+      - StackOverflowError
+      - Recursion or a loop ^
+
+  - id: console-args
+    title: Command-line arguments and console input
+    level: foundation
+    interview: low
+    job: low
+    needs: [methods]
+    tags: [io, basics]
+    items:
+      - main arguments
+      - Scanner
+      - BufferedReader
+      - Formatted output
+
+  - id: conventions-javadoc
+    title: Naming conventions and Javadoc, including Markdown comments
+    level: foundation
+    interview: low
+    job: medium
+    needs: [methods]
+    tags: [design, tooling]
+    items:
+      - Naming rules
+      - Javadoc tags
+      - Markdown doc comments ^

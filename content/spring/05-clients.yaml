@@ -1,0 +1,72 @@
+# Edit topics below. Field guide: content/README.md
+section: clients
+title: Calling other services
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 1, firstjob: 2}
+
+topics:
+  - id: rest-client
+    title: RestClient
+    level: core
+    interview: medium
+    job: high
+    since: Boot 3.2
+    year: 2023
+    needs: [web.controllers]
+    tags: [rest, networking]
+    items:
+      - Fluent requests
+      - Error handling
+      - Interceptors
+      - Timeouts
+
+  - id: rest-template
+    title: RestTemplate and moving off it
+    level: core
+    interview: medium
+    job: high
+    needs: [rest-client]
+    tags: [rest, upgrade]
+    items:
+      - Where it is still used
+      - Deprecated in Boot 4.2
+      - Migrating calls
+
+  - id: http-interfaces
+    title: Declarative HTTP interface clients
+    level: advanced
+    interview: medium
+    job: medium
+    since: Boot 4.0
+    year: 2025
+    source: https://spring.io/blog/2025/11/20/spring-boot-4-0-0-available-now/
+    needs: [rest-client]
+    tags: [rest, design, microservices]
+    items:
+      - "@HttpExchange interfaces"
+      - "@ImportHttpServices groups"
+      - Compared with OpenFeign
+
+  - id: web-client
+    title: WebClient
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [rest-client]
+    tags: [rest, reactive, async]
+    items:
+      - Non-blocking calls
+      - Using it from MVC
+      - Streaming responses
+
+  - id: client-resilience
+    title: Timeouts, retries and connection pools
+    level: advanced
+    interview: high
+    job: high
+    needs: [rest-client]
+    tags: [resilience, networking, production, performance]
+    items:
+      - Connect and read timeouts
+      - Retry with backoff
+      - Connection pooling
+      - Blocking unsafe addresses ^

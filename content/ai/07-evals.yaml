@@ -1,0 +1,45 @@
+# Edit topics below. Field guide: content/README.md
+section: evals
+title: Evals and observability
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 1, firstjob: 1, aieng: 3, fde: 3}
+
+topics:
+  - id: eval-design
+    title: Designing evals
+    level: advanced
+    interview: high
+    job: high
+    needs: [building-ai.evals]
+    tags: [ai, testing, interview-classic]
+    items:
+      - Golden examples
+      - Code based checks
+      - Model graded checks
+      - Human review
+      - Tracking scores over releases
+
+  - id: agent-evals
+    title: Evaluating agents
+    level: advanced
+    interview: medium
+    job: high
+    needs: [eval-design]
+    tags: [ai, testing]
+    items:
+      - Task success
+      - Tool call accuracy
+      - Cost and steps per task
+      - Replaying traces
+
+  - id: ai-observability
+    title: Watching AI features in production
+    level: advanced
+    interview: medium
+    job: high
+    needs: [eval-design]
+    tags: [ai, observability, production]
+    items:
+      - Tracing every model call
+      - Token and latency dashboards
+      - User feedback
+      - Catching quality drift

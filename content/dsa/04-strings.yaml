@@ -1,0 +1,86 @@
+# Edit topics below. Field guide: content/README.md
+section: strings
+title: Strings
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+note: "Strings reuse other patterns. Sliding window, hashing, stacks, tries and DP each have their string questions in those sections."
+
+topics:
+  - id: string-basics
+    title: Strings in Java
+    level: foundation
+    interview: high
+    job: high
+    needs: [basics.java-toolbox]
+    tags: [strings, java-dsa, basics]
+    items:
+      - Immutability and StringBuilder
+      - charAt, substring and their cost
+      - Character counts in an int array
+      - ASCII and Unicode basics
+      - equals and compareTo
+
+  - id: string-easy
+    title: String warm-up questions
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    needs: [string-basics]
+    tags: [strings, coding-exercise, interview-classic]
+    note: "Spot it: counting characters answers most of these."
+    items:
+      - Reverse String [easy]
+      - Valid Anagram [easy] | https://leetcode.com/problems/valid-anagram/
+      - Ransom Note [easy] | https://leetcode.com/problems/ransom-note/
+      - First Unique Character in a String [easy]
+      - Longest Common Prefix [easy]
+      - Isomorphic Strings [easy]
+      - Roman to Integer [easy]
+
+  - id: string-palindrome
+    title: Palindrome questions
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [string-basics]
+    tags: [strings, two-pointers, coding-exercise]
+    note: "Spot it: compare from both ends, or grow outward from each centre."
+    items:
+      - Valid Palindrome [easy] | https://leetcode.com/problems/valid-palindrome/
+      - Valid Palindrome II [easy]
+      - Longest Palindromic Substring [medium] | https://leetcode.com/problems/longest-palindromic-substring/
+      - Palindromic Substrings [medium] | https://leetcode.com/problems/palindromic-substrings/
+
+  - id: string-build
+    title: Parsing and building strings
+    level: core
+    interview: medium
+    job: medium
+    kind: practice
+    needs: [string-basics]
+    tags: [strings, parsing, coding-exercise]
+    note: "Spot it: process one character at a time and track a small state."
+    items:
+      - Reverse Words in a String [medium]
+      - String to Integer (atoi) [medium]
+      - String Compression [medium]
+      - Encode and Decode Strings [medium] | https://leetcode.com/problems/encode-and-decode-strings/
+      - Zigzag Conversion [medium]
+      - Integer to English Words [hard] | https://leetcode.com/problems/integer-to-english-words/
+
+  - id: string-matching
+    title: Finding one string inside another
+    level: expert
+    interview: low
+    job: low
+    kind: practice
+    needs: [string-basics]
+    tags: [strings, algorithms]
+    note: "Spot it: repeated search for a pattern, where checking every position is too slow."
+    items:
+      - Find the Index of the First Occurrence in a String [easy]
+      - Repeated Substring Pattern [easy]
+      - Rabin-Karp rolling hash
+      - Knuth-Morris-Pratt prefix table
+      - Z algorithm

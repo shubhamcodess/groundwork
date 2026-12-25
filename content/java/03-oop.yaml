@@ -1,0 +1,241 @@
+# Edit topics below. Field guide: content/README.md
+section: oop
+title: Object-oriented programming
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 1, firstjob: 3}
+
+topics:
+  - id: classes-objects
+    title: Classes, objects and references
+    level: foundation
+    interview: high
+    job: high
+    needs: [basics.methods]
+    tags: [oop, interview-classic]
+    items:
+      - Fields and methods
+      - new and object creation
+      - References and null
+      - Object identity
+
+  - id: constructors-init
+    title: Constructors and initialization order
+    level: foundation
+    interview: high
+    job: high
+    needs: [classes-objects]
+    tags: [oop, interview-classic]
+    items:
+      - Default constructor
+      - Overloaded constructors
+      - Constructor chaining
+      - Static and instance blocks ^
+      - Initialization order ^
+
+  - id: this-super-static
+    title: this, super and static members
+    level: foundation
+    interview: medium
+    job: high
+    needs: [classes-objects]
+    tags: [oop, syntax]
+    items:
+      - this
+      - super
+      - Static fields
+      - Static methods
+      - When static hurts testing ^
+
+  - id: access-encapsulation
+    title: Access modifiers and encapsulation
+    level: foundation
+    interview: high
+    job: high
+    needs: [classes-objects]
+    tags: [oop, design]
+    items:
+      - private, package, protected, public
+      - Getters and setters
+      - Hiding state
+
+  - id: inheritance
+    title: Inheritance and method overriding
+    level: foundation
+    interview: high
+    job: high
+    needs: [classes-objects]
+    tags: [oop, interview-classic]
+    items:
+      - extends
+      - Overriding
+      - "@Override"
+      - super calls
+      - Single inheritance rule
+
+  - id: polymorphism
+    title: Polymorphism and dynamic dispatch
+    level: foundation
+    interview: high
+    job: high
+    needs: [inheritance]
+    tags: [oop, interview-classic]
+    items:
+      - Compile time and run time types
+      - Dynamic dispatch
+      - Upcasting and downcasting
+      - Field hiding ^
+
+  - id: overload-override
+    title: Overloading, overriding and hiding compared
+    level: core
+    interview: high
+    job: medium
+    needs: [polymorphism]
+    tags: [oop, interview-classic]
+    items:
+      - Overload resolution
+      - Override rules
+      - Method hiding
+      - Covariant return types ^
+
+  - id: abstract-interface
+    title: Abstract classes and interfaces
+    level: foundation
+    interview: high
+    job: high
+    needs: [inheritance]
+    tags: [oop, design, interview-classic]
+    items:
+      - Abstract classes
+      - Interfaces
+      - Choosing between them
+      - Multiple interfaces
+
+  - id: interface-methods
+    title: Default, static and private interface methods
+    level: core
+    interview: high
+    job: high
+    needs: [abstract-interface]
+    tags: [oop, modern-java]
+    items:
+      - default methods
+      - static methods
+      - private methods
+      - Diamond conflicts ^
+
+  - id: composition
+    title: Composition compared with inheritance
+    level: core
+    interview: high
+    job: high
+    needs: [inheritance]
+    tags: [design, oop]
+    items:
+      - Has-a and is-a
+      - Delegation
+      - Fragile base class ^
+
+  - id: final
+    title: final variables, methods and classes
+    level: foundation
+    interview: medium
+    job: high
+    needs: [inheritance]
+    tags: [oop, immutability]
+    items:
+      - final variables
+      - final methods
+      - final classes
+      - final is not immutable
+
+  - id: object-methods
+    title: "Object class: equals, hashCode, toString"
+    level: core
+    interview: high
+    job: high
+    needs: [inheritance]
+    tags: [oop, collections, interview-classic]
+    items:
+      - equals contract
+      - hashCode contract
+      - toString
+      - Keys in hash collections
+
+  - id: immutability
+    title: Writing immutable classes and defensive copies
+    level: core
+    interview: high
+    job: high
+    needs: [final, object-methods]
+    tags: [immutability, design, concurrency, interview-classic]
+    items:
+      - Final fields
+      - Defensive copies
+      - Immutable collections inside
+      - Why it helps threads ^
+
+  - id: copying
+    title: Shallow and deep copy, clone pitfalls
+    level: core
+    interview: medium
+    job: medium
+    needs: [object-methods]
+    tags: [memory, oop]
+    items:
+      - Shallow copy
+      - Deep copy
+      - clone and Cloneable
+      - Copy constructors
+
+  - id: nested-classes
+    title: Nested, inner, local and anonymous classes
+    level: core
+    interview: medium
+    job: medium
+    needs: [classes-objects]
+    tags: [oop, memory]
+    items:
+      - Static nested
+      - Inner
+      - Local
+      - Anonymous
+      - Hidden outer reference ^
+
+  - id: enums
+    title: Enums with fields and behaviour
+    level: core
+    interview: medium
+    job: high
+    needs: [classes-objects]
+    tags: [types, oop, design]
+    items:
+      - Constants
+      - Fields and constructors
+      - Per-constant methods
+      - valueOf and values
+      - Enum singleton ^
+
+  - id: marker-interfaces
+    title: Marker interfaces
+    level: core
+    interview: low
+    job: low
+    needs: [abstract-interface]
+    tags: [oop, design]
+    items:
+      - Serializable and Cloneable
+      - Markers or annotations ^
+
+  - id: flexible-constructors
+    title: Flexible constructor bodies
+    level: advanced
+    interview: low
+    job: low
+    since: Java 25
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [constructors-init]
+    tags: [oop, modern-java]
+    items:
+      - Statements before super
+      - Early field assignment

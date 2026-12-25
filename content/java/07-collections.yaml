@@ -1,0 +1,212 @@
+# Edit topics below. Field guide: content/README.md
+section: collections
+title: Collections
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 3}
+
+topics:
+  - id: overview
+    title: Collection and Map hierarchy
+    level: foundation
+    interview: high
+    job: high
+    needs: [oop.classes-objects]
+    tags: [collections, data-structures, interview-classic]
+    items:
+      - Collection
+      - List, Set, Queue
+      - Map
+
+  - id: array-linked-list
+    title: ArrayList compared with LinkedList
+    level: core
+    interview: high
+    job: high
+    needs: [overview]
+    tags: [collections, data-structures, performance, interview-classic]
+    items:
+      - ArrayList growth
+      - LinkedList nodes
+      - Access and insert cost
+      - Removing while looping
+
+  - id: sets
+    title: HashSet, LinkedHashSet and TreeSet
+    level: core
+    interview: high
+    job: high
+    needs: [overview, oop.object-methods]
+    tags: [collections, data-structures, interview-classic]
+    items:
+      - HashSet
+      - LinkedHashSet
+      - TreeSet
+      - Set operations
+
+  - id: hashmap-internals
+    title: "HashMap internals: hashing, collisions, trees, resizing"
+    level: advanced
+    interview: high
+    job: medium
+    needs: [sets]
+    tags: [collections, data-structures, memory, interview-classic]
+    items:
+      - Buckets and hashing
+      - Collisions
+      - Treeified bins ^
+      - Load factor and resize
+      - Mutable keys
+
+  - id: linked-hashmap
+    title: LinkedHashMap and building an LRU cache
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [hashmap-internals]
+    tags: [collections, coding-exercise]
+    items:
+      - Insertion and access order
+      - removeEldestEntry
+      - LRU cache exercise
+
+  - id: treemap
+    title: TreeMap and NavigableMap
+    level: core
+    interview: medium
+    job: medium
+    needs: [overview]
+    tags: [collections, data-structures]
+    items:
+      - Sorted keys
+      - floor and ceiling
+      - Range views
+
+  - id: queues
+    title: Queue, Deque and ArrayDeque
+    level: core
+    interview: medium
+    job: medium
+    needs: [overview]
+    tags: [collections, data-structures]
+    items:
+      - Queue methods
+      - Deque as a stack
+      - ArrayDeque
+
+  - id: priority-queue
+    title: PriorityQueue and heaps
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    needs: [queues]
+    tags: [collections, data-structures, algorithms, coding-exercise]
+    items:
+      - Heap basics
+      - Custom comparator
+      - Top K problems
+
+  - id: iterators
+    title: Iterators, fail-fast and concurrent modification
+    level: core
+    interview: high
+    job: high
+    needs: [overview]
+    tags: [collections, concurrency, interview-classic]
+    items:
+      - Iterator
+      - ListIterator
+      - ConcurrentModificationException
+      - Fail-fast and weakly consistent ^
+
+  - id: ordering
+    title: Comparable and Comparator
+    level: core
+    interview: high
+    job: high
+    needs: [overview]
+    tags: [collections, interview-classic]
+    items:
+      - Comparable
+      - Comparator
+      - Comparator chaining
+      - Consistency with equals ^
+
+  - id: utilities
+    title: Collections and Arrays utility methods
+    level: foundation
+    interview: low
+    job: high
+    needs: [overview]
+    tags: [collections, basics]
+    items:
+      - sort and reverse
+      - binarySearch
+      - frequency and nCopies
+      - Arrays.asList traps
+
+  - id: immutable-collections
+    title: Immutable factories and unmodifiable views
+    level: core
+    interview: medium
+    job: high
+    since: Java 9
+    needs: [overview]
+    tags: [collections, immutability]
+    items:
+      - List.of and Map.of
+      - copyOf
+      - Unmodifiable views
+
+  - id: sequenced
+    title: Sequenced collections
+    level: core
+    interview: low
+    job: medium
+    since: Java 21
+    year: 2023
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    needs: [overview]
+    tags: [collections, modern-java]
+    items:
+      - getFirst and getLast
+      - reversed
+      - Sequenced maps
+
+  - id: special-maps
+    title: EnumMap, WeakHashMap and IdentityHashMap
+    level: advanced
+    interview: low
+    job: low
+    needs: [hashmap-internals]
+    tags: [collections, memory]
+    items:
+      - EnumMap
+      - WeakHashMap
+      - IdentityHashMap
+
+  - id: choosing
+    title: Choosing a collection by cost
+    level: core
+    interview: high
+    job: high
+    needs: [array-linked-list, sets]
+    tags: [collections, performance, design, interview-classic]
+    items:
+      - Big-O of each
+      - Ordering needs
+      - Thread safety needs
+      - Memory cost ^
+
+  - id: custom-iterable
+    title: Writing your own Iterable and Iterator
+    level: core
+    interview: low
+    job: low
+    kind: practice
+    needs: [iterators]
+    tags: [collections, design]
+    items:
+      - Iterable
+      - Iterator state
+      - for-each support

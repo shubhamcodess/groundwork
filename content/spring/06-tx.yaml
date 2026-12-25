@@ -1,0 +1,81 @@
+# Edit topics below. Field guide: content/README.md
+section: tx
+title: JDBC and transactions
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 2}
+
+topics:
+  - id: datasource
+    title: DataSource and connection pooling
+    level: core
+    interview: medium
+    job: high
+    needs: [boot.properties, java.time-io-net.jdbc-tx-pool]
+    tags: [database, performance, production]
+    items:
+      - HikariCP settings
+      - Multiple data sources ^
+      - Lazy connections ^
+
+  - id: jdbc-client
+    title: JdbcTemplate and JdbcClient
+    level: core
+    interview: low
+    job: medium
+    needs: [datasource]
+    tags: [database, sql]
+    items:
+      - Queries and row mapping
+      - Named parameters
+      - Batch updates
+
+  - id: transactional
+    title: "@Transactional basics"
+    level: core
+    interview: high
+    job: high
+    needs: [datasource, aop.concepts]
+    tags: [database, transactions, interview-classic]
+    items:
+      - Where to put it
+      - Commit and rollback
+      - Read-only transactions
+      - Programmatic transactions ^
+
+  - id: propagation
+    title: Propagation and isolation
+    level: advanced
+    interview: high
+    job: medium
+    needs: [transactional]
+    tags: [database, transactions, interview-classic]
+    items:
+      - REQUIRED and REQUIRES_NEW
+      - NESTED and the rest ^
+      - Isolation levels
+      - Unexpected rollback errors
+
+  - id: tx-pitfalls
+    title: Transaction pitfalls
+    level: advanced
+    interview: high
+    job: high
+    needs: [transactional, aop.proxies]
+    tags: [database, transactions, debugging, performance, interview-classic]
+    items:
+      - Self-invocation
+      - Checked exceptions do not roll back
+      - Long transactions
+      - Remote calls inside transactions
+
+  - id: migrations
+    title: Schema migrations
+    level: core
+    interview: low
+    job: high
+    kind: tool
+    needs: [datasource]
+    tags: [database, production, build]
+    items:
+      - Flyway
+      - Liquibase
+      - Zero-downtime changes ^

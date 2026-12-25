@@ -1,0 +1,54 @@
+# Edit topics below. Field guide: content/README.md
+section: reactive
+title: Reactive Spring
+roles: {backend: 2, fullstack: 1, lead: 2, devops: 0, firstjob: 0}
+
+topics:
+  - id: reactive-basics
+    title: Reactive programming and Project Reactor
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [java.functional.streams-basics]
+    tags: [reactive, async, functional]
+    items:
+      - Mono and Flux
+      - Backpressure
+      - Operators
+      - Schedulers ^
+
+  - id: webflux
+    title: Spring WebFlux
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [reactive-basics, web.controllers]
+    tags: [reactive, web, design, interview-classic]
+    items:
+      - Annotated and functional endpoints
+      - Never block the event loop
+      - When to choose it
+
+  - id: reactive-testing
+    title: Testing and debugging reactive code
+    level: expert
+    interview: low
+    job: low
+    needs: [webflux]
+    tags: [reactive, testing, debugging]
+    items:
+      - StepVerifier
+      - WebTestClient
+      - Reading reactive stack traces
+
+  - id: websockets
+    title: WebSockets and STOMP
+    level: advanced
+    interview: low
+    job: low
+    needs: [web.controllers]
+    tags: [web, networking, async]
+    items:
+      - Handshake
+      - Messaging over STOMP
+      - Scaling connections ^

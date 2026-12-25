@@ -1,0 +1,142 @@
+# Edit topics below. Field guide: content/README.md
+section: querying
+title: Querying with SQL
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 2}
+
+topics:
+  - id: joins
+    title: Joins
+    level: foundation
+    interview: high
+    job: high
+    kind: practice
+    needs: [basics.select-filter]
+    tags: [sql, basics, interview-classic]
+    items:
+      - Inner join
+      - Left, right and full joins
+      - Self join
+      - Cross join
+      - Join conditions compared with filters
+
+  - id: query-order
+    title: The order a query is evaluated in
+    level: core
+    interview: high
+    job: medium
+    needs: [basics.select-filter]
+    tags: [sql, basics, interview-classic]
+    items:
+      - FROM and WHERE
+      - GROUP BY and HAVING
+      - SELECT and ORDER BY
+      - Why aliases fail in WHERE
+
+  - id: aggregation
+    title: Aggregation and grouping
+    level: foundation
+    interview: high
+    job: high
+    kind: practice
+    needs: [basics.select-filter]
+    tags: [sql, basics, interview-classic]
+    items:
+      - COUNT, SUM, AVG
+      - GROUP BY
+      - HAVING compared with WHERE
+      - Conditional aggregation ^
+
+  - id: subqueries
+    title: Subqueries and set operations
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [joins, aggregation]
+    tags: [sql, interview-classic]
+    items:
+      - Scalar and correlated
+      - EXISTS compared with IN
+      - UNION and UNION ALL
+      - INTERSECT and EXCEPT ^
+
+  - id: case-functions
+    title: CASE and common functions
+    level: foundation
+    interview: medium
+    job: high
+    needs: [basics.select-filter]
+    tags: [sql, basics, strings]
+    items:
+      - CASE
+      - String functions
+      - Date and time functions
+      - Casting
+
+  - id: ctes
+    title: Common table expressions
+    level: core
+    interview: high
+    job: high
+    kind: practice
+    needs: [subqueries]
+    tags: [sql, interview-classic]
+    items:
+      - WITH queries
+      - Recursive queries ^
+      - Readability
+
+  - id: window-functions
+    title: Window functions
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    needs: [aggregation]
+    tags: [sql, interview-classic, coding-exercise]
+    items:
+      - ROW_NUMBER, RANK, DENSE_RANK
+      - PARTITION BY
+      - Running totals
+      - LAG and LEAD
+      - Frames ^
+
+  - id: sql-exercises
+    title: Classic SQL interview exercises
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [window-functions]
+    tags: [sql, coding-exercise, interview-classic]
+    items:
+      - Second highest salary
+      - Find and remove duplicates
+      - Top N per group
+      - Gaps and streaks ^
+      - Pivot rows to columns
+
+  - id: views-routines
+    title: Views, functions, procedures and triggers
+    level: core
+    interview: medium
+    job: low
+    needs: [subqueries]
+    tags: [sql, database, design, interview-classic]
+    items:
+      - Views
+      - Materialized views
+      - Stored procedures
+      - Triggers and their risks
+
+  - id: merge-temp
+    title: MERGE, temporary tables and bulk logic
+    level: advanced
+    interview: low
+    job: medium
+    needs: [subqueries]
+    tags: [sql, performance]
+    items:
+      - MERGE and upsert
+      - Temporary tables
+      - Set based compared with row by row

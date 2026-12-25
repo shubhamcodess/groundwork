@@ -1,0 +1,58 @@
+# Edit topics below. Field guide: content/README.md
+section: python
+title: Python for AI work
+roles: {backend: 1, fullstack: 1, lead: 0, devops: 1, firstjob: 1, aieng: 3, fde: 3}
+
+topics:
+  - id: python-basics
+    title: Python for Java developers
+    level: foundation
+    interview: high
+    job: high
+    tags: [python, basics]
+    items:
+      - Types and type hints
+      - Lists, dicts and comprehensions
+      - Classes and dataclasses
+      - Exceptions and context managers
+
+  - id: python-projects
+    title: Projects and tooling
+    level: core
+    interview: low
+    job: high
+    kind: tool
+    needs: [python-basics]
+    tags: [python, tooling]
+    items:
+      - Virtual environments
+      - Dependencies with uv or pip
+      - Testing with pytest
+      - Formatting and linting
+
+  - id: python-async
+    title: Async and APIs in Python
+    level: core
+    interview: medium
+    job: high
+    needs: [python-basics]
+    tags: [python, api]
+    items:
+      - async and await
+      - HTTP clients
+      - FastAPI
+      - Pydantic validation
+
+  - id: python-data
+    title: Working with data
+    level: core
+    interview: high
+    job: high
+    kind: practice
+    needs: [python-basics]
+    tags: [python, data]
+    items:
+      - Reading CSV and JSON
+      - pandas basics
+      - Cleaning messy input
+      - Notebooks

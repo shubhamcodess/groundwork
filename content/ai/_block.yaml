@@ -1,0 +1,10 @@
+# Settings for the AI-era engineering block. Blocks are shown in 'order'.
+title: AI engineering
+short: AI
+order: 11
+checked_against:
+  - https://github.com/microsoft/generative-ai-for-beginners
+  - https://spring.io/blog/2026/06/12/spring-ai-2-0-0-GA-available-now/
+  - https://blog.modelcontextprotocol.io/posts/2026-07-28/
+  - https://genai.owasp.org/resource/owasp-genai-llm-top-10-
+  - https://github.com/Ralpberry-Labs/developer-roadmap-ai

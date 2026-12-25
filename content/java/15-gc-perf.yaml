@@ -1,0 +1,196 @@
+# Edit topics below. Field guide: content/README.md
+section: gc-perf
+title: Garbage collection and performance
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 3, firstjob: 0}
+
+topics:
+  - id: gc-basics
+    title: Reachability, GC roots and generations
+    level: core
+    interview: high
+    job: high
+    needs: [jvm.memory-areas]
+    roles: {backend: 3, fullstack: 2, lead: 3, devops: 3, firstjob: 1}
+    tags: [memory, jvm, interview-classic]
+    items:
+      - Reachability
+      - GC roots
+      - Young and old generation
+      - Minor and full collections
+
+  - id: references
+    title: Strong, soft, weak and phantom references
+    level: advanced
+    interview: medium
+    job: low
+    needs: [gc-basics]
+    tags: [memory, jvm]
+    items:
+      - Strong
+      - Soft
+      - Weak
+      - Phantom
+      - Cleaner ^
+
+  - id: collectors
+    title: Serial, Parallel, G1, ZGC and Shenandoah
+    level: advanced
+    interview: high
+    job: medium
+    needs: [gc-basics]
+    tags: [memory, performance, jvm, interview-classic]
+    items:
+      - Serial
+      - Parallel
+      - G1
+      - ZGC
+      - Shenandoah
+      - Choosing one
+
+  - id: gc-defaults
+    title: "Recent GC changes: generational ZGC and G1 as default everywhere"
+    level: expert
+    interview: low
+    job: medium
+    since: Java 27
+    year: 2026
+    source: https://www.infoworld.com/article/4202901/jdk-27-the-new-features-of-java-27.html
+    needs: [collectors]
+    tags: [jvm, upgrade]
+    items:
+      - Generational ZGC
+      - G1 as default everywhere
+      - Generational Shenandoah
+
+  - id: heap-flags
+    title: Heap sizing and common JVM flags
+    level: advanced
+    interview: medium
+    job: high
+    needs: [gc-basics]
+    tags: [performance, production, tooling]
+    items:
+      - Xms and Xmx
+      - Metaspace limits
+      - Percentage flags
+      - Heap dump on error
+
+  - id: containers
+    title: JVM memory and CPU limits in containers
+    level: advanced
+    interview: medium
+    job: high
+    needs: [heap-flags]
+    tags: [performance, production, memory]
+    items:
+      - Container awareness
+      - Memory beyond the heap
+      - CPU limits and pool sizes
+      - OOM kills
+
+  - id: gc-logs
+    title: Reading GC logs
+    level: expert
+    interview: medium
+    job: medium
+    needs: [collectors]
+    tags: [debugging, performance, production]
+    items:
+      - Turning logs on
+      - Pause times
+      - Allocation rate
+      - Tuning loop
+
+  - id: oom-leaks
+    title: Memory leaks and the kinds of OutOfMemoryError
+    level: advanced
+    interview: high
+    job: high
+    needs: [gc-basics]
+    tags: [memory, debugging, production, interview-classic]
+    items:
+      - Heap space
+      - Metaspace
+      - Unbounded caches
+      - Listener and ThreadLocal leaks
+
+  - id: heap-dumps
+    title: Heap dumps and leak analysis
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [oom-leaks]
+    tags: [memory, debugging, production]
+    items:
+      - Taking a dump
+      - Dominator tree
+      - Finding the leak path
+
+  - id: thread-dumps
+    title: Thread dumps and stuck applications
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [concurrency.liveness]
+    tags: [concurrency, debugging, production, interview-classic]
+    items:
+      - Taking a dump
+      - Reading states
+      - Spotting deadlocks
+      - Virtual thread dumps ^
+
+  - id: jfr
+    title: Java Flight Recorder and Mission Control
+    level: expert
+    interview: medium
+    job: medium
+    kind: tool
+    since: Java 11
+    needs: [thread-dumps]
+    tags: [debugging, performance, tooling]
+    items:
+      - Recording
+      - Events
+      - Reading in Mission Control
+
+  - id: profiling
+    title: CPU and allocation profiling, async-profiler
+    level: expert
+    interview: medium
+    job: medium
+    kind: tool
+    needs: [jfr]
+    tags: [performance, tooling]
+    items:
+      - Sampling
+      - Flame graphs
+      - Allocation profiles
+
+  - id: jdk-tools
+    title: jcmd, jstack, jmap and jstat
+    level: advanced
+    interview: low
+    job: medium
+    kind: tool
+    needs: [jvm.memory-areas]
+    tags: [tooling, debugging, production]
+    items:
+      - jcmd
+      - jstack
+      - jmap
+      - jstat
+
+  - id: jmh
+    title: Benchmarking with JMH
+    level: expert
+    interview: low
+    job: low
+    kind: tool
+    needs: [jvm.jit]
+    tags: [performance, testing]
+    items:
+      - Warm-up
+      - Dead code removal
+      - Forks

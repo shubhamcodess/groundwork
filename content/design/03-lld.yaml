@@ -1,0 +1,81 @@
+# Edit topics below. Field guide: content/README.md
+section: lld
+title: Low-level design rounds
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 2}
+
+topics:
+  - id: lld-method
+    title: How to run a design round
+    level: core
+    interview: high
+    job: medium
+    needs: [principles.solid]
+    tags: [lld, communication, interview-classic]
+    items:
+      - Ask what is in scope
+      - List the entities and actions
+      - Sketch classes and interfaces
+      - Walk through one flow
+      - Cover concurrency and errors
+
+  - id: lld-starter
+    title: Starter design problems
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [lld-method]
+    tags: [lld, coding-exercise, interview-classic]
+    items:
+      - Parking lot
+      - Library system
+      - Vending machine
+      - Tic-tac-toe
+      - Deck of cards
+      - Logger
+
+  - id: lld-mid
+    title: Common design problems
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [lld-starter]
+    tags: [lld, coding-exercise]
+    items:
+      - Elevator system
+      - Splitting shared expenses
+      - Movie ticket booking
+      - Food delivery order flow
+      - Snake and ladder
+      - Chess
+
+  - id: lld-concurrent
+    title: Designs with concurrency
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [lld-method]
+    tags: [lld, concurrency, coding-exercise, interview-classic]
+    items:
+      - Rate limiter
+      - LRU cache with expiry
+      - Thread-safe queue
+      - Job scheduler
+      - Connection pool
+      - Pub-sub in memory
+
+  - id: machine-coding
+    title: Machine coding rounds
+    level: advanced
+    interview: medium
+    job: low
+    kind: practice
+    needs: [lld-starter]
+    tags: [lld, coding-exercise, testing]
+    items:
+      - Working code in 60 to 90 minutes
+      - Project layout
+      - A few meaningful tests
+      - Explaining what you left out

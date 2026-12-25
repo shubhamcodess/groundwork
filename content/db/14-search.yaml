@@ -1,0 +1,56 @@
+# Edit topics below. Field guide: content/README.md
+section: search
+title: Search and vector databases
+roles: {backend: 3, fullstack: 2, lead: 2, devops: 0, firstjob: 2}
+
+topics:
+  - id: search-basics
+    title: How search engines index text
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [basics.what-db]
+    tags: [search, data-structures]
+    items:
+      - Inverted index
+      - Analyzers and tokens
+      - Relevance scoring
+
+  - id: elasticsearch
+    title: Elasticsearch and OpenSearch
+    level: advanced
+    interview: low
+    job: medium
+    needs: [search-basics]
+    tags: [search, database, distributed]
+    items:
+      - Mappings
+      - Queries and filters
+      - Aggregations
+      - Shards and replicas
+      - Keeping it in sync ^
+
+  - id: vector-basics
+    title: Vector search
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [basics.what-db]
+    tags: [ai, search, database]
+    items:
+      - Embeddings
+      - Similarity measures
+      - Approximate search indexes
+      - Hybrid search ^
+
+  - id: pgvector
+    title: pgvector and vector stores
+    level: expert
+    interview: low
+    job: medium
+    needs: [vector-basics]
+    tags: [ai, search, database]
+    items:
+      - pgvector
+      - HNSW and IVFFlat
+      - Choosing a vector store

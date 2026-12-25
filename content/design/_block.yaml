@@ -1,0 +1,7 @@
+# Settings for the Code design block. Blocks are shown in 'order'.
+title: Code design
+short: Design
+order: 5
+checked_against:
+  - https://github.com/iluwatar/java-design-patterns
+  - https://github.com/donnemartin/system-design-primer

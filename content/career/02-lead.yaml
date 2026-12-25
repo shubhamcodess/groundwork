@@ -1,0 +1,56 @@
+# Edit topics below. Field guide: content/README.md
+section: lead
+title: Lead skills
+roles: {backend: 1, fullstack: 1, lead: 3, devops: 0, firstjob: 1}
+
+topics:
+  - id: tech-leading
+    title: Leading technical work
+    level: advanced
+    interview: medium
+    job: high
+    needs: [interviews.stories]
+    tags: [lead, communication]
+    items:
+      - Breaking work down
+      - Estimating
+      - Managing risk
+      - Unblocking others
+
+  - id: reviews-mentoring
+    title: Code review and mentoring
+    level: advanced
+    interview: medium
+    job: high
+    needs: [interviews.stories]
+    tags: [lead, communication]
+    items:
+      - Kind and specific comments
+      - Teaching by pairing
+      - Feedback conversations
+
+  - id: stakeholders
+    title: Working with stakeholders
+    level: expert
+    interview: medium
+    job: high
+    needs: [tech-leading]
+    tags: [lead, communication]
+    items:
+      - Trade-offs in plain words
+      - Saying no with options
+      - Status updates
+      - Written proposals
+
+  - id: architecture-ownership
+    title: Owning architecture
+    level: expert
+    interview: medium
+    job: medium
+    needs: [tech-leading]
+    tags: [lead, architecture]
+    items:
+      - Direction and standards
+      - Paying down debt
+      - Build or buy
+      - Cost awareness

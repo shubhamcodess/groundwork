@@ -1,0 +1,146 @@
+# Edit topics below. Field guide: content/README.md
+section: boot
+title: Spring Boot fundamentals and configuration
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 2, firstjob: 3}
+
+topics:
+  - id: create-project
+    title: Creating and running a Boot app
+    level: foundation
+    interview: medium
+    job: high
+    kind: tool
+    needs: [core.why-spring]
+    tags: [basics, build, tooling]
+    items:
+      - Spring Initializr
+      - "@SpringBootApplication"
+      - Running the jar
+      - Embedded server
+
+  - id: starters
+    title: Starters and dependency management
+    level: foundation
+    interview: high
+    job: high
+    needs: [create-project]
+    tags: [build, spring]
+    items:
+      - Starter poms
+      - Bill of materials
+      - Modular starters in Boot 4
+      - Overriding versions ^
+
+  - id: auto-config
+    title: How auto-configuration works
+    level: advanced
+    interview: high
+    job: medium
+    needs: [starters, core.java-config]
+    tags: [spring, debugging, interview-classic]
+    items:
+      - Conditions
+      - "@ConditionalOnMissingBean"
+      - Reading the conditions report
+      - Excluding auto-configuration
+
+  - id: custom-starter
+    title: Writing your own starter
+    level: expert
+    interview: medium
+    job: low
+    kind: practice
+    needs: [auto-config]
+    tags: [spring, design, build]
+    items:
+      - AutoConfiguration imports file
+      - Configuration metadata
+      - Testing with a context runner ^
+
+  - id: properties
+    title: Properties, YAML and binding
+    level: foundation
+    interview: medium
+    job: high
+    needs: [create-project]
+    tags: [configuration, basics]
+    items:
+      - application.properties and YAML
+      - "@Value"
+      - "@ConfigurationProperties"
+      - Validation of properties
+
+  - id: precedence
+    title: Where configuration comes from, in order
+    level: core
+    interview: medium
+    job: high
+    needs: [properties]
+    tags: [configuration, production, debugging]
+    items:
+      - Environment variables
+      - Command line
+      - Config files and imports
+      - Relaxed binding ^
+
+  - id: profiles
+    title: Profiles
+    level: foundation
+    interview: medium
+    job: high
+    needs: [properties]
+    tags: [configuration, production]
+    items:
+      - Profile files
+      - "@Profile"
+      - Profile groups ^
+
+  - id: secrets
+    title: Secrets and external configuration
+    level: advanced
+    interview: low
+    job: high
+    needs: [precedence]
+    tags: [configuration, security, production]
+    items:
+      - No secrets in the repo
+      - Config trees
+      - Vault and cloud secret stores ^
+
+  - id: runners-startup
+    title: Startup hooks and failure analysis
+    level: core
+    interview: low
+    job: medium
+    needs: [create-project]
+    tags: [spring, debugging]
+    items:
+      - ApplicationRunner and CommandLineRunner
+      - Startup failure messages
+      - Startup timing ^
+
+  - id: logging
+    title: Logging in Boot
+    level: core
+    interview: low
+    job: high
+    needs: [properties, java.build.logging]
+    tags: [production, debugging]
+    items:
+      - Log levels
+      - Logback settings
+      - Structured logging
+      - Log correlation ids
+
+  - id: devtools
+    title: Developer tools and local services
+    level: foundation
+    interview: low
+    job: medium
+    kind: tool
+    needs: [create-project]
+    tags: [tooling, testing]
+    items:
+      - DevTools restart
+      - Docker Compose support
+      - Service connections ^

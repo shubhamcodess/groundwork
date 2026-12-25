@@ -1,0 +1,6 @@
+# Settings for the Frontend essentials block. Blocks are shown in 'order'.
+title: Frontend essentials
+short: Frontend
+order: 14
+checked_against:
+  - https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license

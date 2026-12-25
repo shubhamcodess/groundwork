@@ -1,0 +1,94 @@
+# Edit topics below. Field guide: content/README.md
+section: testing
+title: Testing Java code
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 2, firstjob: 2}
+
+topics:
+  - id: junit
+    title: Unit tests with JUnit 5 and 6
+    level: foundation
+    interview: medium
+    job: high
+    kind: practice
+    needs: [basics.methods]
+    tags: [testing, basics]
+    items:
+      - Test methods
+      - Lifecycle hooks
+      - Assertions
+      - Nested tests
+
+  - id: assertions
+    title: Readable assertions with AssertJ
+    level: core
+    interview: low
+    job: high
+    kind: tool
+    needs: [junit]
+    tags: [testing]
+    items:
+      - Fluent assertions
+      - Collection checks
+      - Exception checks
+
+  - id: parameterized
+    title: Parameterized tests
+    level: core
+    interview: low
+    job: medium
+    kind: practice
+    needs: [junit]
+    tags: [testing]
+    items:
+      - Value sources
+      - Method sources
+
+  - id: mockito
+    title: Mocks and stubs with Mockito
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [junit]
+    tags: [testing, design]
+    items:
+      - Mocks and stubs
+      - Verifying calls
+      - Argument captors
+      - Over-mocking ^
+
+  - id: testable
+    title: Writing testable code
+    level: core
+    interview: medium
+    job: high
+    needs: [mockito, oop.composition]
+    tags: [testing, design]
+    items:
+      - Dependency injection by hand
+      - Seams
+      - Clocks and randomness
+
+  - id: coverage
+    title: Coverage tools and their limits
+    level: core
+    interview: low
+    job: medium
+    needs: [junit]
+    tags: [testing, tooling]
+    items:
+      - Line and branch coverage
+      - What coverage misses
+      - Mutation testing ^
+
+  - id: concurrency-tests
+    title: Testing concurrent code
+    level: expert
+    interview: low
+    job: medium
+    needs: [juc.executors, junit]
+    tags: [testing, concurrency]
+    items:
+      - Repeatable timing
+      - Latches in tests
+      - Stress testing

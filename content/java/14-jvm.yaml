@@ -1,0 +1,203 @@
+# Edit topics below. Field guide: content/README.md
+section: jvm
+title: Inside the JVM
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 2, firstjob: 1}
+
+topics:
+  - id: bytecode
+    title: Bytecode and class files
+    level: advanced
+    interview: medium
+    job: low
+    needs: [setup.jdk-jre-jvm]
+    tags: [jvm]
+    items:
+      - class file structure
+      - javap
+      - Stack machine ^
+
+  - id: class-loading
+    title: Class loading, linking, initialization and class loaders
+    level: advanced
+    interview: high
+    job: medium
+    needs: [bytecode]
+    tags: [jvm, interview-classic]
+    items:
+      - Loading, linking, initialization
+      - Loader hierarchy
+      - Parent delegation
+      - Custom loaders ^
+
+  - id: class-errors
+    title: ClassNotFoundException compared with NoClassDefFoundError
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [class-loading]
+    tags: [jvm, debugging, errors]
+    items:
+      - ClassNotFoundException
+      - NoClassDefFoundError
+      - Finding the missing jar
+
+  - id: memory-areas
+    title: Heap, stacks, metaspace and other memory areas
+    level: core
+    interview: high
+    job: high
+    needs: [setup.jdk-jre-jvm]
+    tags: [jvm, memory, interview-classic]
+    items:
+      - Heap
+      - Thread stacks
+      - Metaspace
+      - Code cache ^
+      - Off-heap ^
+
+  - id: object-layout
+    title: Object layout and compact object headers
+    level: expert
+    interview: low
+    job: low
+    since: Java 25
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [memory-areas]
+    tags: [jvm, memory, performance]
+    items:
+      - Object headers
+      - Compressed pointers
+      - Compact headers
+      - Measuring size ^
+
+  - id: jit
+    title: JIT compilation, inlining and escape analysis
+    level: expert
+    interview: medium
+    job: medium
+    needs: [bytecode]
+    tags: [jvm, performance]
+    items:
+      - Interpreter, C1, C2
+      - Inlining
+      - Escape analysis
+      - Deoptimization ^
+
+  - id: reflection
+    title: Reflection and method handles
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [class-loading]
+    tags: [jvm, design]
+    items:
+      - Reading members
+      - Invoking methods
+      - Method handles
+      - Access rules ^
+
+  - id: annotations
+    title: Annotations and annotation processing
+    level: core
+    interview: medium
+    job: high
+    needs: [oop.abstract-interface]
+    tags: [types, tooling]
+    items:
+      - Built-in annotations
+      - Custom annotations
+      - Retention and target
+      - Annotation processors ^
+
+  - id: proxies
+    title: Dynamic proxies and how frameworks use them
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [reflection]
+    tags: [jvm, design]
+    items:
+      - Dynamic proxy
+      - Interface and class proxies
+      - Why self-calls skip them ^
+
+  - id: ffm
+    title: Foreign Function and Memory API
+    level: expert
+    interview: low
+    job: low
+    since: Java 22
+    year: 2024
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [memory-areas]
+    tags: [jvm, memory]
+    items:
+      - Memory segments
+      - Calling native code
+      - Replacing JNI
+
+  - id: startup-aot
+    title: "Faster startup: class data sharing and ahead-of-time caches"
+    level: expert
+    interview: low
+    job: medium
+    since: Java 24
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [class-loading]
+    tags: [jvm, performance, production]
+    items:
+      - Class data sharing
+      - AOT cache
+      - Training runs
+
+  - id: native-image
+    title: Native images with GraalVM
+    level: expert
+    interview: low
+    job: medium
+    needs: [startup-aot]
+    tags: [jvm, performance, build]
+    items:
+      - Closed world
+      - Reflection config
+      - Trade-offs
+
+  - id: class-file-api
+    title: Class-File API
+    level: expert
+    interview: low
+    job: low
+    since: Java 24
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [bytecode]
+    tags: [jvm, tooling]
+    items:
+      - Reading classes
+      - Writing classes
+
+  - id: agents
+    title: Java agents and instrumentation
+    level: expert
+    interview: low
+    job: low
+    needs: [class-loading]
+    tags: [jvm, production]
+    items:
+      - premain and agentmain
+      - Byte-code changes
+      - How monitoring tools use them
+
+  - id: vector-api
+    title: Vector API
+    level: expert
+    interview: low
+    job: low
+    preview: true
+    needs: [jit]
+    tags: [performance, jvm]
+    items:
+      - SIMD basics
+      - Incubator status

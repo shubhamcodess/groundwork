@@ -1,0 +1,54 @@
+# Edit topics below. Field guide: content/README.md
+section: context
+title: Prompt and context engineering
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 1, firstjob: 1, aieng: 3, fde: 3}
+
+topics:
+  - id: prompting
+    title: Writing prompts that hold up
+    level: foundation
+    interview: medium
+    job: high
+    tags: [ai, basics]
+    items:
+      - Clear task and audience
+      - Examples
+      - Constraints and format
+      - Testing changes against cases
+
+  - id: structured-output
+    title: Structured output
+    level: core
+    interview: medium
+    job: high
+    needs: [prompting]
+    tags: [ai, api]
+    items:
+      - JSON schemas
+      - Validating and retrying
+      - Refusals and partial answers
+
+  - id: context-management
+    title: Managing context
+    level: advanced
+    interview: high
+    job: high
+    needs: [prompting]
+    tags: [ai, architecture, interview-classic]
+    items:
+      - What goes into the window
+      - Trimming and summarising
+      - Retrieval instead of stuffing
+      - Prompt caching
+
+  - id: agent-memory
+    title: Memory for assistants
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [context-management]
+    tags: [ai, architecture]
+    items:
+      - Short and long term memory
+      - What to store
+      - Forgetting and privacy

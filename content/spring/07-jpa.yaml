@@ -1,0 +1,159 @@
+# Edit topics below. Field guide: content/README.md
+section: jpa
+title: JPA, Hibernate and Spring Data
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 3}
+
+topics:
+  - id: orm-basics
+    title: ORM, JPA, Hibernate and Spring Data JPA
+    level: foundation
+    interview: high
+    job: high
+    needs: [boot.properties]
+    tags: [database, orm, interview-classic]
+    items:
+      - What each one is
+      - When plain SQL is better
+      - Entity basics
+      - Id generation
+
+  - id: repositories
+    title: Repositories and query methods
+    level: foundation
+    interview: high
+    job: high
+    needs: [orm-basics]
+    tags: [database, orm, basics]
+    items:
+      - JpaRepository
+      - Derived queries
+      - "@Query and native queries"
+      - Projections
+      - Paging and slices
+
+  - id: relationships
+    title: Entity relationships
+    level: core
+    interview: high
+    job: high
+    needs: [orm-basics]
+    tags: [database, orm, design, interview-classic]
+    items:
+      - One to many and many to one
+      - Many to many
+      - Cascades and orphan removal
+      - Owning side
+
+  - id: fetching
+    title: Lazy and eager loading
+    level: core
+    interview: high
+    job: high
+    needs: [relationships]
+    tags: [database, orm, performance, debugging, interview-classic]
+    items:
+      - Fetch types
+      - LazyInitializationException
+      - Open session in view
+
+  - id: n-plus-one
+    title: The N+1 query problem
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [fetching]
+    tags: [database, orm, performance, interview-classic]
+    items:
+      - Spotting it in logs
+      - Join fetch
+      - Entity graphs
+      - Batch size
+
+  - id: context
+    title: Persistence context and entity states
+    level: advanced
+    interview: high
+    job: medium
+    needs: [orm-basics, tx.transactional]
+    tags: [database, orm, interview-classic]
+    items:
+      - Entity states
+      - Dirty checking
+      - Flush
+      - merge and persist
+      - First-level cache
+
+  - id: locking
+    title: Optimistic and pessimistic locking
+    level: advanced
+    interview: high
+    job: medium
+    needs: [context]
+    tags: [database, orm, concurrency, transactions, interview-classic]
+    items:
+      - "@Version"
+      - Lock modes
+      - Handling conflicts
+
+  - id: dynamic-queries
+    title: Specifications and dynamic queries
+    level: advanced
+    interview: low
+    job: medium
+    needs: [repositories]
+    tags: [database, orm, design]
+    items:
+      - Specifications
+      - Criteria and Querydsl ^
+      - Filtering and sorting safely
+
+  - id: second-level-cache
+    title: Second-level and query caches
+    level: expert
+    interview: medium
+    job: low
+    needs: [context]
+    tags: [database, orm, caching, performance]
+    items:
+      - When it helps
+      - Providers
+      - Invalidation risks
+
+  - id: bulk
+    title: Bulk writes and large reads
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [context]
+    tags: [database, orm, performance]
+    items:
+      - JDBC batching
+      - Bulk updates
+      - Streaming results
+      - Keyset pagination ^
+
+  - id: auditing
+    title: Auditing and soft deletes
+    level: core
+    interview: low
+    job: medium
+    needs: [repositories]
+    tags: [database, orm, design]
+    items:
+      - Created and modified fields
+      - Soft delete choices
+
+  - id: aot-repositories
+    title: Ahead-of-time repositories
+    level: expert
+    interview: low
+    job: low
+    since: Boot 4.0
+    year: 2025
+    source: https://spring.io/blog/2025/11/20/spring-boot-4-0-0-available-now/
+    needs: [repositories]
+    tags: [database, performance, upgrade]
+    items:
+      - Generated query code
+      - Turning it off ^

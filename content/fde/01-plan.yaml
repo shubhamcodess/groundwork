@@ -1,0 +1,46 @@
+# Edit topics below. Field guide: content/README.md
+section: plan
+title: Your FDE plan
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 1, fde: 3}
+note: "The weeks and days are a suggestion. Move faster where you already have the skill."
+
+topics:
+  - id: ninety-days
+    title: A 90 day skill plan
+    level: foundation
+    interview: high
+    job: high
+    tags: [fde, career]
+    items:
+      - "Days 1 to 30: Python, SQL, APIs and one cloud"
+      - "Days 31 to 60: model calls, RAG, agents and evals"
+      - "Days 61 to 90: ship one end to end project"
+      - Write up what you built and measured
+
+  - id: six-weeks
+    title: A six week interview plan
+    level: foundation
+    interview: high
+    job: low
+    tags: [fde, career, interview-classic]
+    items:
+      - "Week 1: project stories and why this role"
+      - "Week 2: practical Python and SQL"
+      - "Week 3: enterprise system design"
+      - "Week 4: timed case rounds out loud"
+      - "Week 5: customer role plays and behavioural stories"
+      - "Week 6: two full mock loops"
+
+  - id: portfolio
+    title: A project that shows the job
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    needs: [ninety-days]
+    tags: [fde, ai, career]
+    items:
+      - A real messy data source
+      - A working assistant or pipeline
+      - An evaluation with numbers
+      - A short demo and a written handover

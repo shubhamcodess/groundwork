@@ -1,0 +1,168 @@
+# Edit topics below. Field guide: content/README.md
+section: concurrency
+title: Concurrency basics
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 0, firstjob: 1}
+
+topics:
+  - id: processes-threads
+    title: Processes, threads and the thread lifecycle
+    level: core
+    interview: high
+    job: high
+    needs: [oop.abstract-interface]
+    tags: [concurrency, interview-classic]
+    items:
+      - Process and thread
+      - Thread states
+      - Context switching
+
+  - id: creating-threads
+    title: "Creating threads: Thread, Runnable, Callable"
+    level: core
+    interview: high
+    job: medium
+    needs: [processes-threads]
+    tags: [concurrency, interview-classic]
+    items:
+      - Thread
+      - Runnable
+      - Callable
+      - start and run
+
+  - id: interruption
+    title: Interruption and cancellation
+    level: advanced
+    interview: high
+    job: medium
+    needs: [creating-threads]
+    tags: [concurrency, errors]
+    items:
+      - Interrupt flag
+      - InterruptedException
+      - Cooperative cancellation
+
+  - id: races
+    title: Race conditions, atomicity and visibility
+    level: core
+    interview: high
+    job: high
+    needs: [creating-threads]
+    tags: [concurrency, interview-classic]
+    items:
+      - Check then act
+      - Lost updates
+      - Visibility
+      - Atomicity
+
+  - id: synchronized
+    title: synchronized and intrinsic locks
+    level: core
+    interview: high
+    job: high
+    needs: [races]
+    tags: [concurrency, interview-classic]
+    items:
+      - Object monitors
+      - Methods and blocks
+      - Reentrancy
+      - Class locks
+
+  - id: wait-notify
+    title: wait, notify and spurious wakeups
+    level: advanced
+    interview: high
+    job: low
+    needs: [synchronized]
+    tags: [concurrency]
+    items:
+      - wait and notify
+      - notifyAll
+      - Spurious wakeups
+      - Condition loops
+
+  - id: volatile
+    title: volatile
+    level: advanced
+    interview: high
+    job: medium
+    needs: [races]
+    tags: [concurrency, memory, interview-classic]
+    items:
+      - Visibility guarantee
+      - Not atomic
+      - Stop flags
+
+  - id: jmm
+    title: Java memory model and happens-before
+    level: advanced
+    interview: high
+    job: medium
+    needs: [volatile, synchronized]
+    tags: [concurrency, memory, jvm, interview-classic]
+    items:
+      - Happens-before rules
+      - Reordering
+      - final field guarantees ^
+
+  - id: liveness
+    title: Deadlock, livelock and starvation
+    level: core
+    interview: high
+    job: high
+    needs: [synchronized]
+    tags: [concurrency, debugging, interview-classic]
+    items:
+      - Deadlock conditions
+      - Lock ordering
+      - Livelock
+      - Starvation
+
+  - id: safe-publication
+    title: Safe publication, confinement and immutability
+    level: advanced
+    interview: medium
+    job: high
+    needs: [jmm]
+    tags: [concurrency, immutability, design]
+    items:
+      - Publishing objects
+      - Thread confinement
+      - Immutable sharing
+
+  - id: thread-local
+    title: ThreadLocal and leaks
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [creating-threads]
+    tags: [concurrency, memory]
+    items:
+      - ThreadLocal use
+      - Leaks in pools
+      - Inheritable values ^
+
+  - id: daemon-priority
+    title: Daemon threads and priorities
+    level: core
+    interview: low
+    job: low
+    needs: [creating-threads]
+    tags: [concurrency]
+    items:
+      - Daemon threads
+      - Priorities
+      - Shutdown hooks
+
+  - id: singleton-dcl
+    title: Thread-safe singletons and double-checked locking
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [volatile, synchronized]
+    tags: [concurrency, design, coding-exercise, interview-classic]
+    items:
+      - Lazy singleton
+      - Double-checked locking
+      - Holder idiom
+      - Enum singleton

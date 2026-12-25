@@ -1,0 +1,67 @@
+# Edit topics below. Field guide: content/README.md
+section: generics
+title: Generics
+roles: {backend: 3, fullstack: 2, lead: 2, devops: 0, firstjob: 2}
+
+topics:
+  - id: generic-types
+    title: Generic classes and methods
+    level: core
+    interview: medium
+    job: high
+    needs: [oop.inheritance]
+    tags: [generics, types]
+    items:
+      - Generic classes
+      - Generic methods
+      - Type inference
+
+  - id: bounds
+    title: Bounded type parameters
+    level: core
+    interview: medium
+    job: medium
+    needs: [generic-types]
+    tags: [generics]
+    items:
+      - Upper bounds
+      - Multiple bounds ^
+      - Recursive bounds ^
+
+  - id: wildcards
+    title: Wildcards and the producer-extends, consumer-super rule
+    level: advanced
+    interview: high
+    job: medium
+    needs: [bounds]
+    tags: [generics, collections, interview-classic]
+    items:
+      - extends wildcard
+      - super wildcard
+      - PECS rule
+      - Unbounded wildcard
+
+  - id: erasure
+    title: Type erasure and its limits
+    level: advanced
+    interview: high
+    job: medium
+    needs: [generic-types]
+    tags: [generics, jvm, interview-classic]
+    items:
+      - What is erased
+      - No new T()
+      - No generic arrays
+      - Bridge methods ^
+
+  - id: raw-types
+    title: Raw types and heap pollution
+    level: advanced
+    interview: low
+    job: low
+    needs: [erasure]
+    tags: [generics]
+    items:
+      - Raw types
+      - Heap pollution
+      - "@SafeVarargs ^"

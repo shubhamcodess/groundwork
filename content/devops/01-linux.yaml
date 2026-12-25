@@ -1,0 +1,34 @@
+# Edit topics below. Field guide: content/README.md
+section: linux
+title: Linux and shell
+roles: {backend: 2, fullstack: 2, lead: 1, devops: 3, firstjob: 3}
+
+topics:
+  - id: shell
+    title: Working in a shell
+    level: foundation
+    interview: medium
+    job: high
+    kind: practice
+    tags: [linux, tooling]
+    items:
+      - Files and permissions
+      - Pipes and redirection
+      - grep, find, sed and awk
+      - Processes and signals
+      - SSH
+
+  - id: linux-debug
+    title: Looking into a running server
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [shell]
+    tags: [linux, debugging, production]
+    items:
+      - top and memory use
+      - Disk space
+      - Ports and sockets
+      - Logs with journalctl
+      - curl for checks

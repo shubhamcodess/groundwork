@@ -1,0 +1,72 @@
+# Edit topics below. Field guide: content/README.md
+section: principles
+title: Design principles
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 2}
+
+topics:
+  - id: clean-code
+    title: Readable code
+    level: foundation
+    interview: medium
+    job: high
+    tags: [design, clean-code]
+    items:
+      - Naming
+      - Small functions
+      - Comments that explain why
+      - Errors and edge cases
+      - Code smells
+
+  - id: solid
+    title: SOLID principles
+    level: core
+    interview: high
+    job: high
+    needs: [clean-code]
+    tags: [design, interview-classic, oop]
+    items:
+      - Single responsibility
+      - Open for extension
+      - Liskov substitution
+      - Interface segregation
+      - Dependency inversion
+
+  - id: principles
+    title: DRY, KISS, YAGNI and coupling
+    level: core
+    interview: medium
+    job: high
+    needs: [clean-code]
+    tags: [design, oop]
+    items:
+      - Duplication and when to allow it
+      - Keep it simple
+      - Cohesion and coupling
+      - Composition over inheritance
+      - Law of Demeter^
+
+  - id: refactoring
+    title: Refactoring safely
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [solid]
+    tags: [design, clean-code, testing]
+    items:
+      - Tests before changes
+      - Common refactorings
+      - Legacy code
+      - Small reviewable steps
+
+  - id: uml
+    title: Class and sequence diagrams
+    level: core
+    interview: medium
+    job: medium
+    needs: [solid]
+    tags: [design, communication]
+    items:
+      - Class relationships
+      - Sequence diagrams
+      - State diagrams^

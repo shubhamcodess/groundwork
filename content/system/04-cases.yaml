@@ -1,0 +1,93 @@
+# Edit topics below. Field guide: content/README.md
+section: cases
+title: Design practice problems
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 2, firstjob: 1}
+
+topics:
+  - id: starter-cases
+    title: First design problems
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [basics.interview-method, building-blocks.caching]
+    tags: [system-design, case-study, interview-classic]
+    items:
+      - URL shortener
+      - Paste sharing service
+      - Rate limiter
+      - Unique id service
+      - Key-value store
+
+  - id: feed-cases
+    title: Feeds, chat and notifications
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [starter-cases, building-blocks.queues]
+    tags: [system-design, case-study, interview-classic]
+    items:
+      - News feed
+      - Chat app
+      - Notification service
+      - Typeahead search
+      - Comment system
+
+  - id: media-cases
+    title: Files, video and crawling
+    level: advanced
+    interview: medium
+    job: low
+    kind: practice
+    needs: [starter-cases]
+    tags: [system-design, case-study]
+    items:
+      - File storage and sync
+      - Video streaming
+      - Photo sharing
+      - Web crawler
+      - Log collection
+
+  - id: transaction-cases
+    title: Bookings, orders and payments
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [starter-cases, distributed.resilience]
+    tags: [system-design, case-study, transactions, interview-classic]
+    items:
+      - Ticket booking without double selling
+      - E-commerce order flow
+      - Payment system with idempotency
+      - Wallet ledger
+      - Flash sale
+
+  - id: geo-realtime-cases
+    title: Location and realtime
+    level: expert
+    interview: medium
+    job: low
+    kind: practice
+    needs: [feed-cases]
+    tags: [system-design, case-study]
+    items:
+      - Ride hailing
+      - Nearby places
+      - Live leaderboard
+      - Collaborative editing
+      - Stock price feed
+
+  - id: ai-cases
+    title: Design with AI parts
+    level: expert
+    interview: medium
+    job: medium
+    needs: [feed-cases]
+    tags: [system-design, case-study, ai]
+    items:
+      - Document question answering
+      - Support assistant with handoff
+      - Model gateway with limits and cost
+      - Recommendation service

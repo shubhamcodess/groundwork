@@ -1,0 +1,114 @@
+# Edit topics below. Field guide: content/README.md
+section: cloud
+title: Microservices with Spring Cloud
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 2, firstjob: 0}
+
+topics:
+  - id: monolith-vs-services
+    title: Monolith, modular monolith and microservices
+    level: core
+    interview: high
+    job: medium
+    needs: [web.rest-design]
+    tags: [microservices, design, architecture, interview-classic]
+    items:
+      - Trade-offs
+      - Service boundaries
+      - When not to split
+
+  - id: modulith
+    title: Spring Modulith
+    level: advanced
+    interview: low
+    job: medium
+    needs: [monolith-vs-services, core.events]
+    tags: [architecture, design, testing]
+    items:
+      - Application modules
+      - Verifying boundaries
+      - Event publication log ^
+
+  - id: config-server
+    title: Central configuration
+    level: core
+    interview: medium
+    job: medium
+    needs: [boot.precedence]
+    tags: [microservices, configuration, production]
+    items:
+      - Config server
+      - Refreshing values
+      - Kubernetes config instead
+
+  - id: discovery
+    title: Service discovery and load balancing
+    level: core
+    interview: high
+    job: medium
+    needs: [monolith-vs-services]
+    tags: [microservices, distributed, networking, interview-classic]
+    items:
+      - Eureka and Consul
+      - Client-side load balancing
+      - Kubernetes services instead
+
+  - id: gateway
+    title: API gateway
+    level: advanced
+    interview: high
+    job: medium
+    needs: [discovery]
+    tags: [microservices, security, networking, interview-classic]
+    items:
+      - Spring Cloud Gateway
+      - Routes and filters
+      - Rate limiting
+      - Central authentication
+
+  - id: circuit-breaker
+    title: Circuit breakers, bulkheads and rate limits
+    level: advanced
+    interview: high
+    job: high
+    needs: [clients.client-resilience]
+    tags: [resilience, microservices, distributed, interview-classic]
+    items:
+      - Resilience4j
+      - Circuit states
+      - Bulkheads
+      - Fallbacks
+
+  - id: distributed-tx
+    title: Data consistency across services
+    level: advanced
+    interview: high
+    job: medium
+    needs: [messaging.outbox]
+    tags: [distributed, transactions, microservices, architecture, interview-classic]
+    items:
+      - Sagas
+      - Compensation
+      - Why two-phase commit is rare
+
+  - id: openfeign
+    title: OpenFeign
+    level: core
+    interview: medium
+    job: medium
+    needs: [clients.rest-client]
+    tags: [microservices, rest]
+    items:
+      - Feign clients
+      - Error decoding
+      - Moving to HTTP interfaces
+
+  - id: stream-bus
+    title: Spring Cloud Stream and functions
+    level: expert
+    interview: low
+    job: low
+    needs: [messaging.kafka]
+    tags: [messaging, microservices]
+    items:
+      - Binders
+      - Function-style consumers

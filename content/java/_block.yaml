@@ -1,0 +1,10 @@
+# Settings for the Java block. Blocks are shown in 'order'.
+title: Java
+short: Java
+order: 1
+checked_against:
+  - https://dev.java/learn/
+  - https://cterpening.github.io/certification-study-library/guides/1Z0-830-oracle-java-se-21-developer-professional/
+  - https://www.geeksforgeeks.org/java/java/
+  - https://www.masaischool.com/resources/java-interview-questions
+  - https://dev.to/dbc2201/the-java-developers-roadmap-for-2026-from-first-program-to-production-ready-professional-41ng

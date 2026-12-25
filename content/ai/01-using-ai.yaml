@@ -1,0 +1,68 @@
+# Edit topics below. Field guide: content/README.md
+section: using-ai
+title: Working with AI tools
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 2, firstjob: 2}
+
+topics:
+  - id: assistants
+    title: Coding assistants and agents
+    level: foundation
+    interview: medium
+    job: high
+    tags: [ai, tooling]
+    items:
+      - Completion and chat
+      - Agents that edit and run code
+      - Writing a clear task
+      - Small steps you can check
+
+  - id: review-ai
+    title: Reviewing AI written code
+    level: core
+    interview: high
+    job: high
+    needs: [assistants]
+    tags: [ai, testing, security, interview-classic]
+    items:
+      - Reading every change
+      - Tests as the check
+      - Security and licence risks
+      - Knowing when to stop and write it yourself
+
+  - id: context
+    title: Giving good context
+    level: core
+    interview: low
+    job: high
+    needs: [assistants]
+    tags: [ai, tooling]
+    items:
+      - Project instructions files
+      - Relevant files and examples
+      - Specs before code
+
+  - id: ai-interviews
+    title: Interviews that allow AI
+    level: core
+    interview: medium
+    job: low
+    needs: [review-ai]
+    tags: [ai, interview-classic, communication]
+    items:
+      - Say what you ask and why
+      - Check the output aloud
+      - Debugging an unfamiliar codebase
+
+  - id: agent-workflows
+    title: Working with several coding agents
+    level: advanced
+    interview: medium
+    job: high
+    needs: [assistants, context]
+    tags: [ai, tooling]
+    items:
+      - Plan before code
+      - Give each agent a clear scope
+      - Verify with tests and a second review
+      - Keep changes small
+      - Know the cost

@@ -1,0 +1,90 @@
+# Edit topics below. Field guide: content/README.md
+section: cicd
+title: CI/CD
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 3, firstjob: 1}
+
+topics:
+  - id: ci-concepts
+    title: What CI and CD do
+    level: core
+    interview: high
+    job: high
+    needs: [git.git-basics]
+    tags: [ci-cd, devops, interview-classic]
+    items:
+      - Build, test and package
+      - Pipelines, stages and artifacts
+      - Continuous delivery compared with deployment
+      - Fast feedback
+
+  - id: actions-basics
+    title: GitHub Actions basics
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [ci-concepts]
+    tags: [ci-cd, github-actions]
+    items:
+      - Workflows, jobs and steps
+      - Events and filters
+      - Runners
+      - Using actions
+      - Secrets and variables
+
+  - id: actions-more
+    title: GitHub Actions for real projects
+    level: advanced
+    interview: medium
+    job: high
+    kind: practice
+    needs: [actions-basics]
+    tags: [ci-cd, github-actions]
+    items:
+      - Matrix builds
+      - Caching dependencies
+      - Reusable workflows
+      - Environments and approvals
+      - Build and push an image
+
+  - id: actions-secure
+    title: Securing workflows
+    level: advanced
+    interview: medium
+    job: high
+    needs: [actions-basics]
+    tags: [ci-cd, github-actions, security]
+    items:
+      - Least privilege token
+      - Pin actions to a commit
+      - Cloud sign-in with OIDC
+      - Risks of pull_request_target
+      - Workflow execution rules
+
+  - id: pipeline-design
+    title: Pipeline design and release safety
+    level: advanced
+    interview: high
+    job: high
+    needs: [ci-concepts]
+    tags: [ci-cd, production, reliability, interview-classic]
+    items:
+      - Test stages that fit
+      - Quality and security gates
+      - Rolling, blue-green and canary
+      - Feature flags
+      - Rollback plan
+      - Database changes in a release
+
+  - id: other-ci
+    title: Jenkins and GitLab CI
+    level: core
+    interview: low
+    job: medium
+    kind: tool
+    needs: [ci-concepts]
+    tags: [ci-cd, tooling]
+    items:
+      - Jenkinsfile
+      - GitLab pipelines
+      - Choosing a tool

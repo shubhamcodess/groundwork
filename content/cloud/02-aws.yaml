@@ -1,0 +1,110 @@
+# Edit topics below. Field guide: content/README.md
+section: aws
+title: Core services (AWS first)
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 3, firstjob: 1}
+
+topics:
+  - id: compute
+    title: Compute
+    level: core
+    interview: high
+    job: high
+    needs: [basics.cloud-ideas]
+    tags: [cloud, aws, containers, interview-classic]
+    items:
+      - EC2 and auto scaling
+      - Containers on ECS and EKS
+      - Lambda functions
+      - Choosing between them
+
+  - id: storage
+    title: Storage
+    level: core
+    interview: medium
+    job: high
+    needs: [basics.cloud-ideas]
+    tags: [cloud, aws]
+    items:
+      - S3 buckets and storage classes
+      - Block and file storage
+      - Lifecycle rules
+      - Signed URLs
+
+  - id: managed-data
+    title: Managed data services
+    level: core
+    interview: medium
+    job: high
+    needs: [basics.cloud-ideas]
+    tags: [cloud, aws, database]
+    items:
+      - RDS and Aurora
+      - DynamoDB
+      - ElastiCache
+      - Backups and failover
+
+  - id: integration
+    title: Queues, events and gateways
+    level: advanced
+    interview: medium
+    job: high
+    needs: [compute]
+    tags: [cloud, aws, messaging]
+    items:
+      - SQS
+      - SNS
+      - EventBridge
+      - API Gateway
+      - Load balancers
+
+  - id: serverless
+    title: Serverless design
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [compute]
+    tags: [cloud, aws, java]
+    items:
+      - Cold starts
+      - Java on Lambda and SnapStart
+      - Timeouts and retries
+      - Step Functions^
+
+  - id: observe-cost
+    title: Monitoring and cost
+    level: core
+    interview: low
+    job: high
+    needs: [compute]
+    tags: [cloud, aws, observability, production]
+    items:
+      - CloudWatch logs and alarms
+      - Tagging
+      - Budgets and alerts
+      - Common cost surprises
+
+  - id: well-architected
+    title: Designing well on cloud
+    level: expert
+    interview: medium
+    job: medium
+    needs: [compute, storage]
+    tags: [cloud, architecture]
+    items:
+      - Reliability
+      - Security
+      - Cost
+      - Performance
+      - Operations
+
+  - id: other-clouds
+    title: Azure and Google Cloud equivalents
+    level: advanced
+    interview: low
+    job: low
+    needs: [compute]
+    tags: [cloud]
+    items:
+      - Compute names
+      - Data names
+      - Identity names

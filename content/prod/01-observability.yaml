@@ -1,0 +1,55 @@
+# Edit topics below. Field guide: content/README.md
+section: observability
+title: Observability
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 3, firstjob: 1}
+
+topics:
+  - id: logging
+    title: Logging well
+    level: core
+    interview: medium
+    job: high
+    tags: [observability, production]
+    items:
+      - Levels
+      - Structured logs
+      - Correlation ids
+      - What never to log
+
+  - id: metrics
+    title: Metrics and dashboards
+    level: core
+    interview: medium
+    job: high
+    needs: [logging]
+    tags: [observability, production]
+    items:
+      - Counters, gauges and histograms
+      - Request rate, errors and duration
+      - Prometheus and Grafana
+      - Micrometer
+
+  - id: tracing
+    title: Distributed tracing
+    level: advanced
+    interview: medium
+    job: high
+    needs: [metrics]
+    tags: [observability, production, microservices]
+    items:
+      - Traces and spans
+      - OpenTelemetry
+      - Sampling
+
+  - id: slos
+    title: Service targets and alerts
+    level: advanced
+    interview: medium
+    job: high
+    needs: [metrics]
+    tags: [observability, reliability, lead]
+    items:
+      - SLI, SLO and SLA
+      - Error budgets
+      - Alerts people can act on
+      - Runbooks

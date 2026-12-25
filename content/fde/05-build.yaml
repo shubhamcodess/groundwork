@@ -1,0 +1,72 @@
+# Edit topics below. Field guide: content/README.md
+section: build
+title: Prototype and integrate
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 1, fde: 3}
+
+topics:
+  - id: prototyping
+    title: Building a prototype fast
+    level: core
+    interview: high
+    job: high
+    kind: practice
+    needs: [decomposition.decomposition-method]
+    tags: [fde, design]
+    items:
+      - One path that works end to end
+      - Fake what can wait
+      - Demo early
+      - Know what must change before production
+
+  - id: integration
+    title: Connecting to customer systems
+    level: advanced
+    interview: high
+    job: high
+    needs: [prototyping]
+    tags: [fde, api, auth]
+    items:
+      - REST APIs and webhooks
+      - Single sign-on and OAuth
+      - Rate limits, retries and backoff
+      - Files, queues and databases
+
+  - id: messy-data
+    title: Messy data
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [prototyping]
+    tags: [fde, data, database]
+    items:
+      - Parsing broken CSV files
+      - Matching records across systems
+      - SQL on business data
+      - Data quality checks
+
+  - id: pipelines
+    title: Data pipelines
+    level: advanced
+    interview: medium
+    job: high
+    needs: [messy-data]
+    tags: [fde, data]
+    items:
+      - Batch and streaming
+      - Scheduling and backfills
+      - Failures and reruns
+      - Lineage
+
+  - id: unfamiliar-code
+    title: Debugging code you did not write
+    level: core
+    interview: high
+    job: high
+    kind: practice
+    tags: [fde, debugging, interview-classic]
+    items:
+      - Reading entry points and tests
+      - Reproducing the fault
+      - Narrowing with logs
+      - A small safe fix

@@ -1,0 +1,44 @@
+# Edit topics below. Field guide: content/README.md
+section: networking
+title: Networking
+roles: {backend: 2, fullstack: 2, lead: 1, devops: 3, firstjob: 3}
+
+topics:
+  - id: net-basics
+    title: How data travels
+    level: foundation
+    interview: high
+    job: medium
+    tags: [networking, basics, interview-classic]
+    items:
+      - IP addresses and ports
+      - TCP compared with UDP
+      - DNS
+      - NAT and firewalls
+
+  - id: url-to-page
+    title: What happens when you open a URL
+    level: core
+    interview: high
+    job: medium
+    needs: [net-basics]
+    tags: [networking, http, interview-classic]
+    items:
+      - DNS lookup
+      - TCP and TLS handshakes
+      - HTTP request and response
+      - Proxies, caches and load balancers
+
+  - id: net-debug
+    title: Debugging network problems
+    level: advanced
+    interview: low
+    job: high
+    kind: practice
+    needs: [net-basics]
+    tags: [networking, debugging, production]
+    items:
+      - ping, dig and traceroute
+      - Reading a timeout
+      - Connection resets
+      - Certificates that fail

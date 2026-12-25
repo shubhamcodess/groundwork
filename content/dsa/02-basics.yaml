@@ -1,0 +1,45 @@
+# Edit topics below. Field guide: content/README.md
+section: basics
+title: Complexity and Java toolbox
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: big-o
+    title: Time and space complexity
+    level: foundation
+    interview: high
+    job: medium
+    tags: [complexity, basics, interview-classic]
+    items:
+      - Big O notation
+      - Common growth rates
+      - Best, average and worst case
+      - Amortised cost, such as ArrayList add
+      - Reading limits to choose an approach
+
+  - id: java-toolbox
+    title: The Java classes you will use
+    level: foundation
+    interview: high
+    job: high
+    tags: [java-dsa, collections, basics]
+    items:
+      - Arrays and Arrays.sort
+      - ArrayList and its costs
+      - HashMap and HashSet
+      - ArrayDeque as stack and queue
+      - PriorityQueue
+      - StringBuilder
+      - Comparator for custom order
+
+  - id: recursion
+    title: Recursion and the call stack
+    level: foundation
+    interview: high
+    job: medium
+    tags: [recursion, basics, interview-classic]
+    items:
+      - Base case and step
+      - Call stack depth
+      - Recursion compared with loops
+      - Divide and conquer^

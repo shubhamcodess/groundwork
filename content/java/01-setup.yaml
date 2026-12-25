@@ -1,0 +1,154 @@
+# Edit topics below. Field guide: content/README.md
+section: setup
+title: Setup and tools
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 3, firstjob: 3}
+
+topics:
+  - id: jdk-jre-jvm
+    title: JDK, JRE and JVM
+    level: foundation
+    interview: high
+    job: high
+    tags: [jvm, basics]
+    items:
+      - What the JDK contains
+      - What the JRE is
+      - What the JVM does
+      - Vendors and builds ^
+
+  - id: releases-lts
+    title: Release cycle and long-term support versions
+    level: foundation
+    interview: medium
+    job: high
+    tags: [upgrade, basics]
+    items:
+      - Six-month releases
+      - LTS versions
+      - Preview and incubator features
+      - Support windows ^
+
+  - id: install-jdk
+    title: Installing and switching JDKs
+    level: foundation
+    interview: low
+    job: high
+    kind: tool
+    needs: [jdk-jre-jvm]
+    tags: [tooling]
+    items:
+      - Installing a JDK
+      - JAVA_HOME and PATH
+      - Version managers
+      - Toolchains in builds ^
+
+  - id: compile-run
+    title: Compiling and running a program
+    level: foundation
+    interview: low
+    job: high
+    kind: tool
+    needs: [install-jdk]
+    tags: [basics, tooling]
+    items:
+      - javac
+      - java launcher
+      - main method
+      - class files
+
+  - id: ide-debugger
+    title: IDE basics and the debugger
+    level: foundation
+    interview: low
+    job: high
+    kind: tool
+    needs: [compile-run]
+    tags: [debugging, tooling]
+    items:
+      - Project setup
+      - Breakpoints
+      - Step over and into
+      - Watches
+      - Conditional breakpoints ^
+      - Remote debugging ^
+
+  - id: jshell
+    title: JShell
+    level: foundation
+    interview: low
+    job: low
+    kind: tool
+    since: Java 9
+    needs: [install-jdk]
+    tags: [tooling]
+    items:
+      - Trying snippets
+      - Commands
+      - Saving a session
+
+  - id: source-launcher
+    title: Running source files directly (multi-file since 22)
+    level: foundation
+    interview: low
+    job: low
+    kind: tool
+    since: Java 11
+    needs: [compile-run]
+    tags: [tooling, modern-java]
+    items:
+      - Single-file programs
+      - Multi-file programs ^
+
+  - id: packages-classpath
+    title: Packages, imports and the classpath
+    level: foundation
+    interview: medium
+    job: high
+    needs: [compile-run]
+    tags: [basics, build]
+    items:
+      - package and import
+      - Static imports
+      - Classpath
+      - Common classpath errors
+
+  - id: env-props
+    title: Environment variables and system properties
+    level: foundation
+    interview: low
+    job: high
+    needs: [compile-run]
+    tags: [basics, production]
+    items:
+      - System.getenv
+      - System properties
+      - -D flags
+
+  - id: compact-source
+    title: Compact source files and instance main methods
+    level: foundation
+    interview: low
+    job: low
+    since: Java 25
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [compile-run]
+    tags: [basics, modern-java]
+    items:
+      - Instance main
+      - Compact source files
+      - IO helper class
+
+  - id: module-imports
+    title: Module import declarations
+    level: foundation
+    interview: low
+    job: low
+    since: Java 25
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [packages-classpath]
+    tags: [modern-java, syntax]
+    items:
+      - import module
+      - Ambiguous names ^

@@ -1,0 +1,7 @@
+# Settings for the Data structures and algorithms block. Blocks are shown in 'order'.
+title: Data structures and algorithms
+short: DSA
+order: 4
+checked_against:
+  - https://www.techinterviewhandbook.org/algorithms/study-cheatsheet/
+  - https://github.com/partho-maple/coding-interview-patterns

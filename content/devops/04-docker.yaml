@@ -1,0 +1,89 @@
+# Edit topics below. Field guide: content/README.md
+section: docker
+title: Docker and containers
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 3, firstjob: 1}
+
+topics:
+  - id: container-ideas
+    title: What a container is
+    level: core
+    interview: high
+    job: high
+    needs: [linux.shell]
+    tags: [docker, containers, interview-classic]
+    items:
+      - Images and containers
+      - Compared with virtual machines
+      - Namespaces and cgroups^
+      - Registries
+
+  - id: docker-use
+    title: Running containers
+    level: core
+    interview: medium
+    job: high
+    kind: tool
+    needs: [container-ideas]
+    tags: [docker, containers]
+    items:
+      - run, exec and logs
+      - Ports and volumes
+      - Networks
+      - Environment settings
+      - Cleaning up
+
+  - id: dockerfile
+    title: Writing good images
+    level: core
+    interview: high
+    job: high
+    kind: practice
+    needs: [container-ideas]
+    tags: [docker, containers, security, interview-classic]
+    items:
+      - Dockerfile instructions
+      - Layer cache
+      - Multi-stage builds
+      - Small base and hardened images
+      - Non-root user
+      - .dockerignore
+
+  - id: compose
+    title: Compose for local work
+    level: core
+    interview: medium
+    job: high
+    kind: tool
+    needs: [docker-use]
+    tags: [docker, containers, testing]
+    items:
+      - Several services in one file
+      - Health checks and start order
+      - Databases for development
+      - Watch mode^
+
+  - id: java-containers
+    title: Java in containers
+    level: advanced
+    interview: medium
+    job: high
+    needs: [dockerfile]
+    tags: [docker, java, production, jvm]
+    items:
+      - JVM memory limits
+      - Layered Spring Boot jars
+      - Buildpacks
+      - Startup time
+      - Graceful shutdown
+
+  - id: image-safety
+    title: Image scanning and signing
+    level: advanced
+    interview: low
+    job: medium
+    needs: [dockerfile]
+    tags: [docker, security, ci-cd]
+    items:
+      - Vulnerability scans
+      - Software bill of materials
+      - Signing images

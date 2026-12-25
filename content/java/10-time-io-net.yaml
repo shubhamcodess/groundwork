@@ -1,0 +1,159 @@
+# Edit topics below. Field guide: content/README.md
+section: time-io-net
+title: Dates, I/O, networking and databases
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 2}
+
+topics:
+  - id: java-time
+    title: java.time types, durations and periods
+    level: core
+    interview: medium
+    job: high
+    needs: [oop.immutability]
+    tags: [types, basics]
+    items:
+      - Instant
+      - LocalDate and LocalDateTime
+      - ZonedDateTime
+      - Duration and Period
+      - Parsing and formatting
+
+  - id: zones
+    title: Time zones, daylight saving and safe storage
+    level: core
+    interview: medium
+    job: high
+    needs: [java-time]
+    tags: [production, testing]
+    items:
+      - Zone ids and offsets
+      - Daylight saving
+      - Storing in UTC
+      - Testing with a Clock ^
+
+  - id: io-streams
+    title: Byte and character streams, buffering
+    level: core
+    interview: medium
+    job: medium
+    needs: [exceptions.try-resources]
+    tags: [io]
+    items:
+      - InputStream and OutputStream
+      - Reader and Writer
+      - Buffering
+      - Decorator layers ^
+
+  - id: nio-files
+    title: Path and Files
+    level: core
+    interview: medium
+    job: high
+    needs: [io-streams]
+    tags: [io]
+    items:
+      - Path
+      - Files read and write
+      - Walking directories
+      - Closing lazy streams
+
+  - id: nio-channels
+    title: NIO channels, buffers and memory-mapped files
+    level: advanced
+    interview: medium
+    job: low
+    needs: [io-streams]
+    tags: [io, performance, memory]
+    items:
+      - Channels
+      - Buffers
+      - Selectors
+      - Memory-mapped files
+
+  - id: serialization
+    title: Serialization, its risks and filters
+    level: advanced
+    interview: medium
+    job: low
+    needs: [io-streams]
+    tags: [io, security]
+    items:
+      - Serializable
+      - serialVersionUID
+      - transient
+      - Deserialization filters ^
+
+  - id: json
+    title: JSON handling with Jackson
+    level: core
+    interview: low
+    job: high
+    needs: [oop.classes-objects]
+    tags: [io, tooling]
+    items:
+      - ObjectMapper
+      - Annotations
+      - Unknown fields
+      - Streaming large files ^
+
+  - id: http-client
+    title: HttpClient, including HTTP/2 and HTTP/3
+    level: core
+    interview: low
+    job: high
+    since: Java 11
+    needs: [io-streams]
+    tags: [networking, async]
+    items:
+      - Sync and async calls
+      - Timeouts
+      - HTTP/2 and HTTP/3
+
+  - id: sockets
+    title: Sockets and server sockets
+    level: advanced
+    interview: low
+    job: low
+    needs: [io-streams]
+    tags: [networking, io]
+    items:
+      - TCP client and server
+      - Threads per connection
+
+  - id: jdbc
+    title: JDBC connections, statements and result sets
+    level: core
+    interview: medium
+    job: high
+    needs: [exceptions.try-resources]
+    tags: [database, security]
+    items:
+      - Connection
+      - PreparedStatement
+      - ResultSet
+      - SQL injection
+
+  - id: jdbc-tx-pool
+    title: JDBC transactions and connection pooling
+    level: core
+    interview: high
+    job: high
+    needs: [jdbc]
+    tags: [database, performance, production, interview-classic]
+    items:
+      - Commit and rollback
+      - Isolation levels
+      - Pool settings
+      - Connection leaks
+
+  - id: process-api
+    title: Running external processes
+    level: advanced
+    interview: low
+    job: low
+    since: Java 9
+    needs: [io-streams]
+    tags: [io, production]
+    items:
+      - ProcessBuilder
+      - Reading output

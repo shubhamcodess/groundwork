@@ -1,0 +1,30 @@
+# Edit topics below. Field guide: content/README.md
+section: mysql
+title: MySQL notes
+roles: {backend: 2, fullstack: 2, lead: 1, devops: 0, firstjob: 1}
+
+topics:
+  - id: innodb
+    title: MySQL and InnoDB
+    level: core
+    interview: medium
+    job: medium
+    needs: [indexing.index-basics]
+    tags: [database, internals]
+    items:
+      - Clustered primary key
+      - Secondary index lookups
+      - Buffer pool ^
+      - Gap locks ^
+
+  - id: differences
+    title: MySQL compared with PostgreSQL
+    level: core
+    interview: medium
+    job: low
+    needs: [transactions.acid]
+    tags: [database, design]
+    items:
+      - Default isolation
+      - Types and SQL differences
+      - Replication styles

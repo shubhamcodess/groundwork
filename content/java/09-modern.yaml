@@ -1,0 +1,163 @@
+# Edit topics below. Field guide: content/README.md
+section: modern
+title: Modern Java and upgrades
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 1, firstjob: 1}
+
+topics:
+  - id: records
+    title: Records
+    level: core
+    interview: high
+    job: high
+    since: Java 16
+    source: https://openjdk.org/projects/jdk/17/jeps-since-jdk-11
+    needs: [oop.immutability]
+    tags: [types, immutability, modern-java, interview-classic]
+    items:
+      - Components
+      - Compact constructor
+      - Records as keys and DTOs
+      - Limits
+
+  - id: sealed
+    title: Sealed classes and interfaces
+    level: core
+    interview: medium
+    job: medium
+    since: Java 17
+    year: 2021
+    source: https://openjdk.org/projects/jdk/17/jeps-since-jdk-11
+    needs: [oop.abstract-interface]
+    tags: [types, design, modern-java]
+    items:
+      - permits
+      - final, sealed, non-sealed
+      - Exhaustive switch
+
+  - id: instanceof-pattern
+    title: Pattern matching for instanceof
+    level: core
+    interview: medium
+    job: high
+    since: Java 16
+    source: https://openjdk.org/projects/jdk/17/jeps-since-jdk-11
+    needs: [oop.polymorphism]
+    tags: [types, modern-java]
+    items:
+      - Binding variables
+      - Scope rules
+
+  - id: switch-pattern
+    title: Pattern matching for switch
+    level: core
+    interview: medium
+    job: medium
+    since: Java 21
+    year: 2023
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    needs: [instanceof-pattern, sealed]
+    tags: [types, modern-java]
+    items:
+      - Type patterns
+      - Guards
+      - null case
+      - Dominance ^
+
+  - id: record-patterns
+    title: Record patterns
+    level: advanced
+    interview: medium
+    job: medium
+    since: Java 21
+    year: 2023
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    needs: [records, switch-pattern]
+    tags: [types, modern-java]
+    items:
+      - Destructuring
+      - Nested patterns
+
+  - id: unnamed
+    title: Unnamed variables and patterns
+    level: core
+    interview: low
+    job: low
+    since: Java 22
+    year: 2024
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [instanceof-pattern]
+    tags: [syntax, modern-java]
+    items:
+      - Unused variables
+      - Unused pattern parts
+
+  - id: data-oriented
+    title: Data-oriented style with records, sealed types and switch
+    level: advanced
+    interview: medium
+    job: medium
+    since: Java 21
+    year: 2023
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    needs: [record-patterns]
+    tags: [design, modern-java]
+    items:
+      - Model with records and sealed types
+      - Behaviour in switch
+      - When OOP fits better
+
+  - id: primitive-patterns
+    title: Primitive types in patterns
+    level: expert
+    interview: low
+    job: low
+    since: Java 23
+    year: 2024
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    preview: true
+    needs: [switch-pattern]
+    tags: [types, modern-java]
+    items:
+      - Primitive type patterns
+      - Exactness rules ^
+
+  - id: lazy-constants
+    title: Lazy constants
+    level: expert
+    interview: low
+    job: low
+    since: Java 25
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    preview: true
+    needs: [jvm.class-loading]
+    tags: [performance, modern-java, concurrency]
+    items:
+      - Lazy initialisation
+      - JVM constant folding ^
+
+  - id: upgrade-path
+    title: What changed from Java 8 to 11, 17, 21 and 25
+    level: core
+    interview: high
+    job: high
+    needs: [setup.releases-lts]
+    tags: [upgrade, modern-java, interview-classic]
+    items:
+      - 8 to 11
+      - 11 to 17
+      - 17 to 21
+      - 21 to 25
+
+  - id: upgrade-breakers
+    title: "Upgrade breakers: sealed internals, removed APIs, final field warnings"
+    level: advanced
+    interview: medium
+    job: high
+    needs: [upgrade-path]
+    tags: [upgrade, production]
+    items:
+      - Closed internals
+      - Removed APIs
+      - Security Manager disabled
+      - Final field warnings ^

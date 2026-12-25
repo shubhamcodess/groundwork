@@ -1,0 +1,45 @@
+# Edit topics below. Field guide: content/README.md
+section: performance
+title: Performance work
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 2, firstjob: 1}
+
+topics:
+  - id: perf-method
+    title: Finding what is slow
+    level: core
+    interview: high
+    job: high
+    tags: [performance, debugging, interview-classic]
+    items:
+      - Measure before changing
+      - Latency percentiles
+      - CPU, memory, disk and network
+      - Where time goes in one request
+
+  - id: profiling
+    title: Profiling Java services
+    level: advanced
+    interview: medium
+    job: high
+    kind: practice
+    needs: [perf-method]
+    tags: [performance, java, jvm, debugging]
+    items:
+      - Flight Recorder
+      - async-profiler and flame graphs
+      - Heap dumps
+      - Thread dumps
+
+  - id: tuning
+    title: Common fixes
+    level: advanced
+    interview: high
+    job: high
+    needs: [perf-method]
+    tags: [performance, production]
+    items:
+      - Add or fix an index
+      - Cache the right thing
+      - Batch and parallelise
+      - Pool sizes
+      - Asynchronous work

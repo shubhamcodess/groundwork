@@ -1,0 +1,59 @@
+# Edit topics below. Field guide: content/README.md
+section: basics
+title: Starting points
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 2, firstjob: 1}
+
+topics:
+  - id: interview-method
+    title: How to run a system design round
+    level: core
+    interview: high
+    job: medium
+    tags: [system-design, communication, interview-classic]
+    items:
+      - Clarify goals and limits
+      - Estimate traffic and data
+      - Define the API
+      - Draw the data model and main flow
+      - Find bottlenecks
+      - State trade-offs
+
+  - id: estimation
+    title: Back of the envelope estimates
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    needs: [interview-method]
+    tags: [system-design, performance, interview-classic]
+    items:
+      - Requests per second
+      - Storage growth
+      - Bandwidth
+      - Latency numbers to remember
+      - Read and write ratios
+
+  - id: scalability
+    title: Scaling up and scaling out
+    level: core
+    interview: high
+    job: high
+    tags: [system-design, scalability]
+    items:
+      - Vertical and horizontal scaling
+      - Stateless services
+      - Session handling
+      - Finding the slow part
+
+  - id: latency-availability
+    title: Latency, throughput and availability
+    level: core
+    interview: high
+    job: high
+    tags: [system-design, reliability, interview-classic]
+    items:
+      - Latency percentiles
+      - Throughput
+      - Availability in nines
+      - Single points of failure
+      - Redundancy

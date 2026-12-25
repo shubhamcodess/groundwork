@@ -1,0 +1,80 @@
+# Edit topics below. Field guide: content/README.md
+section: scaling
+title: Replication, sharding and consistency
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 2, firstjob: 0}
+
+topics:
+  - id: replication
+    title: Replication
+    level: advanced
+    interview: high
+    job: high
+    needs: [transactions.acid]
+    tags: [database, distributed, reliability, interview-classic]
+    items:
+      - Leader and follower
+      - Synchronous and asynchronous
+      - Failover
+      - Multi-leader ^
+
+  - id: read-replicas
+    title: Read replicas and replication lag
+    level: advanced
+    interview: high
+    job: high
+    needs: [replication]
+    tags: [database, distributed, performance, interview-classic]
+    items:
+      - Routing reads
+      - Read your own writes
+      - Measuring lag
+
+  - id: sharding
+    title: Sharding
+    level: advanced
+    interview: high
+    job: medium
+    needs: [replication, indexing.index-basics]
+    tags: [database, distributed, architecture, interview-classic]
+    items:
+      - Shard keys
+      - Hash and range
+      - Hot shards
+      - Cross-shard queries
+      - Resharding ^
+
+  - id: cap
+    title: Consistency trade-offs and CAP
+    level: advanced
+    interview: high
+    job: medium
+    needs: [replication]
+    tags: [database, distributed, architecture, interview-classic]
+    items:
+      - CAP
+      - Strong and eventual consistency
+      - Quorums ^
+
+  - id: distributed-ids
+    title: Unique ids across machines
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [sharding]
+    tags: [database, distributed, design]
+    items:
+      - Sequences
+      - UUID versions
+      - Time-ordered ids
+
+  - id: cdc
+    title: Change data capture
+    level: expert
+    interview: low
+    job: medium
+    needs: [replication]
+    tags: [database, distributed, messaging]
+    items:
+      - Logical replication
+      - Debezium
+      - Feeding caches and search

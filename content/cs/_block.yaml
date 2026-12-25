@@ -1,0 +1,6 @@
+# Settings for the Computer foundations block. Blocks are shown in 'order'.
+title: Computer foundations
+short: Foundations
+order: 13
+checked_against:
+  - https://github.com/jwasham/coding-interview-university

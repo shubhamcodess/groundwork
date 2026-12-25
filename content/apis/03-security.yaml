@@ -1,0 +1,87 @@
+# Edit topics below. Field guide: content/README.md
+section: security
+title: Application security
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: web-risks
+    title: Common web risks
+    level: core
+    interview: high
+    job: high
+    needs: [http.http]
+    tags: [security, interview-classic]
+    items:
+      - OWASP Top 10
+      - Injection
+      - Cross-site scripting
+      - Cross-site request forgery
+      - Broken access control
+
+  - id: authn-authz
+    title: Sign-in and permissions
+    level: core
+    interview: high
+    job: high
+    needs: [http.http]
+    tags: [security, auth, interview-classic]
+    items:
+      - Sessions and tokens
+      - JWT and its pitfalls
+      - Password storage
+      - Roles and permissions
+      - Multi-factor sign-in
+
+  - id: oauth
+    title: OAuth 2.0 and OpenID Connect
+    level: advanced
+    interview: high
+    job: high
+    needs: [authn-authz]
+    tags: [security, auth]
+    items:
+      - Authorization code with PKCE
+      - Client credentials
+      - Access and refresh tokens
+      - ID tokens
+      - Single sign-on
+
+  - id: secrets
+    title: Secrets, keys and encryption
+    level: advanced
+    interview: medium
+    job: high
+    needs: [authn-authz]
+    tags: [security, production]
+    items:
+      - Never commit secrets
+      - Secret managers
+      - Encryption at rest and in transit
+      - Hashing and signing
+      - Key rotation
+
+  - id: supply-chain
+    title: Dependency and supply chain safety
+    level: advanced
+    interview: low
+    job: high
+    needs: [web-risks]
+    tags: [security, ci-cd, production]
+    items:
+      - Dependency scanning
+      - Software bill of materials
+      - Pinned versions and actions
+      - Signed artifacts
+
+  - id: threats
+    title: Threat modelling and AI app risks
+    level: expert
+    interview: low
+    job: medium
+    needs: [web-risks]
+    tags: [security, ai, architecture]
+    items:
+      - Listing what can go wrong
+      - Least privilege
+      - Prompt injection
+      - Limiting what tools an agent can use

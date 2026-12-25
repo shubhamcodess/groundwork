@@ -1,0 +1,70 @@
+# Edit topics below. Field guide: content/README.md
+section: document
+title: NoSQL and MongoDB
+roles: {backend: 3, fullstack: 2, lead: 2, devops: 0, firstjob: 1}
+
+topics:
+  - id: nosql-families
+    title: NoSQL families and when to use them
+    level: core
+    interview: high
+    job: medium
+    needs: [basics.what-db]
+    tags: [database, nosql, architecture, interview-classic]
+    items:
+      - Document
+      - Key-value
+      - Wide column
+      - Graph
+      - Compared with relational
+
+  - id: mongo-crud
+    title: MongoDB documents and queries
+    level: core
+    interview: low
+    job: medium
+    kind: tool
+    needs: [nosql-families]
+    tags: [database, nosql, basics]
+    items:
+      - Documents and collections
+      - CRUD
+      - Operators
+
+  - id: mongo-modelling
+    title: Document modelling
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [mongo-crud]
+    tags: [database, nosql, design]
+    items:
+      - Embed or reference
+      - Model for queries
+      - Schema validation
+      - Unbounded arrays ^
+
+  - id: mongo-indexes
+    title: MongoDB indexes and aggregation
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [mongo-crud]
+    tags: [database, nosql, performance]
+    items:
+      - Compound indexes
+      - Aggregation pipeline
+      - Explain plans
+
+  - id: mongo-scale
+    title: Replica sets, sharding and transactions
+    level: advanced
+    interview: medium
+    job: low
+    needs: [mongo-modelling]
+    tags: [database, nosql, distributed]
+    items:
+      - Replica sets
+      - Read and write concerns
+      - Shard keys
+      - Multi-document transactions

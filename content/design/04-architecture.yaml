@@ -1,0 +1,43 @@
+# Edit topics below. Field guide: content/README.md
+section: architecture
+title: Application architecture
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 2}
+
+topics:
+  - id: layers
+    title: Layered and hexagonal architecture
+    level: advanced
+    interview: medium
+    job: high
+    needs: [principles.solid]
+    tags: [architecture, design]
+    items:
+      - Controller, service and repository
+      - Ports and adapters
+      - Where business rules live
+      - DTOs and mapping
+
+  - id: ddd
+    title: Domain-driven design basics
+    level: expert
+    interview: medium
+    job: medium
+    needs: [layers]
+    tags: [architecture, design, microservices]
+    items:
+      - Ubiquitous language
+      - Entities and value objects
+      - Aggregates
+      - Bounded contexts
+
+  - id: decisions
+    title: Recording design decisions
+    level: advanced
+    interview: low
+    job: medium
+    needs: [layers]
+    tags: [architecture, communication, lead]
+    items:
+      - Decision records
+      - Trade-off tables
+      - Revisiting a decision

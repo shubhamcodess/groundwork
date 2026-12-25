@@ -1,0 +1,57 @@
+# Edit topics below. Field guide: content/README.md
+section: foundations
+title: How models work
+roles: {backend: 1, fullstack: 1, lead: 1, devops: 0, firstjob: 0, aieng: 3, fde: 2}
+
+topics:
+  - id: ml-basics
+    title: Machine learning basics
+    level: foundation
+    interview: medium
+    job: medium
+    tags: [ai, basics]
+    items:
+      - Training compared with inference
+      - Supervised and unsupervised
+      - Overfitting
+      - Precision and recall
+
+  - id: transformers
+    title: Neural networks and transformers
+    level: core
+    interview: medium
+    job: low
+    needs: [ml-basics]
+    tags: [ai, basics, interview-classic]
+    items:
+      - Layers and weights
+      - Attention in plain words
+      - Pretraining and instruction tuning
+      - Why context length matters
+
+  - id: tokens-embeddings
+    title: Tokens and embeddings
+    level: core
+    interview: high
+    job: medium
+    needs: [ml-basics]
+    tags: [ai, basics, interview-classic]
+    items:
+      - Tokenization
+      - Embedding vectors
+      - Cosine similarity
+      - Why token counts drive cost
+
+  - id: model-choice
+    title: Choosing a model
+    level: core
+    interview: medium
+    job: high
+    needs: [tokens-embeddings]
+    tags: [ai, architecture]
+    items:
+      - Hosted compared with open weight
+      - Small, large and reasoning models
+      - Multimodal inputs
+      - Benchmarks and their limits
+      - Test on your own data

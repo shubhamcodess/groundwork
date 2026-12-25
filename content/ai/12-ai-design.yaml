@@ -1,0 +1,47 @@
+# Edit topics below. Field guide: content/README.md
+section: design
+title: AI system design
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 1, firstjob: 1, aieng: 3, fde: 3}
+
+topics:
+  - id: assistant-design
+    title: Design a support or document assistant
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [retrieval.rag-permissions]
+    tags: [ai, system-design, case-study, interview-classic]
+    items:
+      - Data flow and trust boundaries
+      - Retrieval and permissions
+      - Handoff to a person
+      - Evals before launch
+      - Cost estimate
+
+  - id: agent-design
+    title: Design an agent that acts
+    level: expert
+    interview: medium
+    job: medium
+    kind: practice
+    needs: [agents.agent-runtime]
+    tags: [ai, system-design, case-study]
+    items:
+      - Tools and approvals
+      - State and recovery
+      - Observability
+      - Limits on damage
+
+  - id: platform-design
+    title: Design a shared model platform
+    level: expert
+    interview: low
+    job: medium
+    kind: practice
+    needs: [serving.model-gateway]
+    tags: [ai, system-design, architecture]
+    items:
+      - Gateway and quotas
+      - Prompt and model registry
+      - Central logging and evals

@@ -1,0 +1,114 @@
+# Edit topics below. Field guide: content/README.md
+section: loom
+title: Virtual threads and structured concurrency
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 0, firstjob: 1}
+
+topics:
+  - id: virtual-threads
+    title: Virtual threads
+    level: advanced
+    interview: high
+    job: high
+    since: Java 21
+    year: 2023
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    needs: [juc.executors]
+    tags: [concurrency, modern-java, performance, interview-classic]
+    items:
+      - Creating them
+      - Per-task executor
+      - Carrier threads
+      - Blocking is cheap
+
+  - id: platform-vs-virtual
+    title: Platform compared with virtual threads, and when not to use them
+    level: advanced
+    interview: high
+    job: high
+    since: Java 21
+    year: 2023
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    needs: [virtual-threads]
+    tags: [concurrency, design, interview-classic]
+    items:
+      - IO-bound and CPU-bound
+      - No pooling
+      - Memory cost
+      - When not to use them
+
+  - id: pinning
+    title: Pinning, and what changed in Java 24
+    level: expert
+    interview: high
+    job: medium
+    since: Java 24
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [virtual-threads, concurrency.synchronized]
+    tags: [concurrency, debugging, upgrade]
+    items:
+      - What pins a carrier
+      - synchronized before and after 24
+      - Native calls
+      - Finding pinning with JFR ^
+
+  - id: limiting
+    title: Limiting concurrency with semaphores instead of pools
+    level: advanced
+    interview: medium
+    job: high
+    since: Java 21
+    year: 2023
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    needs: [virtual-threads]
+    tags: [concurrency, production]
+    items:
+      - Semaphores
+      - Protecting databases and APIs
+
+  - id: scoped-values
+    title: Scoped values
+    level: advanced
+    interview: medium
+    job: medium
+    since: Java 25
+    year: 2025
+    source: https://openjdk.org/projects/jdk/25/jeps-since-jdk-21
+    needs: [virtual-threads, concurrency.thread-local]
+    tags: [concurrency, modern-java]
+    items:
+      - Binding
+      - Inheritance by child tasks
+      - Compared with ThreadLocal
+
+  - id: structured
+    title: Structured concurrency
+    level: expert
+    interview: medium
+    job: medium
+    since: Java 21
+    year: 2023
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    preview: true
+    needs: [virtual-threads]
+    tags: [concurrency, async, modern-java]
+    items:
+      - Task scopes
+      - Failure and cancellation
+      - Preview status
+
+  - id: reactive-vs-loom
+    title: Virtual threads compared with reactive code
+    level: advanced
+    interview: medium
+    job: medium
+    since: Java 21
+    year: 2023
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    needs: [virtual-threads]
+    tags: [async, design, concurrency]
+    items:
+      - Thread per request
+      - Reactive pipelines
+      - Back pressure
+      - Migration choices

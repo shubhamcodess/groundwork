@@ -1,0 +1,30 @@
+# Edit topics below. Field guide: content/README.md
+section: role
+title: The role
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 1, fde: 3}
+
+topics:
+  - id: what-fde-does
+    title: What a forward deployed engineer does
+    level: foundation
+    interview: high
+    job: high
+    tags: [fde, basics]
+    items:
+      - Working inside a customer's problem
+      - Owning from scoping to production
+      - Compared with software, solutions and consulting roles
+      - Feeding lessons back to the product
+
+  - id: companies
+    title: Reading job descriptions
+    level: foundation
+    interview: medium
+    job: low
+    needs: [what-fde-does]
+    tags: [fde, career]
+    items:
+      - AI labs
+      - Data platform companies
+      - Enterprise software teams
+      - Travel and on-site expectations

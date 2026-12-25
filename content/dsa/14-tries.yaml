@@ -1,0 +1,20 @@
+# Edit topics below. Field guide: content/README.md
+section: tries
+title: Tries
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: trie-basics
+    title: Prefix trees
+    level: advanced
+    interview: medium
+    job: low
+    kind: practice
+    needs: [trees.tree-basics]
+    tags: [trie, strings, coding-exercise]
+    note: "Spot it: many words that share prefixes."
+    items:
+      - Implement Trie (Prefix Tree) [medium] | https://leetcode.com/problems/implement-trie-prefix-tree/
+      - Design Add and Search Words Data Structure [medium] | https://leetcode.com/problems/design-add-and-search-words-data-structure/
+      - Replace Words [medium]
+      - Word Search II [hard] | https://leetcode.com/problems/word-search-ii/

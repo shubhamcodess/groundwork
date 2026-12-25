@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{name}}: developer study roadmap</title>
+<meta name="claude:search" content="A study and interview roadmap for developers. Answer a few questions about your role, experience and time, then get a matched study sheet of Java, Spring, database, DSA, system design, DevOps, cloud, AI and forward deployed engineering topics. Tick them off and download a PDF or week plan. Light and dark themes.">
+<meta name="description" content="{{summary}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{name}}: {{heading}}">
+<meta property="og:description" content="{{summary}}">
+<meta name="theme-color" content="#e9eef0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14202a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">{{head}}
+<script>try{var t=JSON.parse(localStorage.getItem("roadmap-v1")||"{}").theme;if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="wordmark" href="#home">{{name}}</a>
+    <nav aria-label="Main" id="nav">
+      <a href="#home" data-view="build">Build</a>
+      <a href="#sheet" data-view="sheet">My sheet <span id="navcount" class="num"></span></a>
+      <a href="#topics" data-view="topics">All topics</a>
+      <a href="#about" data-view="about">About</a>
+    </nav>
+    <button type="button" class="btn quiet" id="theme"></button>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <noscript><p>This page needs JavaScript to build your sheet. Every topic is also listed in TOPICS.md in the repository.</p></noscript>
+
+  <div id="view-build" class="view narrow">
+    <h1>{{heading}}</h1>
+    <p class="lede">{{summary}}</p>
+    <p id="have" class="have" hidden></p>
+
+    <form id="form" novalidate>
+      <fieldset class="q">
+        <legend>Which role are you preparing for?</legend>
+        <div id="f-role" class="cards"></div>
+      </fieldset>
+
+      <fieldset class="q">
+        <legend>How many years have you worked as a developer?</legend>
+        <p class="hint">Give a range if you are not sure. It decides what you learn, revise or skim.</p>
+        <div class="range">
+          <span class="stepper" data-num="from" data-label="Years, from"></span>
+          <span>to</span>
+          <span class="stepper" data-num="to" data-label="Years, to"></span>
+          <span>years</span>
+        </div>
+      </fieldset>
+
+      <fieldset class="q">
+        <legend>Which areas do you want?</legend>
+        <p class="hint">The number is how many topics each area adds. <button type="button" class="link" id="areas-all">Select all</button> <button type="button" class="link" id="areas-usual">Use the usual ones for this role</button></p>
+        <div id="f-areas" class="chips"></div>
+      </fieldset>
+
+      <fieldset class="q">
+        <legend>How much do you want?</legend>
+        <div id="f-mode" class="cards two"></div>
+      </fieldset>
+
+      <fieldset class="q">
+        <legend>Which levels?</legend>
+        <p class="hint">Picked from your role and years. Change them if you like.</p>
+        <div id="f-levels" class="chips"></div>
+      </fieldset>
+
+      <fieldset class="q">
+        <legend>How much time do you have?</legend>
+        <div class="times">
+          <div><span class="lab">Hours a week</span><span class="stepper" data-num="hw" data-label="Hours a week"></span></div>
+          <div><span class="lab">Weeks until your interview</span><span class="stepper" data-num="wk" data-label="Weeks until your interview"></span><span class="hint">0 means no date.</span></div>
+        </div>
+      </fieldset>
+
+      <div class="more">
+        <button type="button" class="disclose" id="more-btn" aria-expanded="false" aria-controls="more-panel"><span class="chev" aria-hidden="true"></span>More options</button>
+        <div id="more-panel" hidden>
+          <div id="f-asked"></div>
+          <fieldset class="q sub">
+            <legend>Coming back from a break?</legend>
+            <div id="f-last" class="chips"></div>
+          </fieldset>
+        </div>
+      </div>
+
+      <div class="go">
+        <p id="live" aria-live="polite"></p>
+        <button type="button" class="btn primary big" id="build">Build my sheet</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="view-sheet" class="view narrow" hidden>
+    <div id="sheet-empty" class="empty" hidden>
+      <h1>No sheet yet</h1>
+      <p>Answer the questions and press Build my sheet.</p>
+      <p><a class="btn primary" href="#home">Answer the questions</a></p>
+    </div>
+    <div id="sheet-body">
+      <div class="head">
+        <div>
+          <h1 id="sheet-title"></h1>
+          <p id="answers" class="answers"></p>
+        </div>
+        <div class="buttons">
+          <a class="btn" href="#home">Change answers</a>
+          <a class="btn primary" href="#export">Download or print</a>
+        </div>
+      </div>
+      <p id="changed" class="notice" hidden>Your answers changed after this sheet was built. <a href="#home">Update the sheet</a> to use them.</p>
+      <p id="stats" class="stats"></p>
+      <div id="progress" class="progress"></div>
+      <div class="bar-row">
+        <div class="arrange"><span class="lab">Arrange by</span><div class="seg" role="radiogroup" aria-label="Arrange by" data-arrange></div></div>
+        <button type="button" class="link" id="expand"></button>
+      </div>
+      <p class="hint">Tick a topic when you finish it. Ticks are saved in this browser.</p>
+      <div id="rows"></div>
+      <p id="removed"></p>
+      <div class="backup">
+        <h2>Keep a copy of your progress</h2>
+        <p>It is saved only in this browser. A backup file moves it to another device.</p>
+        <div class="buttons">
+          <button type="button" class="btn" id="backup-save">Download backup</button>
+          <label class="btn" for="backup-file">Load a backup</label>
+          <input type="file" id="backup-file" accept="application/json,.json" class="sr">
+        </div>
+        <p id="backup-msg" role="status" class="msg"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="view-topics" class="view narrow" hidden>
+    <h1>All topics</h1>
+    <p class="lede">Everything in the list, for every role. Add anything to your sheet.</p>
+    <div class="searchbox">
+      <input type="text" id="q" role="searchbox" aria-label="Search all topics" placeholder="Search all topics, for example indexing" autocomplete="off">
+      <button type="button" class="link" id="q-clear" hidden>Clear</button>
+    </div>
+    <button type="button" class="areapick" id="area-pick" aria-expanded="false" aria-controls="area-nav"><span id="area-now"></span><span class="chev" aria-hidden="true"></span></button>
+    <nav id="area-nav" class="chips" aria-label="Areas"></nav>
+    <p id="all-note" class="hint"></p>
+    <div id="all"></div>
+  </div>
+
+  <div id="view-export" class="view export" hidden>
+    <aside class="side" aria-label="Download options">
+      <p><a href="#sheet">Back to my sheet</a></p>
+      <h1>Download</h1>
+      <div id="x-controls">
+        <p class="lab">Headings by</p>
+        <div class="seg" role="radiogroup" aria-label="Headings by" data-arrange></div>
+        <div id="x-inc" class="checks"></div>
+        <div class="stack">
+          <button type="button" class="btn primary" id="dl-pdf">Download PDF</button>
+          <button type="button" class="btn" id="dl-html">Download web page</button>
+          <button type="button" class="btn" id="dl-md">Download Markdown</button>
+          <button type="button" class="btn" id="copy">Copy as text</button>
+        </div>
+        <p id="x-msg" role="status" class="msg"></p>
+        <textarea id="x-raw" rows="8" hidden aria-label="Sheet as text"></textarea>
+      </div>
+    </aside>
+    <article id="paper" class="paper" aria-label="Preview"></article>
+  </div>
+
+  <div id="view-about" class="view narrow prose" hidden>
+    <h1>How this list is made</h1>
+    <p>Topics are written for this site and checked against official documentation, open repositories and interview question lists. Practice problems live on LeetCode. This site links to them.</p>
+    <h2>What goes on your sheet</h2>
+    <p>Your sheet holds the topics that match your role, areas and levels. "Must-study only" is a short list for each role, picked by judgement. "Add optional topics" includes everything else that fits the role.</p>
+    <h2>Learn, revise, skim</h2>
+    <p>Each topic says what to do with it at your years of experience. "Later" means it can wait.</p>
+    <h2>Estimates</h2>
+    <p>Levels, "asked often" marks, problem difficulty and hours are estimates. Use them to plan, and trust what a job description asks for over any list.</p>
+    <h2>Your data</h2>
+    <p>Your answers and progress stay in this browser. The site has no account, no analytics and sends nothing anywhere. Links to articles and problems open other sites.</p>
+    <h2>Fix or add something</h2>
+    <p>Every topic lives in a small text file, so corrections are easy to make.</p>
+    <p id="about-links"></p>
+  </div>
+</main>
+
+<footer class="wrap foot">
+  <p>{{name}}. Levels and hours are estimates.</p>
+  <p id="footlinks"></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

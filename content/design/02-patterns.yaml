@@ -1,0 +1,64 @@
+# Edit topics below. Field guide: content/README.md
+section: patterns
+title: Design patterns
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 2}
+
+topics:
+  - id: creational
+    title: Creational patterns
+    level: core
+    interview: high
+    job: medium
+    needs: [principles.solid]
+    tags: [design-patterns, oop, interview-classic]
+    items:
+      - Singleton and its problems
+      - Factory method
+      - Abstract factory^
+      - Builder
+      - Prototype^
+
+  - id: structural
+    title: Structural patterns
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [creational]
+    tags: [design-patterns, oop]
+    items:
+      - Adapter
+      - Decorator
+      - Facade
+      - Proxy
+      - Composite
+      - Flyweight^
+      - Bridge^
+
+  - id: behavioural
+    title: Behavioural patterns
+    level: advanced
+    interview: high
+    job: medium
+    needs: [creational]
+    tags: [design-patterns, oop, interview-classic]
+    items:
+      - Strategy
+      - Observer
+      - Template method
+      - State
+      - Command
+      - Chain of responsibility
+      - Iterator
+
+  - id: patterns-in-spring
+    title: Patterns you already use in Java and Spring
+    level: advanced
+    interview: medium
+    job: high
+    needs: [creational]
+    tags: [design-patterns, spring]
+    items:
+      - Proxy in AOP and transactions
+      - Template classes
+      - Factory in the container
+      - Observer with events

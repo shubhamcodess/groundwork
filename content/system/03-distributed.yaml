@@ -1,0 +1,97 @@
+# Edit topics below. Field guide: content/README.md
+section: distributed
+title: Distributed systems
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 2, firstjob: 1}
+
+topics:
+  - id: consistency
+    title: Consistency models and CAP
+    level: advanced
+    interview: high
+    job: medium
+    needs: [building-blocks.data-choice]
+    tags: [system-design, distributed, interview-classic]
+    items:
+      - CAP in plain words
+      - Strong and eventual consistency
+      - Read your own writes
+      - Quorums^
+
+  - id: consistent-hashing
+    title: Consistent hashing
+    level: advanced
+    interview: high
+    job: medium
+    needs: [building-blocks.caching]
+    tags: [system-design, distributed, algorithms, interview-classic]
+    items:
+      - The problem with modulo
+      - The hash ring
+      - Virtual nodes
+
+  - id: consensus
+    title: Consensus and leader election
+    level: expert
+    interview: medium
+    job: low
+    needs: [consistency]
+    tags: [system-design, distributed]
+    items:
+      - Why agreement is hard
+      - Raft in outline
+      - Leader election
+      - Distributed locks and fencing
+
+  - id: time-ids
+    title: Time, ordering and ids
+    level: expert
+    interview: medium
+    job: low
+    needs: [consistency]
+    tags: [system-design, distributed]
+    items:
+      - Clock drift
+      - Logical clocks
+      - Sortable unique ids
+      - Idempotent operations
+
+  - id: resilience
+    title: Failure handling patterns
+    level: advanced
+    interview: high
+    job: high
+    needs: [basics.latency-availability]
+    tags: [system-design, reliability, interview-classic]
+    items:
+      - Timeouts
+      - Retries with backoff and jitter
+      - Circuit breakers
+      - Bulkheads
+      - Graceful degradation
+
+  - id: microservices
+    title: Monolith, modular monolith and microservices
+    level: advanced
+    interview: high
+    job: high
+    needs: [basics.scalability]
+    tags: [system-design, microservices, architecture, interview-classic]
+    items:
+      - When to split
+      - Service boundaries
+      - Sync and async calls
+      - Data per service
+      - Strangler migration^
+
+  - id: multi-region
+    title: Multi-region and disaster recovery
+    level: expert
+    interview: medium
+    job: medium
+    needs: [resilience]
+    tags: [system-design, reliability, cloud]
+    items:
+      - Active and passive
+      - Active and active
+      - Recovery time and data loss targets
+      - Failover drills

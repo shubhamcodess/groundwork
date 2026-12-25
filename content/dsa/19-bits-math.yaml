@@ -1,0 +1,38 @@
+# Edit topics below. Field guide: content/README.md
+section: bits-math
+title: Bits and maths
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: bits
+    title: Bit manipulation
+    level: core
+    interview: medium
+    job: low
+    kind: practice
+    needs: [basics.big-o]
+    tags: [bits, coding-exercise]
+    note: "Spot it: pairs that cancel with XOR, or small sets stored as bits."
+    items:
+      - AND, OR, XOR and shifts
+      - Single Number [easy] | https://leetcode.com/problems/single-number/
+      - Number of 1 Bits [easy] | https://leetcode.com/problems/number-of-1-bits/
+      - Counting Bits [easy] | https://leetcode.com/problems/counting-bits/
+      - Reverse Bits [easy] | https://leetcode.com/problems/reverse-bits/
+      - Sum of Two Integers [medium] | https://leetcode.com/problems/sum-of-two-integers/
+
+  - id: math
+    title: Number questions
+    level: core
+    interview: low
+    job: low
+    kind: practice
+    needs: [basics.big-o]
+    tags: [math, coding-exercise]
+    items:
+      - Palindrome Number [easy]
+      - Sqrt(x) [easy] | https://leetcode.com/problems/sqrtx/
+      - Pow(x, n) [medium] | https://leetcode.com/problems/powx-n/
+      - Count Primes [medium]
+      - Greatest common divisor
+      - Modular arithmetic

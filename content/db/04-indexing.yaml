@@ -1,0 +1,83 @@
+# Edit topics below. Field guide: content/README.md
+section: indexing
+title: Indexes
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 2}
+
+topics:
+  - id: index-basics
+    title: How an index works
+    level: core
+    interview: high
+    job: high
+    needs: [basics.select-filter]
+    tags: [database, performance, data-structures, interview-classic]
+    items:
+      - B-tree structure
+      - Index compared with full scan
+      - Cost on writes
+      - Primary key indexes
+
+  - id: composite
+    title: Composite indexes and column order
+    level: advanced
+    interview: high
+    job: high
+    needs: [index-basics]
+    tags: [database, performance, interview-classic]
+    items:
+      - Leftmost prefix
+      - Equality before range
+      - Indexes for sorting
+      - Redundant indexes ^
+
+  - id: covering-clustered
+    title: Clustered, covering and index-only access
+    level: advanced
+    interview: high
+    job: medium
+    needs: [composite]
+    tags: [database, performance, interview-classic]
+    items:
+      - Clustered and non-clustered
+      - Covering indexes
+      - Index-only scans
+
+  - id: index-misses
+    title: Why an index is not used
+    level: advanced
+    interview: high
+    job: high
+    needs: [composite]
+    tags: [database, performance, debugging, interview-classic]
+    items:
+      - Functions on columns
+      - Type mismatches
+      - Leading wildcards
+      - Low selectivity
+      - Stale statistics ^
+
+  - id: special-indexes
+    title: Partial, expression and other index types
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [composite]
+    tags: [database, performance]
+    items:
+      - Partial indexes
+      - Expression indexes
+      - Hash
+      - GIN and GiST ^
+      - BRIN ^
+
+  - id: index-operations
+    title: Adding indexes safely in production
+    level: advanced
+    interview: low
+    job: medium
+    needs: [index-basics]
+    tags: [database, production]
+    items:
+      - Concurrent builds
+      - Finding unused indexes
+      - Index bloat ^

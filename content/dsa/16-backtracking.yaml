@@ -1,0 +1,40 @@
+# Edit topics below. Field guide: content/README.md
+section: backtracking
+title: Backtracking
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: subsets
+    title: Subsets and combinations
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [basics.recursion]
+    tags: [backtracking, recursion, patterns]
+    note: "Spot it: choose or skip each item and list every result."
+    items:
+      - Subsets [medium] | https://leetcode.com/problems/subsets/
+      - Subsets II [medium] | https://leetcode.com/problems/subsets-ii/
+      - Combinations [medium] | https://leetcode.com/problems/combinations/
+      - Combination Sum [medium]
+      - Combination Sum II [medium]
+      - Letter Combinations of a Phone Number [medium] | https://leetcode.com/problems/letter-combinations-of-a-phone-number/
+
+  - id: permutations
+    title: Permutations and placement
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [subsets]
+    tags: [backtracking, recursion, coding-exercise]
+    note: "Spot it: try a choice, check the rules, undo it."
+    items:
+      - Permutations [medium] | https://leetcode.com/problems/permutations/
+      - Permutations II [medium]
+      - Generate Parentheses [medium] | https://leetcode.com/problems/generate-parentheses/
+      - Palindrome Partitioning [medium]
+      - Word Search [medium]
+      - N-Queens [hard]
+      - Sudoku Solver [hard] | https://leetcode.com/problems/sudoku-solver/

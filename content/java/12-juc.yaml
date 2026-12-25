@@ -1,0 +1,185 @@
+# Edit topics below. Field guide: content/README.md
+section: juc
+title: Concurrency toolkit
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 0, firstjob: 1}
+
+topics:
+  - id: executors
+    title: ExecutorService and thread pools
+    level: core
+    interview: high
+    job: high
+    needs: [concurrency.creating-threads]
+    tags: [concurrency, async, interview-classic]
+    items:
+      - Executor and ExecutorService
+      - Fixed and cached pools
+      - submit and execute
+      - Shutdown
+
+  - id: pool-tuning
+    title: Pool sizing, queues and rejection policies
+    level: advanced
+    interview: high
+    job: high
+    needs: [executors]
+    tags: [concurrency, performance, production, interview-classic]
+    items:
+      - Core and max size
+      - Work queues
+      - Rejection policies
+      - Sizing for CPU and IO
+      - Monitoring pools ^
+
+  - id: scheduled
+    title: Scheduled executors
+    level: core
+    interview: low
+    job: medium
+    needs: [executors]
+    tags: [concurrency, async]
+    items:
+      - Delays
+      - Fixed rate and fixed delay
+      - Exceptions stop the schedule ^
+
+  - id: futures
+    title: Future and timeouts
+    level: core
+    interview: medium
+    job: high
+    needs: [executors]
+    tags: [concurrency, async]
+    items:
+      - get with timeout
+      - cancel
+      - invokeAll and invokeAny
+
+  - id: completable-future
+    title: CompletableFuture composition and error handling
+    level: advanced
+    interview: high
+    job: high
+    needs: [futures]
+    tags: [concurrency, async, interview-classic]
+    items:
+      - supplyAsync
+      - thenApply and thenCompose
+      - allOf and anyOf
+      - Exception handling
+      - Choosing executors ^
+
+  - id: fork-join
+    title: Fork/join and work stealing
+    level: advanced
+    interview: medium
+    job: low
+    needs: [executors]
+    tags: [concurrency, performance]
+    items:
+      - Divide and conquer
+      - RecursiveTask
+      - Work stealing
+
+  - id: concurrent-hashmap
+    title: ConcurrentHashMap internals
+    level: advanced
+    interview: high
+    job: high
+    needs: [collections.hashmap-internals, concurrency.races]
+    tags: [concurrency, collections, data-structures, interview-classic]
+    items:
+      - Bin locking
+      - compute and merge
+      - Weakly consistent views
+      - Size estimates ^
+
+  - id: blocking-queues
+    title: BlockingQueue and producer-consumer
+    level: advanced
+    interview: high
+    job: medium
+    needs: [executors]
+    tags: [concurrency, collections, async]
+    items:
+      - ArrayBlockingQueue
+      - LinkedBlockingQueue
+      - Producer and consumer
+      - Back pressure ^
+
+  - id: atomics
+    title: Atomic classes and compare-and-set
+    level: advanced
+    interview: high
+    job: medium
+    needs: [concurrency.volatile]
+    tags: [concurrency, performance, interview-classic]
+    items:
+      - AtomicInteger and AtomicReference
+      - Compare-and-set
+      - ABA problem ^
+
+  - id: adders
+    title: LongAdder and contention
+    level: expert
+    interview: low
+    job: medium
+    needs: [atomics]
+    tags: [concurrency, performance]
+    items:
+      - LongAdder
+      - Contention
+      - False sharing ^
+
+  - id: locks
+    title: ReentrantLock, ReadWriteLock, StampedLock and Condition
+    level: advanced
+    interview: high
+    job: medium
+    needs: [concurrency.synchronized]
+    tags: [concurrency, interview-classic]
+    items:
+      - ReentrantLock
+      - tryLock and fairness
+      - ReadWriteLock
+      - StampedLock ^
+      - Condition
+
+  - id: coordinators
+    title: CountDownLatch, CyclicBarrier, Phaser and Semaphore
+    level: advanced
+    interview: high
+    job: medium
+    needs: [executors]
+    tags: [concurrency, interview-classic]
+    items:
+      - CountDownLatch
+      - CyclicBarrier
+      - Semaphore
+      - Phaser ^
+
+  - id: problems
+    title: "Classic exercises: bounded buffer, ordered printing, dining philosophers"
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [locks, blocking-queues]
+    tags: [concurrency, coding-exercise, interview-classic]
+    items:
+      - Bounded buffer
+      - Print odd and even in order
+      - Dining philosophers
+      - Rate limiter ^
+
+  - id: concurrent-collections
+    title: CopyOnWriteArrayList, skip lists and other concurrent collections
+    level: advanced
+    interview: high
+    job: medium
+    needs: [concurrent-hashmap]
+    tags: [concurrency, collections]
+    items:
+      - CopyOnWriteArrayList
+      - ConcurrentLinkedQueue
+      - ConcurrentSkipListMap ^

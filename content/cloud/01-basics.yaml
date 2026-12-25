@@ -1,0 +1,45 @@
+# Edit topics below. Field guide: content/README.md
+section: basics
+title: Cloud basics
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 3, firstjob: 1}
+note: "Examples use AWS names. Azure and Google Cloud have matching services."
+
+topics:
+  - id: cloud-ideas
+    title: What the cloud gives you
+    level: foundation
+    interview: medium
+    job: high
+    tags: [cloud, basics, interview-classic]
+    items:
+      - Regions and zones
+      - IaaS, PaaS and serverless
+      - Shared responsibility
+      - Pay for what you use
+
+  - id: iam
+    title: Accounts, identity and access
+    level: core
+    interview: high
+    job: high
+    needs: [cloud-ideas]
+    tags: [cloud, security]
+    items:
+      - Users, roles and policies
+      - Least privilege
+      - Temporary credentials
+      - Separate environments
+
+  - id: networking
+    title: Cloud networking
+    level: core
+    interview: medium
+    job: high
+    needs: [cloud-ideas]
+    tags: [cloud, networking]
+    items:
+      - Virtual networks and subnets
+      - Public and private subnets
+      - Security groups
+      - NAT and gateways
+      - Private endpoints^

@@ -1,0 +1,107 @@
+# Edit topics below. Field guide: content/README.md
+section: performance
+title: Query performance
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 1, firstjob: 2}
+
+topics:
+  - id: explain
+    title: Reading query plans
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [indexing.index-basics]
+    tags: [database, performance, debugging, interview-classic]
+    items:
+      - EXPLAIN and EXPLAIN ANALYZE
+      - Scan types
+      - Row estimates
+      - Buffers ^
+
+  - id: slow-queries
+    title: Finding and fixing slow queries
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [explain]
+    tags: [database, performance, debugging, production, interview-classic]
+    items:
+      - Slow query log
+      - pg_stat_statements
+      - Rewriting queries
+      - Measuring before and after
+
+  - id: join-algorithms
+    title: How joins run
+    level: expert
+    interview: medium
+    job: low
+    needs: [explain]
+    tags: [database, performance, data-structures]
+    items:
+      - Nested loop
+      - Hash join
+      - Merge join
+
+  - id: pagination
+    title: Pagination at scale
+    level: advanced
+    interview: medium
+    job: high
+    needs: [indexing.composite]
+    tags: [database, performance, rest]
+    items:
+      - Offset and its cost
+      - Keyset pagination
+      - Counting rows
+
+  - id: n-plus-one
+    title: N+1 and chatty data access
+    level: core
+    interview: high
+    job: high
+    needs: [querying.joins]
+    tags: [database, performance, orm, interview-classic]
+    items:
+      - What causes it
+      - Join or batch instead
+      - Spotting it in logs
+
+  - id: connection-pools
+    title: Connections and pooling
+    level: advanced
+    interview: medium
+    job: high
+    needs: [basics.what-db]
+    tags: [database, performance, production]
+    items:
+      - Cost of a connection
+      - Pool sizing
+      - PgBouncer and poolers ^
+
+  - id: bulk-loading
+    title: Bulk inserts and updates
+    level: advanced
+    interview: low
+    job: medium
+    needs: [basics.ddl-dml]
+    tags: [database, performance, production]
+    items:
+      - Batching
+      - COPY and load tools
+      - Updating large tables in chunks ^
+
+  - id: tuning-exercise
+    title: A query tuning walkthrough
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [slow-queries]
+    tags: [database, performance, coding-exercise, interview-classic]
+    items:
+      - Read the plan
+      - Add or change an index
+      - Rewrite the query
+      - Explain the trade-off

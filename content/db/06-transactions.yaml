@@ -1,0 +1,111 @@
+# Edit topics below. Field guide: content/README.md
+section: transactions
+title: Transactions and concurrency
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 2}
+
+topics:
+  - id: acid
+    title: Transactions and ACID
+    level: core
+    interview: high
+    job: high
+    needs: [basics.ddl-dml]
+    tags: [database, transactions, interview-classic]
+    items:
+      - Atomicity
+      - Consistency
+      - Isolation
+      - Durability
+      - Commit, rollback, savepoints
+
+  - id: anomalies
+    title: Read anomalies
+    level: advanced
+    interview: high
+    job: medium
+    needs: [acid]
+    tags: [database, transactions, concurrency, interview-classic]
+    items:
+      - Dirty read
+      - Non-repeatable read
+      - Phantom read
+      - Lost update
+      - Write skew ^
+
+  - id: isolation-levels
+    title: Isolation levels
+    level: advanced
+    interview: high
+    job: high
+    needs: [anomalies]
+    tags: [database, transactions, concurrency, interview-classic]
+    items:
+      - Read committed
+      - Repeatable read
+      - Serializable
+      - Database defaults
+
+  - id: mvcc
+    title: Multi-version concurrency control
+    level: expert
+    interview: medium
+    job: medium
+    needs: [isolation-levels]
+    tags: [database, transactions, concurrency]
+    items:
+      - Row versions
+      - Snapshots
+      - Readers and writers
+      - Long transactions
+
+  - id: locks
+    title: Locks
+    level: advanced
+    interview: high
+    job: high
+    needs: [acid]
+    tags: [database, transactions, concurrency, interview-classic]
+    items:
+      - Row and table locks
+      - SELECT FOR UPDATE
+      - SKIP LOCKED for queues ^
+      - Advisory locks ^
+
+  - id: deadlocks
+    title: Deadlocks
+    level: advanced
+    interview: medium
+    job: high
+    needs: [locks]
+    tags: [database, transactions, concurrency, debugging]
+    items:
+      - How they happen
+      - Detection
+      - Consistent ordering
+      - Retrying
+
+  - id: optimistic-pessimistic
+    title: Optimistic and pessimistic control
+    level: advanced
+    interview: high
+    job: high
+    needs: [locks]
+    tags: [database, transactions, design, interview-classic]
+    items:
+      - Version columns
+      - Compare and set updates
+      - Choosing between them
+      - Overselling exercise ^
+
+  - id: distributed-tx
+    title: Transactions across services
+    level: advanced
+    interview: high
+    job: medium
+    needs: [acid]
+    tags: [database, transactions, distributed, microservices, interview-classic]
+    items:
+      - Two-phase commit
+      - Sagas
+      - Outbox
+      - Idempotency keys

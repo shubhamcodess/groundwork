@@ -1,0 +1,122 @@
+# Edit topics below. Field guide: content/README.md
+section: build
+title: Modules, packaging and build tools
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 3, firstjob: 2}
+
+topics:
+  - id: jar
+    title: JAR files and manifests
+    level: foundation
+    interview: low
+    job: medium
+    kind: tool
+    needs: [setup.packages-classpath]
+    tags: [build]
+    items:
+      - Creating a jar
+      - Manifest
+      - Executable jars
+
+  - id: maven
+    title: Maven lifecycle, dependencies and scopes
+    level: core
+    interview: medium
+    job: high
+    kind: tool
+    needs: [jar]
+    tags: [build, tooling]
+    items:
+      - POM
+      - Lifecycle phases
+      - Dependency scopes
+      - Plugins
+      - Multi-module projects ^
+
+  - id: gradle
+    title: Gradle basics
+    level: core
+    interview: low
+    job: medium
+    kind: tool
+    needs: [jar]
+    tags: [build, tooling]
+    items:
+      - Build file
+      - Tasks
+      - Dependency configurations
+
+  - id: conflicts
+    title: Dependency conflicts and version management
+    level: advanced
+    interview: medium
+    job: high
+    needs: [maven]
+    tags: [build, debugging, production]
+    items:
+      - Dependency tree
+      - Version conflicts
+      - BOM files
+
+  - id: supply-chain
+    title: Checking dependencies for known vulnerabilities
+    level: advanced
+    interview: low
+    job: high
+    needs: [maven]
+    tags: [build, security]
+    items:
+      - Vulnerability scans
+      - Update policy
+      - SBOM ^
+
+  - id: modules
+    title: "Java modules: requires, exports, opens"
+    level: advanced
+    interview: medium
+    job: low
+    since: Java 9
+    needs: [jar]
+    tags: [build, design, modern-java]
+    items:
+      - requires
+      - exports
+      - opens
+      - Unnamed module
+
+  - id: service-loader
+    title: ServiceLoader and plugins
+    level: advanced
+    interview: low
+    job: low
+    needs: [modules]
+    tags: [design, build]
+    items:
+      - Service interface
+      - Provider registration
+
+  - id: jlink-jpackage
+    title: jlink, and jpackage from 16
+    level: expert
+    interview: low
+    job: low
+    kind: tool
+    since: Java 9
+    needs: [modules]
+    tags: [build, production]
+    items:
+      - Custom runtime
+      - Native installers
+
+  - id: logging
+    title: Logging with SLF4J and Logback
+    level: core
+    interview: medium
+    job: high
+    needs: [maven]
+    roles: {backend: 3, fullstack: 3, lead: 3, devops: 3, firstjob: 2}
+    tags: [production, debugging, tooling]
+    items:
+      - SLF4J API
+      - Levels
+      - Logback config
+      - Structured logs and trace ids ^

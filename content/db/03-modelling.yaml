@@ -1,0 +1,94 @@
+# Edit topics below. Field guide: content/README.md
+section: modelling
+title: Data modelling
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 0, firstjob: 2}
+
+topics:
+  - id: er-modelling
+    title: Entities and relationships
+    level: foundation
+    interview: medium
+    job: high
+    needs: [basics.tables-keys]
+    tags: [design, database]
+    items:
+      - One to one
+      - One to many
+      - Many to many and junction tables
+      - ER diagrams
+
+  - id: normalization
+    title: Normalization
+    level: core
+    interview: high
+    job: high
+    needs: [er-modelling]
+    tags: [design, database, interview-classic]
+    items:
+      - First, second and third normal form
+      - Anomalies
+      - BCNF ^
+
+  - id: denormalization
+    title: Denormalizing on purpose
+    level: advanced
+    interview: medium
+    job: high
+    needs: [normalization]
+    tags: [design, performance, database]
+    items:
+      - Read-heavy shortcuts
+      - Derived columns
+      - Keeping copies in step
+
+  - id: schema-patterns
+    title: Common schema patterns
+    level: advanced
+    interview: medium
+    job: high
+    needs: [normalization]
+    tags: [design, production, database]
+    items:
+      - Soft delete
+      - Audit history
+      - Multi-tenant data
+      - Hierarchies ^
+      - Money and ledgers ^
+
+  - id: event-models
+    title: Event sourcing and read models
+    level: expert
+    interview: medium
+    job: low
+    needs: [normalization]
+    tags: [design, architecture, distributed]
+    items:
+      - Events as the record
+      - CQRS and read models
+      - When it is too much
+
+  - id: design-exercises
+    title: Schema design exercises
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [normalization]
+    tags: [design, coding-exercise, interview-classic, architecture]
+    items:
+      - Model an online shop
+      - Model a booking system
+      - Model a social feed ^
+      - Explain your keys and indexes
+
+  - id: retention
+    title: Archiving and data retention
+    level: expert
+    interview: low
+    job: medium
+    needs: [schema-patterns]
+    tags: [production, database, security]
+    items:
+      - Archiving old rows
+      - Retention rules
+      - Deleting personal data ^

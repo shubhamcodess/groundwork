@@ -1,0 +1,7 @@
+# Settings for the System design block. Blocks are shown in 'order'.
+title: System design
+short: System design
+order: 6
+checked_against:
+  - https://github.com/donnemartin/system-design-primer
+  - https://github.com/karanpratapsingh/system-design

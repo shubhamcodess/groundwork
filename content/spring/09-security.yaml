@@ -1,0 +1,134 @@
+# Edit topics below. Field guide: content/README.md
+section: security
+title: Spring Security
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 1, firstjob: 3}
+
+topics:
+  - id: filter-chain
+    title: The security filter chain
+    level: core
+    interview: high
+    job: high
+    needs: [web.filters-interceptors]
+    tags: [security, web, interview-classic]
+    items:
+      - SecurityFilterChain bean
+      - Lambda configuration
+      - Order of filters ^
+      - Several chains ^
+
+  - id: authn-authz
+    title: Authentication compared with authorization
+    level: foundation
+    interview: high
+    job: high
+    needs: [web.controllers]
+    tags: [security, basics, interview-classic]
+    items:
+      - Principal and authorities
+      - 401 and 403
+      - SecurityContext
+
+  - id: users-passwords
+    title: Users and password storage
+    level: core
+    interview: medium
+    job: high
+    needs: [authn-authz]
+    tags: [security]
+    items:
+      - UserDetailsService
+      - PasswordEncoder
+      - Form and basic login
+
+  - id: authorization-rules
+    title: Authorization rules
+    level: core
+    interview: high
+    job: high
+    needs: [filter-chain, authn-authz]
+    tags: [security, design, interview-classic]
+    items:
+      - authorizeHttpRequests
+      - "@PreAuthorize"
+      - Roles and authorities
+      - Object-level checks
+
+  - id: jwt
+    title: JWT and resource servers
+    level: advanced
+    interview: high
+    job: high
+    needs: [filter-chain]
+    tags: [security, rest, microservices, interview-classic]
+    items:
+      - Token structure
+      - Validating tokens
+      - Expiry and refresh
+      - Revocation trade-offs
+
+  - id: oauth2
+    title: OAuth2 and OpenID Connect login
+    level: advanced
+    interview: high
+    job: high
+    needs: [jwt]
+    tags: [security, microservices, interview-classic]
+    items:
+      - Authorization code with PKCE
+      - Client credentials
+      - OAuth2 client
+      - Scopes
+
+  - id: csrf-sessions
+    title: CSRF, sessions and CORS rules
+    level: core
+    interview: high
+    job: medium
+    needs: [filter-chain]
+    tags: [security, web, interview-classic]
+    items:
+      - When CSRF matters
+      - SPA setup
+      - Session fixation
+      - Stateless APIs
+
+  - id: auth-server
+    title: Authorization Server
+    level: expert
+    interview: low
+    job: low
+    since: Boot 4.0
+    year: 2025
+    source: https://spring.io/blog/2025/11/20/spring-boot-4-0-0-available-now/
+    needs: [oauth2]
+    tags: [security, microservices, upgrade]
+    items:
+      - Issuing tokens
+      - Client registration
+      - When to buy instead
+
+  - id: mfa-passkeys
+    title: Multi-factor login and passkeys
+    level: expert
+    interview: low
+    job: medium
+    needs: [users-passwords]
+    tags: [security, upgrade]
+    items:
+      - Multi-factor authentication
+      - Passkeys
+      - One-time token login
+
+  - id: hardening
+    title: Hardening a Spring app
+    level: advanced
+    interview: medium
+    job: high
+    needs: [authorization-rules, java.security.secure-coding]
+    tags: [security, production]
+    items:
+      - Security headers
+      - Actuator exposure
+      - Injection and request forgery
+      - Dependency updates

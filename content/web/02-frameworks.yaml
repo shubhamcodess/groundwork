@@ -1,0 +1,73 @@
+# Edit topics below. Field guide: content/README.md
+section: frameworks
+title: React and Angular
+roles: {backend: 0, fullstack: 3, lead: 0, devops: 0, firstjob: 1}
+
+topics:
+  - id: react
+    title: React
+    level: core
+    interview: high
+    job: high
+    needs: [web.js-async]
+    tags: [frontend, react, interview-classic]
+    items:
+      - Components and props
+      - State and effects
+      - Lists and keys
+      - Forms
+      - Data fetching
+
+  - id: react-more
+    title: React in a real app
+    level: advanced
+    interview: medium
+    job: high
+    needs: [react]
+    tags: [frontend, react]
+    items:
+      - Routing
+      - Shared state
+      - Memoization
+      - Server rendering with Next.js
+      - Error boundaries
+
+  - id: angular
+    title: Angular
+    level: core
+    interview: medium
+    job: medium
+    needs: [web.typescript]
+    tags: [frontend, angular]
+    items:
+      - Components and templates
+      - Services and injection
+      - Signals
+      - Routing
+      - RxJS basics
+
+  - id: quality
+    title: Speed, access and tests
+    level: advanced
+    interview: medium
+    job: high
+    needs: [react]
+    tags: [frontend, testing, performance]
+    items:
+      - Core web vitals
+      - Accessibility basics
+      - Component and end-to-end tests
+      - Bundle size
+
+  - id: front-design
+    title: Frontend system design
+    level: expert
+    interview: medium
+    job: medium
+    needs: [react-more]
+    tags: [frontend, system-design]
+    items:
+      - Component design
+      - Caching data on the client
+      - Large lists
+      - Offline and retries

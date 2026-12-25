@@ -1,0 +1,102 @@
+# Edit topics below. Field guide: content/README.md
+section: graphs
+title: Graphs
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: graph-basics
+    title: Graph representation, BFS and DFS
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    needs: [trees.tree-basics]
+    tags: [graphs, bfs, dfs, interview-classic]
+    note: "Spot it: things and the links between them, including grid cells."
+    items:
+      - Adjacency list and matrix
+      - Flood Fill [easy] | https://leetcode.com/problems/flood-fill/
+      - Number of Islands [medium] | https://leetcode.com/problems/number-of-islands/
+      - Max Area of Island [medium]
+      - Clone Graph [medium] | https://leetcode.com/problems/clone-graph/
+      - Number of Provinces [medium]
+
+  - id: grid-bfs
+    title: Shortest steps with BFS
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [graph-basics]
+    tags: [graphs, bfs, coding-exercise]
+    note: "Spot it: fewest moves where every move costs the same."
+    items:
+      - Rotting Oranges [medium] | https://leetcode.com/problems/rotting-oranges/
+      - 01 Matrix [medium] | https://leetcode.com/problems/01-matrix/
+      - Pacific Atlantic Water Flow [medium] | https://leetcode.com/problems/pacific-atlantic-water-flow/
+      - Surrounded Regions [medium]
+      - Minimum Knight Moves [medium] | https://leetcode.com/problems/minimum-knight-moves/
+      - Word Ladder [hard]
+
+  - id: topological
+    title: Ordering with prerequisites
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [graph-basics]
+    tags: [graphs, topological-sort, patterns]
+    note: "Spot it: tasks that depend on other tasks."
+    items:
+      - Course Schedule [medium] | https://leetcode.com/problems/course-schedule/
+      - Course Schedule II [medium]
+      - Minimum Height Trees [medium]
+      - Alien Dictionary [hard] | https://leetcode.com/problems/alien-dictionary/
+
+  - id: union-find
+    title: Union find
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [graph-basics]
+    tags: [graphs, union-find, patterns]
+    note: "Spot it: groups that keep merging."
+    items:
+      - Number of Connected Components in an Undirected Graph [medium] | https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/
+      - Graph Valid Tree [medium] | https://leetcode.com/problems/graph-valid-tree/
+      - Redundant Connection [medium]
+      - Accounts Merge [medium]
+      - Most Stones Removed with Same Row or Column [medium]
+
+  - id: shortest-path
+    title: Weighted shortest paths
+    level: advanced
+    interview: medium
+    job: low
+    kind: practice
+    needs: [graph-basics]
+    tags: [graphs, shortest-path, algorithms]
+    note: "Spot it: moves with different costs."
+    items:
+      - Network Delay Time [medium]
+      - Path With Minimum Effort [medium]
+      - Cheapest Flights Within K Stops [medium]
+      - Swim in Rising Water [hard]
+      - Dijkstra
+      - Bellman-Ford
+
+  - id: advanced-graphs
+    title: Spanning trees and harder graph ideas
+    level: expert
+    interview: low
+    job: low
+    kind: practice
+    needs: [union-find]
+    tags: [graphs, algorithms]
+    note: "Spot it: connect everything at the lowest cost, or find links that must not fail."
+    items:
+      - Min Cost to Connect All Points [medium]
+      - Reconstruct Itinerary [hard]
+      - Critical Connections in a Network [hard]
+      - Prim and Kruskal

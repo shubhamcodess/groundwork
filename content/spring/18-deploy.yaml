@@ -1,0 +1,70 @@
+# Edit topics below. Field guide: content/README.md
+section: deploy
+title: Packaging, performance and running in production
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 3, firstjob: 1}
+
+topics:
+  - id: jar-docker
+    title: Jars and container images
+    level: core
+    interview: medium
+    job: high
+    kind: tool
+    needs: [boot.create-project]
+    tags: [deployment, build, production]
+    items:
+      - Executable jar
+      - Layered jars
+      - Buildpacks
+      - Dockerfile choices
+
+  - id: jvm-containers
+    title: Sizing a Spring app in a container
+    level: advanced
+    interview: medium
+    job: high
+    needs: [jar-docker, java.gc-perf.containers]
+    tags: [deployment, memory, performance, production]
+    items:
+      - Memory settings
+      - CPU limits and pools
+      - Graceful shutdown
+
+  - id: startup
+    title: "Faster startup: AOT, caches and native images"
+    level: expert
+    interview: low
+    job: medium
+    needs: [jar-docker]
+    tags: [performance, deployment, jvm]
+    items:
+      - Ahead-of-time processing
+      - Class data sharing and AOT cache
+      - GraalVM native image
+      - Lazy initialization
+
+  - id: performance-tuning
+    title: Performance tuning a Spring service
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [observability.metrics]
+    tags: [performance, production, interview-classic]
+    items:
+      - Thread and connection pools
+      - Caching
+      - Query tuning
+      - Load testing
+
+  - id: config-rollout
+    title: Releasing safely
+    level: advanced
+    interview: medium
+    job: high
+    needs: [observability.health-probes]
+    tags: [deployment, production, architecture]
+    items:
+      - Rolling and canary releases
+      - Feature flags
+      - Backward-compatible database changes

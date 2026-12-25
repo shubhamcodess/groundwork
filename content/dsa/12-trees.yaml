@@ -1,0 +1,88 @@
+# Edit topics below. Field guide: content/README.md
+section: trees
+title: Trees
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: tree-basics
+    title: Tree traversal
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    needs: [basics.recursion]
+    tags: [trees, recursion, interview-classic]
+    note: "Spot it: solve both children first, then combine."
+    items:
+      - Binary Tree Inorder Traversal [easy]
+      - Maximum Depth of Binary Tree [easy] | https://leetcode.com/problems/maximum-depth-of-binary-tree/
+      - Invert Binary Tree [easy] | https://leetcode.com/problems/invert-binary-tree/
+      - Same Tree [easy] | https://leetcode.com/problems/same-tree/
+      - Subtree of Another Tree [easy] | https://leetcode.com/problems/subtree-of-another-tree/
+      - Diameter of Binary Tree [easy]
+      - Balanced Binary Tree [easy]
+
+  - id: tree-bfs
+    title: Level by level
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [tree-basics]
+    tags: [trees, bfs, coding-exercise]
+    note: "Spot it: anything per level, or the shallowest node."
+    items:
+      - Binary Tree Level Order Traversal [medium] | https://leetcode.com/problems/binary-tree-level-order-traversal/
+      - Binary Tree Right Side View [medium] | https://leetcode.com/problems/binary-tree-right-side-view/
+      - Binary Tree Zigzag Level Order Traversal [medium]
+      - Populating Next Right Pointers in Each Node [medium]
+
+  - id: tree-dfs
+    title: Paths and building trees
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [tree-basics]
+    tags: [trees, dfs, coding-exercise]
+    note: "Spot it: a value carried down the path, or returned up from below."
+    items:
+      - Path Sum [easy]
+      - Path Sum II [medium]
+      - Path Sum III [medium]
+      - Lowest Common Ancestor of a Binary Tree [medium] | https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+      - Construct Binary Tree from Preorder and Inorder Traversal [medium] | https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
+      - All Nodes Distance K in Binary Tree [medium]
+      - Binary Tree Maximum Path Sum [hard] | https://leetcode.com/problems/binary-tree-maximum-path-sum/
+      - Serialize and Deserialize Binary Tree [hard] | https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+
+  - id: bst
+    title: Binary search trees
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [tree-basics]
+    tags: [trees, binary-search, coding-exercise]
+    note: "Spot it: an inorder walk gives sorted order."
+    items:
+      - Lowest Common Ancestor of a Binary Search Tree [medium] | https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
+      - Validate Binary Search Tree [medium] | https://leetcode.com/problems/validate-binary-search-tree/
+      - Kth Smallest Element in a BST [medium] | https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+      - Delete Node in a BST [medium]
+      - Balanced trees and TreeMap^
+
+  - id: range-trees
+    title: Segment trees and Fenwick trees
+    level: expert
+    interview: low
+    job: low
+    kind: practice
+    needs: [tree-basics]
+    tags: [trees, algorithms]
+    note: "Spot it: range queries mixed with updates."
+    items:
+      - Range Sum Query - Mutable [medium]
+      - Count of Smaller Numbers After Self [hard]
+      - Segment tree build and update
+      - Fenwick tree

@@ -1,0 +1,41 @@
+# Edit topics below. Field guide: content/README.md
+section: os
+title: Operating systems
+roles: {backend: 2, fullstack: 2, lead: 1, devops: 3, firstjob: 3}
+
+topics:
+  - id: processes
+    title: Processes and threads
+    level: foundation
+    interview: high
+    job: medium
+    tags: [os, concurrency, interview-classic]
+    items:
+      - Process compared with thread
+      - Context switching
+      - Scheduling
+      - Blocking and non-blocking calls
+
+  - id: memory
+    title: Memory
+    level: core
+    interview: medium
+    job: medium
+    needs: [processes]
+    tags: [os, performance]
+    items:
+      - Stack and heap
+      - Virtual memory and paging
+      - Caches
+
+  - id: sync-io
+    title: Synchronisation and I/O
+    level: core
+    interview: medium
+    job: medium
+    needs: [processes]
+    tags: [os, concurrency, interview-classic]
+    items:
+      - Locks, semaphores and deadlock
+      - Files and descriptors
+      - Event loops

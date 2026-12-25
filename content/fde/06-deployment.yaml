@@ -1,0 +1,44 @@
+# Edit topics below. Field guide: content/README.md
+section: deployment
+title: Deploy in the customer's environment
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 1, fde: 3}
+
+topics:
+  - id: environments
+    title: Where software has to run
+    level: advanced
+    interview: medium
+    job: high
+    needs: [build.integration]
+    tags: [fde, deployment, cloud]
+    items:
+      - Customer cloud accounts and private networks
+      - On premises and air gapped
+      - Containers and Kubernetes
+      - Proxies and firewalls
+
+  - id: security-review
+    title: Passing security review
+    level: advanced
+    interview: medium
+    job: high
+    needs: [environments]
+    tags: [fde, security, compliance]
+    items:
+      - Data flow diagrams
+      - Access control and audit logs
+      - Secrets handling
+      - Compliance questions
+
+  - id: handover
+    title: Handover and support
+    level: advanced
+    interview: medium
+    job: high
+    needs: [environments]
+    tags: [fde, production, observability]
+    items:
+      - Runbooks
+      - Monitoring and alerts
+      - Training the customer team
+      - Incidents after launch

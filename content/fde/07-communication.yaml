@@ -1,0 +1,42 @@
+# Edit topics below. Field guide: content/README.md
+section: communication
+title: Communication
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 1, fde: 3}
+
+topics:
+  - id: explaining
+    title: Explaining to non-engineers
+    level: core
+    interview: high
+    job: high
+    tags: [fde, communication, interview-classic]
+    items:
+      - Plain words and one diagram
+      - Trade-offs with options
+      - What the model can get wrong
+
+  - id: difficult-moments
+    title: Hard conversations
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [explaining]
+    tags: [fde, communication, interview-classic]
+    items:
+      - A slipped date
+      - An unhappy sponsor
+      - Blocked access to data
+      - A request you should refuse
+
+  - id: writing-demos
+    title: Writing and demos
+    level: core
+    interview: medium
+    job: high
+    needs: [explaining]
+    tags: [fde, communication]
+    items:
+      - Weekly status updates
+      - Short proposals
+      - Demos that show the user's own data

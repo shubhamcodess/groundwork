@@ -1,0 +1,93 @@
+# Edit topics below. Field guide: content/README.md
+section: redis
+title: Redis and caching
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 1, firstjob: 2}
+
+topics:
+  - id: redis-basics
+    title: Redis data types
+    level: core
+    interview: high
+    job: high
+    needs: [basics.what-db]
+    tags: [database, caching, data-structures, interview-classic]
+    items:
+      - Strings
+      - Hashes
+      - Lists, sets and sorted sets
+      - Expiry
+      - Valkey as an alternative ^
+
+  - id: cache-patterns
+    title: Caching patterns
+    level: advanced
+    interview: high
+    job: high
+    needs: [redis-basics]
+    tags: [caching, design, performance, interview-classic]
+    items:
+      - Cache aside
+      - Write through and write behind
+      - Invalidation
+      - What not to cache
+
+  - id: cache-problems
+    title: Cache failure problems
+    level: advanced
+    interview: high
+    job: medium
+    needs: [cache-patterns]
+    tags: [caching, performance, distributed, interview-classic]
+    items:
+      - Stampede
+      - Penetration
+      - Avalanche
+      - Hot keys ^
+
+  - id: eviction-persistence
+    title: Eviction and persistence
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [redis-basics]
+    tags: [caching, production, reliability]
+    items:
+      - Eviction policies
+      - RDB and AOF
+      - Memory sizing
+
+  - id: redis-atomic
+    title: Atomic work, locks and rate limits
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [redis-basics]
+    tags: [caching, concurrency, distributed, coding-exercise]
+    items:
+      - Atomic commands
+      - Transactions and scripts
+      - Distributed locks and their limits
+      - Rate limiter exercise
+
+  - id: redis-messaging
+    title: Pub/sub and streams
+    level: expert
+    interview: low
+    job: low
+    needs: [redis-basics]
+    tags: [caching, messaging]
+    items:
+      - Publish and subscribe
+      - Streams and consumer groups
+
+  - id: redis-ha
+    title: Redis high availability
+    level: expert
+    interview: low
+    job: medium
+    needs: [eviction-persistence]
+    tags: [caching, distributed, reliability]
+    items:
+      - Sentinel
+      - Cluster and hash slots

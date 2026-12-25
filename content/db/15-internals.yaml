@@ -1,0 +1,53 @@
+# Edit topics below. Field guide: content/README.md
+section: internals
+title: Storage internals and other stores
+roles: {backend: 3, fullstack: 1, lead: 2, devops: 1, firstjob: 0}
+
+topics:
+  - id: storage-engines
+    title: B-trees compared with LSM trees
+    level: expert
+    interview: medium
+    job: low
+    needs: [indexing.index-basics]
+    tags: [internals, data-structures, database]
+    items:
+      - Pages and buffers
+      - LSM writes and compaction
+      - Read and write trade-offs
+
+  - id: oltp-olap
+    title: OLTP, OLAP and warehouses
+    level: core
+    interview: medium
+    job: medium
+    needs: [querying.aggregation]
+    tags: [database, architecture, analytics]
+    items:
+      - Transactional and analytical work
+      - Column stores
+      - Star schema
+      - ETL and ELT ^
+
+  - id: other-stores
+    title: Time-series, graph and other stores
+    level: advanced
+    interview: low
+    job: low
+    needs: [document.nosql-families]
+    tags: [database, nosql, architecture]
+    items:
+      - Time-series data
+      - Graph queries
+      - Object storage for files
+
+  - id: distributed-sql
+    title: Distributed SQL
+    level: expert
+    interview: low
+    job: low
+    needs: [scaling.sharding]
+    tags: [database, distributed]
+    items:
+      - What it solves
+      - Trade-offs

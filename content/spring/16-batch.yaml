@@ -1,0 +1,42 @@
+# Edit topics below. Field guide: content/README.md
+section: batch
+title: Batch and integration
+roles: {backend: 2, fullstack: 1, lead: 1, devops: 0, firstjob: 0}
+
+topics:
+  - id: batch-basics
+    title: Spring Batch jobs and steps
+    level: core
+    interview: low
+    job: medium
+    needs: [tx.transactional]
+    tags: [batch, database]
+    items:
+      - Jobs and steps
+      - Readers, processors, writers
+      - Chunk processing
+      - In-memory default in Boot 4
+
+  - id: batch-advanced
+    title: Restarts, skips and scaling batch jobs
+    level: advanced
+    interview: low
+    job: medium
+    needs: [batch-basics]
+    tags: [batch, performance, resilience]
+    items:
+      - Restartability
+      - Skip and retry
+      - Partitioning
+      - Parallel steps ^
+
+  - id: integration
+    title: Spring Integration
+    level: expert
+    interview: low
+    job: low
+    needs: [messaging.messaging-basics]
+    tags: [messaging, architecture]
+    items:
+      - Channels and endpoints
+      - File and FTP adapters

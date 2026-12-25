@@ -1,0 +1,45 @@
+# Edit topics below. Field guide: content/README.md
+section: serving
+title: Serving, cost and speed
+roles: {backend: 1, fullstack: 1, lead: 1, devops: 0, firstjob: 0, aieng: 3, fde: 2}
+
+topics:
+  - id: latency-cost
+    title: Latency and cost control
+    level: core
+    interview: high
+    job: high
+    needs: [building-ai.calling-models]
+    tags: [ai, performance, production, interview-classic]
+    items:
+      - Streaming
+      - Prompt and response caching
+      - Batch jobs
+      - Choosing a smaller model
+      - Budgets per user
+
+  - id: model-gateway
+    title: Model gateways and fallbacks
+    level: advanced
+    interview: medium
+    job: high
+    needs: [latency-cost]
+    tags: [ai, architecture, reliability]
+    items:
+      - Routing between providers
+      - Rate limits and retries
+      - Fallback models
+      - Keys and logging
+
+  - id: self-hosting
+    title: Serving open models
+    level: expert
+    interview: medium
+    job: medium
+    needs: [foundations.model-choice]
+    tags: [ai, performance, deployment]
+    items:
+      - Inference servers such as vLLM
+      - Quantization
+      - GPU memory and throughput
+      - Batching

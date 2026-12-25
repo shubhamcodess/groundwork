@@ -1,0 +1,149 @@
+# Edit topics below. Field guide: content/README.md
+section: core-types
+title: Strings and core types
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: string-immutability
+    title: String immutability and the string pool
+    level: core
+    interview: high
+    job: high
+    needs: [oop.classes-objects]
+    tags: [strings, memory, immutability, interview-classic]
+    items:
+      - Why strings are immutable
+      - String pool
+      - intern
+      - Compile-time constants ^
+
+  - id: equality
+    title: == compared with equals
+    level: foundation
+    interview: high
+    job: high
+    needs: [oop.classes-objects]
+    tags: [strings, interview-classic, basics]
+    items:
+      - Reference equality
+      - equals
+      - Comparing with null
+      - Objects.equals
+
+  - id: builders
+    title: StringBuilder and StringBuffer
+    level: foundation
+    interview: high
+    job: high
+    needs: [oop.classes-objects]
+    tags: [strings, performance, interview-classic]
+    items:
+      - StringBuilder
+      - StringBuffer
+      - Concatenation in loops
+
+  - id: text-blocks
+    title: Text blocks
+    level: foundation
+    interview: low
+    job: medium
+    since: Java 15
+    source: https://openjdk.org/projects/jdk/17/jeps-since-jdk-11
+    needs: [oop.classes-objects]
+    tags: [strings, modern-java]
+    items:
+      - Syntax
+      - Indentation
+      - Escapes
+
+  - id: formatting
+    title: String methods and formatting
+    level: foundation
+    interview: low
+    job: high
+    needs: [oop.classes-objects]
+    tags: [strings, syntax]
+    items:
+      - split and join
+      - substring and indexOf
+      - strip and repeat
+      - format and formatted
+
+  - id: wrappers
+    title: Wrappers, autoboxing and the Integer cache
+    level: core
+    interview: high
+    job: medium
+    needs: [basics.variables-types]
+    tags: [types, memory, interview-classic]
+    items:
+      - Autoboxing and unboxing
+      - Integer cache
+      - Null unboxing errors
+      - Boxing cost ^
+
+  - id: bigdecimal
+    title: BigInteger, BigDecimal and money
+    level: core
+    interview: medium
+    job: high
+    needs: [basics.overflow-precision]
+    tags: [numbers, production]
+    items:
+      - BigInteger
+      - BigDecimal creation
+      - Scale and rounding
+      - compareTo and equals
+
+  - id: math-random
+    title: Math and random number generators
+    level: foundation
+    interview: low
+    job: medium
+    needs: [basics.operators]
+    tags: [numbers, security]
+    items:
+      - Math methods
+      - Random
+      - ThreadLocalRandom
+      - SecureRandom ^
+
+  - id: regex
+    title: Regular expressions
+    level: core
+    interview: low
+    job: medium
+    needs: [string-immutability]
+    tags: [strings, performance]
+    items:
+      - Pattern and Matcher
+      - Character classes and quantifiers
+      - Groups
+      - Catastrophic backtracking ^
+
+  - id: encoding
+    title: Character encodings and UTF-8 by default
+    level: core
+    interview: low
+    job: medium
+    since: Java 18
+    year: 2022
+    source: https://openjdk.org/projects/jdk/21/jeps-since-jdk-17
+    needs: [string-immutability]
+    tags: [strings, io]
+    items:
+      - Unicode and code points
+      - UTF-8 and UTF-16
+      - Default charset
+
+  - id: i18n
+    title: Locales, resource bundles and number or date formats
+    level: core
+    interview: low
+    job: low
+    needs: [formatting]
+    tags: [strings]
+    items:
+      - Locale
+      - Resource bundles
+      - Number and date formats

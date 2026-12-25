@@ -1,0 +1,22 @@
+# Edit topics below. Field guide: content/README.md
+section: ds-design
+title: Design a data structure
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: design-structures
+    title: LRU cache and other design-a-structure questions
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [hashing.hash-basics, linked.list-basics]
+    tags: [data-structures, design, interview-classic]
+    note: "Spot it: each operation has a required cost. Combine a map with a list, heap or deque."
+    items:
+      - LRU Cache [medium] | https://leetcode.com/problems/lru-cache/
+      - Design Hit Counter [medium] | https://leetcode.com/problems/design-hit-counter/
+      - Design Twitter [medium]
+      - LFU Cache [hard]
+      - All O`one Data Structure [hard] | https://leetcode.com/problems/all-oone-data-structure/
+      - Design a hash map from scratch

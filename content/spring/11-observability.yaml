@@ -1,0 +1,69 @@
+# Edit topics below. Field guide: content/README.md
+section: observability
+title: Actuator, monitoring and health
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 3, firstjob: 0}
+
+topics:
+  - id: actuator
+    title: Actuator endpoints
+    level: core
+    interview: high
+    job: high
+    needs: [boot.properties]
+    tags: [observability, production, interview-classic]
+    items:
+      - Health and info
+      - Exposing endpoints safely
+      - Custom endpoints ^
+
+  - id: health-probes
+    title: Health checks and Kubernetes probes
+    level: core
+    interview: medium
+    job: high
+    needs: [actuator]
+    tags: [observability, production, deployment]
+    items:
+      - Health indicators
+      - Liveness and readiness
+      - Health groups ^
+
+  - id: metrics
+    title: Metrics with Micrometer
+    level: core
+    interview: medium
+    job: high
+    needs: [actuator]
+    tags: [observability, production, performance]
+    items:
+      - Counters, timers and gauges
+      - Custom metrics
+      - Prometheus
+      - Tag cardinality ^
+
+  - id: tracing
+    title: Distributed tracing and OpenTelemetry
+    level: advanced
+    interview: medium
+    job: high
+    needs: [metrics]
+    tags: [observability, microservices, production]
+    items:
+      - Trace and span ids
+      - Context propagation
+      - OTLP export
+      - Semantic conventions ^
+
+  - id: troubleshooting
+    title: Troubleshooting a slow Spring app
+    level: advanced
+    interview: high
+    job: high
+    kind: practice
+    needs: [metrics, java.gc-perf.thread-dumps]
+    tags: [debugging, performance, production, interview-classic]
+    items:
+      - Slow queries
+      - Exhausted pools
+      - Memory growth
+      - Thread and heap dumps from Actuator

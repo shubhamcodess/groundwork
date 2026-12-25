@@ -1,0 +1,76 @@
+# Edit topics below. Field guide: content/README.md
+section: data
+title: Caching and other data stores
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 0, firstjob: 1}
+
+topics:
+  - id: cache-abstraction
+    title: Spring's cache annotations
+    level: core
+    interview: high
+    job: medium
+    needs: [core.stereotypes]
+    tags: [caching, performance, interview-classic]
+    items:
+      - "@Cacheable"
+      - "@CacheEvict and @CachePut"
+      - Keys and conditions
+
+  - id: redis
+    title: Redis with Spring
+    level: core
+    interview: medium
+    job: high
+    needs: [cache-abstraction]
+    tags: [caching, database, performance]
+    items:
+      - Redis as a cache
+      - Expiry
+      - Cache stampede ^
+      - Sessions and locks ^
+
+  - id: mongodb
+    title: Spring Data MongoDB
+    level: core
+    interview: low
+    job: medium
+    needs: [jpa.repositories]
+    tags: [database, nosql]
+    items:
+      - Documents and repositories
+      - Queries and indexes
+      - Transactions ^
+
+  - id: search-vector
+    title: Search and vector stores
+    level: advanced
+    interview: low
+    job: medium
+    needs: [jpa.repositories]
+    tags: [database, search, ai]
+    items:
+      - Elasticsearch
+      - Vector search methods
+      - pgvector ^
+
+  - id: r2dbc
+    title: R2DBC
+    level: expert
+    interview: low
+    job: low
+    needs: [tx.datasource]
+    tags: [database, reactive]
+    items:
+      - Reactive database access
+      - Trade-offs
+
+  - id: data-rest
+    title: Spring Data REST
+    level: expert
+    interview: low
+    job: low
+    needs: [jpa.repositories]
+    tags: [database, rest]
+    items:
+      - Exposing repositories
+      - Why many teams avoid it

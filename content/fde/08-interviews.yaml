@@ -1,0 +1,61 @@
+# Edit topics below. Field guide: content/README.md
+section: interviews
+title: FDE interview rounds
+roles: {backend: 0, fullstack: 0, lead: 0, devops: 0, firstjob: 0, aieng: 1, fde: 3}
+
+topics:
+  - id: loop
+    title: What the loop usually looks like
+    level: foundation
+    interview: high
+    job: low
+    needs: [role.what-fde-does]
+    tags: [fde, career, interview-classic]
+    items:
+      - Recruiter and hiring manager screens
+      - Project deep dive
+      - Coding, design and case rounds
+      - Customer simulation
+      - Take-home at some companies
+
+  - id: practical-coding
+    title: Practical coding tasks
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    tags: [fde, coding-exercise, python]
+    items:
+      - Rate limiter
+      - Retry with backoff
+      - CSV parsing with bad rows
+      - Streaming consumer with back pressure
+      - A small document question answering pipeline
+
+  - id: enterprise-design
+    title: Enterprise design prompts
+    level: advanced
+    interview: high
+    job: medium
+    kind: practice
+    needs: [loop]
+    tags: [fde, system-design, case-study, interview-classic]
+    items:
+      - Private RAG under compliance rules
+      - Ingesting several data sources
+      - Single sign-on and cloud deployment
+      - Tracing and reducing model latency
+
+  - id: client-simulation
+    title: Customer role play
+    level: advanced
+    interview: high
+    job: low
+    kind: practice
+    needs: [communication.difficult-moments]
+    tags: [fde, communication, interview-classic]
+    items:
+      - Listen and restate
+      - Ask before answering
+      - Offer options with costs
+      - Agree the next step

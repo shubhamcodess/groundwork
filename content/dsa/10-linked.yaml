@@ -1,0 +1,55 @@
+# Edit topics below. Field guide: content/README.md
+section: linked
+title: Linked lists
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: list-basics
+    title: Linked list operations
+    level: foundation
+    interview: high
+    job: low
+    kind: practice
+    needs: [basics.big-o]
+    tags: [linked-list, coding-exercise, interview-classic]
+    note: "Spot it: use a dummy head when the first node can change."
+    items:
+      - Reverse Linked List [easy] | https://leetcode.com/problems/reverse-linked-list/
+      - Merge Two Sorted Lists [easy] | https://leetcode.com/problems/merge-two-sorted-lists/
+      - Remove Duplicates from Sorted List [easy]
+      - Intersection of Two Linked Lists [easy]
+      - Compared with ArrayList
+
+  - id: fast-slow
+    title: Fast and slow pointers
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [list-basics]
+    tags: [linked-list, two-pointers, patterns]
+    note: "Spot it: cycles, the middle, or the kth node from the end."
+    items:
+      - Linked List Cycle [easy] | https://leetcode.com/problems/linked-list-cycle/
+      - Middle of the Linked List [easy]
+      - Palindrome Linked List [easy]
+      - Linked List Cycle II [medium]
+      - Remove Nth Node From End of List [medium] | https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+      - Reorder List [medium] | https://leetcode.com/problems/reorder-list/
+
+  - id: list-rewire
+    title: Rewiring nodes
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [list-basics]
+    tags: [linked-list, coding-exercise]
+    note: "Spot it: keep the previous, current and next nodes in hand."
+    items:
+      - Add Two Numbers [medium]
+      - Swap Nodes in Pairs [medium]
+      - Reverse Linked List II [medium]
+      - Copy List with Random Pointer [medium]
+      - Sort List [medium]
+      - Reverse Nodes in k-Group [hard]

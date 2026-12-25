@@ -1,0 +1,44 @@
+# Edit topics below. Field guide: content/README.md
+section: aop
+title: Proxies and AOP
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 0, firstjob: 1}
+
+topics:
+  - id: concepts
+    title: Aspect-oriented concepts
+    level: core
+    interview: medium
+    job: medium
+    needs: [core.lifecycle]
+    tags: [aop, design]
+    items:
+      - Aspect
+      - Advice types
+      - Pointcuts
+      - Join points
+
+  - id: proxies
+    title: How Spring proxies work
+    level: advanced
+    interview: high
+    job: medium
+    needs: [concepts, java.jvm.proxies]
+    tags: [aop, jvm, interview-classic, debugging]
+    items:
+      - JDK and CGLIB proxies
+      - Self-invocation
+      - Final and private methods
+
+  - id: custom-aspect
+    title: Writing a custom aspect
+    level: advanced
+    interview: medium
+    job: medium
+    kind: practice
+    needs: [concepts]
+    tags: [aop, observability, coding-exercise]
+    items:
+      - "@Around"
+      - Custom annotation
+      - Ordering aspects ^
+      - Logging and timing example

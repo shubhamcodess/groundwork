@@ -1,0 +1,6 @@
+# Settings for the Production engineering block. Blocks are shown in 'order'.
+title: Production engineering
+short: Production
+order: 10
+checked_against:
+  - https://github.com/milanm/DevOps-Roadmap

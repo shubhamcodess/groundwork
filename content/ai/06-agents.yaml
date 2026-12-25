@@ -1,0 +1,100 @@
+# Edit topics below. Field guide: content/README.md
+section: agents
+title: Agents and MCP
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 1, firstjob: 1, aieng: 3, fde: 3}
+
+topics:
+  - id: agent-patterns
+    title: Agent loops and patterns
+    level: advanced
+    interview: high
+    job: high
+    needs: [building-ai.tools-agents]
+    tags: [ai, architecture, interview-classic]
+    items:
+      - A single loop with tools
+      - Fixed workflows compared with agents
+      - Routing and parallel steps
+      - Stop conditions
+
+  - id: tool-design
+    title: Designing tools for agents
+    level: advanced
+    interview: high
+    job: high
+    needs: [agent-patterns]
+    tags: [ai, api, design]
+    items:
+      - Clear names and arguments
+      - Small, safe actions
+      - Useful error messages
+      - Idempotency
+
+  - id: mcp
+    title: Model Context Protocol
+    level: advanced
+    interview: medium
+    job: high
+    needs: [building-ai.tools-agents]
+    tags: [ai, api, mcp]
+    items:
+      - Servers, clients and tools
+      - Resources and prompts
+      - Local and remote transports
+      - Authorization
+
+  - id: mcp-2026
+    title: What the 2026 MCP specification changed
+    level: expert
+    interview: low
+    job: medium
+    since: MCP 2026-07-28
+    year: 2026
+    needs: [mcp]
+    tags: [ai, mcp, upgrade]
+    note: "Version 2026-07-28 of the specification."
+    items:
+      - Stateless requests
+      - Tasks as an extension
+      - Authorization hardening
+      - Deprecated features
+
+  - id: multi-agent
+    title: Multi-agent systems
+    level: expert
+    interview: medium
+    job: medium
+    needs: [agent-patterns]
+    tags: [ai, architecture, distributed]
+    items:
+      - Orchestrator and workers
+      - Sharing state
+      - When one agent is enough
+      - Cost of coordination
+
+  - id: agent-runtime
+    title: Running agents safely
+    level: advanced
+    interview: medium
+    job: high
+    needs: [tool-design]
+    tags: [ai, security, production]
+    items:
+      - Sandboxes
+      - Permissions and approvals
+      - Long running tasks and retries
+      - Audit trails
+
+  - id: frameworks
+    title: Agent frameworks
+    level: core
+    interview: low
+    job: medium
+    kind: tool
+    needs: [agent-patterns]
+    tags: [ai, tooling]
+    items:
+      - Provider SDKs
+      - Graph based frameworks
+      - Spring AI for Java
+      - When plain code is better

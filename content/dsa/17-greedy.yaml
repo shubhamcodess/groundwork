@@ -1,0 +1,39 @@
+# Edit topics below. Field guide: content/README.md
+section: greedy
+title: Greedy and intervals
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: intervals
+    title: Intervals
+    level: core
+    interview: high
+    job: medium
+    kind: practice
+    needs: [search.sorting]
+    tags: [intervals, sorting, interview-classic]
+    note: "Spot it: start and end pairs. Sort them first."
+    items:
+      - Meeting Rooms [easy] | https://leetcode.com/problems/meeting-rooms/
+      - Merge Intervals [medium] | https://leetcode.com/problems/merge-intervals/
+      - Insert Interval [medium] | https://leetcode.com/problems/insert-interval/
+      - Non-overlapping Intervals [medium] | https://leetcode.com/problems/non-overlapping-intervals/
+      - Meeting Rooms II [medium] | https://leetcode.com/problems/meeting-rooms-ii/
+      - Minimum Number of Arrows to Burst Balloons [medium]
+
+  - id: greedy
+    title: Greedy choices
+    level: core
+    interview: medium
+    job: low
+    kind: practice
+    needs: [search.sorting]
+    tags: [greedy, coding-exercise]
+    note: "Spot it: the best local choice never needs to be undone. Say why before coding."
+    items:
+      - Assign Cookies [easy]
+      - Jump Game [medium] | https://leetcode.com/problems/jump-game/
+      - Jump Game II [medium]
+      - Gas Station [medium]
+      - Partition Labels [medium]
+      - Hand of Straights [medium]

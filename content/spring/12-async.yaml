@@ -1,0 +1,73 @@
+# Edit topics below. Field guide: content/README.md
+section: async
+title: Async work, scheduling and concurrency
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 0, firstjob: 1}
+
+topics:
+  - id: async-method
+    title: "@Async and task executors"
+    level: core
+    interview: high
+    job: high
+    needs: [aop.concepts, java.juc.executors]
+    tags: [async, concurrency, interview-classic]
+    items:
+      - Enabling async
+      - Executor configuration
+      - Exceptions in async methods
+      - Context propagation ^
+
+  - id: scheduling
+    title: Scheduled tasks
+    level: core
+    interview: medium
+    job: high
+    needs: [core.stereotypes]
+    tags: [async, production, distributed]
+    items:
+      - "@Scheduled"
+      - Cron expressions
+      - Running on many instances
+      - Distributed locks ^
+
+  - id: virtual-threads
+    title: Virtual threads in Spring Boot
+    level: advanced
+    interview: high
+    job: medium
+    since: Boot 3.2
+    year: 2023
+    needs: [async-method, java.loom.virtual-threads]
+    tags: [concurrency, performance, modern-java, interview-classic]
+    items:
+      - Turning them on
+      - What changes for Tomcat
+      - Pool limits still matter
+
+  - id: thread-safety
+    title: Thread safety in singleton beans
+    level: advanced
+    interview: high
+    job: high
+    needs: [core.scopes, java.concurrency.races]
+    tags: [concurrency, design, interview-classic]
+    items:
+      - Stateless services
+      - Shared mutable fields
+      - ThreadLocal in request threads
+
+  - id: resilience-annotations
+    title: Retry and concurrency limits in Spring
+    level: advanced
+    interview: medium
+    job: medium
+    since: Boot 4.0
+    year: 2025
+    source: https://spring.io/blog/2025/11/20/spring-boot-4-0-0-available-now/
+    needs: [aop.proxies]
+    tags: [resilience, upgrade]
+    items:
+      - "@Retryable"
+      - "@ConcurrencyLimit"
+      - RetryTemplate
+      - Moving off Spring Retry ^

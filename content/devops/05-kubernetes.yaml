@@ -1,0 +1,112 @@
+# Edit topics below. Field guide: content/README.md
+section: kubernetes
+title: Kubernetes
+roles: {backend: 1, fullstack: 2, lead: 2, devops: 3, firstjob: 1}
+
+topics:
+  - id: k8s-ideas
+    title: Why Kubernetes
+    level: core
+    interview: high
+    job: high
+    needs: [docker.container-ideas]
+    tags: [kubernetes, containers, interview-classic]
+    items:
+      - Desired state
+      - Control plane and nodes
+      - kubectl
+      - Namespaces
+
+  - id: workloads
+    title: Pods and workloads
+    level: core
+    interview: high
+    job: high
+    needs: [k8s-ideas]
+    tags: [kubernetes, containers]
+    items:
+      - Pods
+      - Deployments and replica sets
+      - StatefulSets
+      - Jobs and CronJobs
+      - DaemonSets
+
+  - id: services
+    title: Services and traffic in
+    level: advanced
+    interview: high
+    job: high
+    needs: [workloads]
+    tags: [kubernetes, networking]
+    items:
+      - Service types
+      - Cluster DNS
+      - Gateway API
+      - Ingress and the retired ingress-nginx controller
+      - Network policies^
+
+  - id: config-storage
+    title: Configuration and storage
+    level: advanced
+    interview: medium
+    job: high
+    needs: [workloads]
+    tags: [kubernetes, containers]
+    items:
+      - ConfigMaps
+      - Secrets
+      - Volumes and claims
+
+  - id: health-scaling
+    title: Health, resources and scaling
+    level: advanced
+    interview: high
+    job: high
+    needs: [workloads]
+    tags: [kubernetes, production, reliability, interview-classic]
+    items:
+      - Liveness, readiness and startup probes
+      - Requests and limits
+      - Autoscaling
+      - Rolling updates
+      - Disruption budgets^
+
+  - id: k8s-debug
+    title: Fixing a broken workload
+    level: advanced
+    interview: medium
+    job: high
+    kind: practice
+    needs: [workloads]
+    tags: [kubernetes, debugging, production]
+    items:
+      - describe, logs and events
+      - CrashLoopBackOff
+      - Image pull errors
+      - Pending pods
+      - Out of memory kills
+
+  - id: helm
+    title: Helm, Kustomize and operators
+    level: expert
+    interview: low
+    job: medium
+    kind: tool
+    needs: [workloads]
+    tags: [kubernetes, tooling]
+    items:
+      - Charts and values
+      - Overlays
+      - Custom resources and operators
+
+  - id: k8s-security
+    title: Cluster security
+    level: expert
+    interview: low
+    job: medium
+    needs: [services]
+    tags: [kubernetes, security]
+    items:
+      - Roles and service accounts
+      - Pod security
+      - Admission policies

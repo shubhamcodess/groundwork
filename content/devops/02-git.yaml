@@ -1,0 +1,35 @@
+# Edit topics below. Field guide: content/README.md
+section: git
+title: Git and teamwork
+roles: {backend: 3, fullstack: 3, lead: 3, devops: 3, firstjob: 3}
+
+topics:
+  - id: git-basics
+    title: Git every day
+    level: foundation
+    interview: high
+    job: high
+    kind: tool
+    tags: [git, tooling, basics, interview-classic]
+    items:
+      - Commit, branch and merge
+      - Remotes
+      - Undoing changes
+      - gitignore
+      - Good commit messages
+
+  - id: git-team
+    title: Git on a team
+    level: core
+    interview: medium
+    job: high
+    kind: practice
+    needs: [git-basics]
+    tags: [git, tooling]
+    items:
+      - Rebase compared with merge
+      - Conflicts
+      - Pull requests and review
+      - Trunk based development
+      - Tags and releases
+      - bisect and reflog^

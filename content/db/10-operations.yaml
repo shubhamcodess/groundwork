@@ -1,0 +1,79 @@
+# Edit topics below. Field guide: content/README.md
+section: operations
+title: Running databases safely
+roles: {backend: 3, fullstack: 2, lead: 3, devops: 3, firstjob: 0}
+
+topics:
+  - id: backups
+    title: Backup and restore
+    level: core
+    interview: low
+    job: high
+    needs: [basics.what-db]
+    tags: [database, production, reliability]
+    items:
+      - Logical and physical backups
+      - Restore drills
+      - Recovery targets ^
+
+  - id: migrations
+    title: Schema changes without downtime
+    level: advanced
+    interview: medium
+    job: high
+    needs: [basics.ddl-dml]
+    tags: [database, production, deployment, build]
+    items:
+      - Versioned migrations
+      - Expand and contract
+      - Locking risks of ALTER
+      - Backfills ^
+
+  - id: db-security
+    title: Database security
+    level: core
+    interview: high
+    job: high
+    needs: [querying.joins]
+    tags: [database, security, interview-classic]
+    items:
+      - SQL injection
+      - Parameterised queries
+      - Least privilege
+      - Encryption at rest and in transit
+
+  - id: monitoring
+    title: Monitoring a database
+    level: advanced
+    interview: low
+    job: high
+    needs: [performance.slow-queries]
+    tags: [database, observability, production]
+    items:
+      - Connections and locks
+      - Cache hit ratio
+      - Disk and vacuum alerts ^
+
+  - id: managed
+    title: Managed cloud databases
+    level: core
+    interview: low
+    job: medium
+    needs: [basics.what-db]
+    tags: [database, cloud, deployment]
+    items:
+      - What the provider runs for you
+      - RDS and Aurora and equivalents
+      - Sizing and cost
+
+  - id: db-testing
+    title: Testing against a real database
+    level: core
+    interview: low
+    job: medium
+    needs: [basics.ddl-dml]
+    tags: [testing, database]
+    items:
+      - Test data
+      - Containers in tests
+      - Rolling back between tests

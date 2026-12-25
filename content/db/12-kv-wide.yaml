@@ -1,0 +1,42 @@
+# Edit topics below. Field guide: content/README.md
+section: kv-wide
+title: DynamoDB and Cassandra
+roles: {backend: 3, fullstack: 1, lead: 2, devops: 1, firstjob: 0}
+
+topics:
+  - id: dynamo-keys
+    title: DynamoDB keys and indexes
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [document.nosql-families]
+    tags: [database, nosql, cloud]
+    items:
+      - Partition and sort keys
+      - Global and local secondary indexes
+      - Capacity and throttling
+
+  - id: dynamo-modelling
+    title: Access-pattern modelling
+    level: expert
+    interview: medium
+    job: medium
+    needs: [dynamo-keys]
+    tags: [database, nosql, design, architecture]
+    items:
+      - Start from queries
+      - Single-table design
+      - Hot partitions
+
+  - id: cassandra
+    title: Cassandra basics
+    level: expert
+    interview: low
+    job: low
+    needs: [document.nosql-families]
+    tags: [database, nosql, distributed]
+    items:
+      - Partitioning and replication
+      - Tunable consistency
+      - Query-first tables
+      - Compaction ^

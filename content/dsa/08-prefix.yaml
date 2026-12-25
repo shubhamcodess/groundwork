@@ -1,0 +1,35 @@
+# Edit topics below. Field guide: content/README.md
+section: prefix
+title: Prefix sums
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 3}
+
+topics:
+  - id: prefix-sum
+    title: Running totals
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [hashing.hash-basics]
+    tags: [prefix-sum, patterns, coding-exercise]
+    note: "Spot it: many range sums, or counting subarrays with a given sum, especially with negative numbers."
+    items:
+      - Range Sum Query - Immutable [easy]
+      - Find Pivot Index [easy]
+      - Subarray Sum Equals K [medium]
+      - Contiguous Array [medium]
+      - Subarray Sums Divisible by K [medium]
+      - Range Sum Query 2D - Immutable [medium]
+
+  - id: difference-array
+    title: Difference arrays
+    level: advanced
+    interview: medium
+    job: low
+    kind: practice
+    needs: [prefix-sum]
+    tags: [prefix-sum, patterns, coding-exercise]
+    note: "Spot it: many updates to whole ranges, read once at the end."
+    items:
+      - Car Pooling [medium]
+      - Corporate Flight Bookings [medium]

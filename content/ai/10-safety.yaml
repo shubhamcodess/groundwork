@@ -1,0 +1,48 @@
+# Edit topics below. Field guide: content/README.md
+section: safety
+title: AI security and safety
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 1, firstjob: 1, aieng: 3, fde: 3}
+
+topics:
+  - id: prompt-injection
+    title: Prompt injection and tool misuse
+    level: core
+    interview: high
+    job: high
+    needs: [building-ai.calling-models]
+    tags: [ai, security, interview-classic]
+    items:
+      - Direct and indirect injection
+      - Treating model output as untrusted
+      - Limiting tool power
+      - Human approval for risky actions
+
+  - id: owasp-llm
+    title: OWASP Top 10 for LLM applications
+    level: advanced
+    interview: medium
+    job: high
+    since: OWASP 2026
+    year: 2026
+    needs: [prompt-injection]
+    tags: [ai, security]
+    note: "Uses the 2026 list."
+    items:
+      - Prompt injection and data disclosure
+      - Excessive agency
+      - Supply chain and poisoning
+      - Unbounded consumption
+      - Vector weaknesses and output handling
+
+  - id: privacy-compliance
+    title: Privacy and rules
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [prompt-injection]
+    tags: [ai, security, compliance]
+    items:
+      - Personal data in prompts and logs
+      - Data retention and region
+      - Model provider terms
+      - Rules such as the EU AI Act

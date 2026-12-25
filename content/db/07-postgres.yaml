@@ -1,0 +1,123 @@
+# Edit topics below. Field guide: content/README.md
+section: postgres
+title: PostgreSQL in depth
+roles: {backend: 3, fullstack: 1, lead: 2, devops: 2, firstjob: 1}
+
+topics:
+  - id: pg-basics
+    title: Working with PostgreSQL
+    level: foundation
+    interview: low
+    job: medium
+    kind: tool
+    needs: [basics.ddl-dml]
+    tags: [database, tooling]
+    items:
+      - psql
+      - Schemas
+      - Roles and grants
+      - Sequences and identity
+
+  - id: jsonb
+    title: JSON and JSONB
+    level: core
+    interview: medium
+    job: high
+    needs: [basics.types]
+    tags: [database, nosql, design]
+    items:
+      - Querying JSONB
+      - Indexing JSONB
+      - When a column is better
+
+  - id: vacuum
+    title: Vacuum, bloat and statistics
+    level: expert
+    interview: medium
+    job: medium
+    needs: [transactions.mvcc]
+    tags: [database, performance, production]
+    items:
+      - Dead rows
+      - Autovacuum
+      - ANALYZE
+      - REPACK in 19 ^
+
+  - id: wal
+    title: Write-ahead log and recovery
+    level: expert
+    interview: medium
+    job: medium
+    needs: [transactions.acid]
+    tags: [database, reliability, internals]
+    items:
+      - What the log guarantees
+      - Checkpoints
+      - Point-in-time recovery ^
+
+  - id: partitioning
+    title: Table partitioning
+    level: advanced
+    interview: medium
+    job: medium
+    needs: [indexing.index-basics]
+    tags: [database, performance, distributed]
+    items:
+      - Range, list and hash
+      - Partition pruning
+      - Dropping old data
+
+  - id: full-text
+    title: Full-text search in PostgreSQL
+    level: expert
+    interview: low
+    job: low
+    needs: [indexing.special-indexes]
+    tags: [database, search]
+    items:
+      - tsvector and tsquery
+      - Ranking
+      - When to use a search engine
+
+  - id: extensions
+    title: Useful extensions
+    level: expert
+    interview: low
+    job: low
+    needs: [pg-basics]
+    tags: [database, tooling]
+    items:
+      - pg_stat_statements
+      - PostGIS
+      - pgcrypto
+      - Foreign data wrappers ^
+
+  - id: pg-18
+    title: What PostgreSQL 18 added
+    level: expert
+    interview: low
+    job: low
+    since: PostgreSQL 18
+    year: 2025
+    needs: [pg-basics]
+    tags: [database, upgrade]
+    items:
+      - Asynchronous I/O
+      - uuidv7
+      - Virtual generated columns
+
+  - id: pg-19
+    title: What PostgreSQL 19 added
+    level: expert
+    interview: low
+    job: low
+    since: PostgreSQL 19
+    year: 2026
+    source: https://www.infoq.com/news/2026/11/postgresql-19-released/
+    needs: [pg-basics]
+    tags: [database, upgrade]
+    items:
+      - REPACK command
+      - ON CONFLICT DO SELECT
+      - Plan advice
+      - Waiting for a replica position ^

@@ -1,0 +1,71 @@
+# Edit topics below. Field guide: content/README.md
+section: web
+title: Web platform
+roles: {backend: 0, fullstack: 3, lead: 0, devops: 0, firstjob: 1}
+
+topics:
+  - id: html-css
+    title: HTML and CSS
+    level: foundation
+    interview: medium
+    job: high
+    tags: [frontend, basics]
+    items:
+      - Semantic HTML
+      - Forms
+      - Box model
+      - Flexbox and grid
+      - Responsive design
+
+  - id: js-core
+    title: JavaScript core
+    level: foundation
+    interview: high
+    job: high
+    tags: [frontend, javascript, interview-classic]
+    items:
+      - Values and types
+      - Closures
+      - this and prototypes
+      - Modules
+      - Array and object methods
+
+  - id: js-async
+    title: Asynchronous JavaScript
+    level: core
+    interview: high
+    job: high
+    needs: [js-core]
+    tags: [frontend, javascript, interview-classic]
+    items:
+      - Event loop
+      - Promises
+      - async and await
+      - fetch and aborting
+
+  - id: browser
+    title: The browser
+    level: core
+    interview: medium
+    job: high
+    needs: [js-async]
+    tags: [frontend, http]
+    items:
+      - The DOM and events
+      - Storage
+      - Rendering and reflow
+      - CORS
+      - Developer tools
+
+  - id: typescript
+    title: TypeScript
+    level: core
+    interview: medium
+    job: high
+    needs: [js-core]
+    tags: [frontend, typescript]
+    items:
+      - Types and interfaces
+      - Unions and narrowing
+      - Generics
+      - Compiler settings

@@ -1,0 +1,71 @@
+# Edit topics below. Field guide: content/README.md
+section: ai
+title: Spring AI
+roles: {backend: 3, fullstack: 3, lead: 2, devops: 1, firstjob: 2}
+
+topics:
+  - id: chat-client
+    title: ChatClient basics
+    level: core
+    interview: medium
+    job: medium
+    since: Spring AI 2.0
+    year: 2026
+    source: https://spring.io/blog/2026/06/12/spring-ai-2-0-0-GA-available-now/
+    needs: [web.controllers]
+    tags: [ai, spring]
+    items:
+      - Model providers
+      - Prompts and templates
+      - Structured output
+      - Streaming replies
+
+  - id: rag
+    title: Retrieval augmented generation with Spring AI
+    level: advanced
+    interview: medium
+    job: medium
+    kind: practice
+    since: Spring AI 2.0
+    year: 2026
+    source: https://spring.io/blog/2026/06/12/spring-ai-2-0-0-GA-available-now/
+    needs: [chat-client, data.search-vector]
+    tags: [ai, search, database]
+    items:
+      - Embeddings
+      - Vector stores
+      - Loading documents
+      - Advisors
+
+  - id: tools-mcp
+    title: Tool calling and MCP
+    level: advanced
+    interview: medium
+    job: medium
+    kind: practice
+    since: Spring AI 2.0
+    year: 2026
+    source: https://spring.io/blog/2026/06/12/spring-ai-2-0-0-GA-available-now/
+    needs: [chat-client]
+    tags: [ai, security, microservices]
+    items:
+      - Tool calling
+      - MCP server
+      - MCP client
+      - Limiting what tools can do
+
+  - id: ai-production
+    title: Running AI features safely
+    level: expert
+    interview: medium
+    job: medium
+    since: Spring AI 2.0
+    year: 2026
+    source: https://spring.io/blog/2026/06/12/spring-ai-2-0-0-GA-available-now/
+    needs: [chat-client, observability.metrics]
+    tags: [ai, production, security, observability]
+    items:
+      - Cost and token limits
+      - Guardrails
+      - Evaluating answers
+      - Observability for model calls

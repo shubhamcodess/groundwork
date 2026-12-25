@@ -1,0 +1,73 @@
+# Edit topics below. Field guide: content/README.md
+section: interviews
+title: Interviews and job switch
+roles: {backend: 2, fullstack: 2, lead: 2, devops: 2, firstjob: 2}
+
+topics:
+  - id: resume
+    title: Resume and profiles
+    level: foundation
+    interview: medium
+    job: low
+    kind: practice
+    tags: [career]
+    items:
+      - Results over duties
+      - One page where possible
+      - Projects that show the target role
+      - LinkedIn and GitHub
+
+  - id: stories
+    title: Behavioural stories
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    tags: [career, communication, interview-classic]
+    items:
+      - A conflict
+      - A failure
+      - Something you led
+      - A hard bug
+      - Situation, action and result
+
+  - id: projects
+    title: Talking about your projects
+    level: core
+    interview: high
+    job: low
+    kind: practice
+    needs: [stories]
+    tags: [career, communication, interview-classic]
+    items:
+      - Your part clearly
+      - Design choices and trade-offs
+      - Numbers you can defend
+      - What you would change
+
+  - id: process
+    title: Running the job search
+    level: core
+    interview: low
+    job: low
+    kind: practice
+    needs: [resume]
+    tags: [career]
+    items:
+      - Target list
+      - Referrals
+      - Tracking applications
+      - Mock interviews
+      - Comparing offers
+
+  - id: return-break
+    title: Returning after a break
+    level: foundation
+    interview: medium
+    job: low
+    tags: [career]
+    items:
+      - Explaining the gap briefly
+      - A small recent project
+      - What changed since you left
+      - Returnship programmes
